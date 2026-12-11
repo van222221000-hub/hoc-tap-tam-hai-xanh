@@ -1,0 +1,72 @@
+{
+  "updatedAt": "11/12/2026 (dữ liệu khởi tạo)",
+  "updatedTimestamp": 1796995020000,
+  "articles": [
+    {
+      "id": "tn-1",
+      "source": "thanhnien",
+      "category": "edu",
+      "title": "Từ học kỳ 2, học sinh TP.HCM học cách nhận diện lừa đảo, giả mạo trên mạng",
+      "summary": "Từ học kỳ 2 năm học 2026-2027, trường học tại TP.HCM đưa kỹ năng an ninh mạng vào kế hoạch giáo dục. Tùy cấp học, học sinh được hướng dẫn cách giữ bí mật mật khẩu và xử lý tình huống an toàn.",
+      "url": "https://thanhnien.vn/giao-duc.htm",
+      "pubDate": "11/12/2026",
+      "timestamp": 1796990400000,
+      "isLive": true
+    },
+    {
+      "id": "tt-1",
+      "source": "tuoitre",
+      "category": "edu",
+      "title": "Phường đầu tiên ở TP.HCM triển khai Đề án Đưa tiếng Anh thành ngôn ngữ thứ hai trong trường học",
+      "summary": "Phường Chánh Hưng, TP.HCM đã thống nhất 5 nhiệm vụ trọng tâm khi triển khai Đề án \"Đưa tiếng Anh thành ngôn ngữ thứ hai trong trường học\" giai đoạn 2026 - 2035, tầm nhìn đến năm 2045.",
+      "url": "https://tuoitre.vn/giao-duc.htm",
+      "pubDate": "11/12/2026 20:17",
+      "timestamp": 1796995020000,
+      "isLive": true
+    },
+    {
+      "id": "cand-1",
+      "source": "cand",
+      "category": "edu",
+      "title": "Giải quyết tình trạng thiếu giáo viên bằng hình thức bổ sung hợp đồng, thỉnh giảng",
+      "summary": "Đề án giai đoạn 2026 - 2030 đặt mục tiêu giải quyết dứt điểm tình trạng thiếu giáo viên mầm non, phổ thông và bảo đảm đủ giáo viên theo định mức, đồng bộ về cơ cấu cấp học, môn học đến năm 2030.",
+      "url": "https://cand.vn/giai-quyet-tinh-trang-thieu-giao-vien-bang-hinh-thuc-bo-sung-hop-dong-thinh-giang-post830046.html",
+      "pubDate": "10/12/2026",
+      "timestamp": 1796889600000,
+      "isLive": true
+    },
+    {
+      "id": "tt-2",
+      "source": "tuoitre",
+      "category": "edu",
+      "title": "Bộ Giáo dục và Đào tạo sẽ xây dựng 'Hệ miễn dịch số' cho học sinh, sinh viên",
+      "summary": "Chương trình nhấn mạnh việc trang bị cho học sinh, sinh viên năng lực nhận diện rủi ro và kiên trì làm điều đúng trong các tình huống thực tế trên môi trường trực tuyến.",
+      "url": "https://tuoitre.vn/giao-duc.htm",
+      "pubDate": "11/12/2026 16:13",
+      "timestamp": 1796980380000,
+      "isLive": true
+    },
+    {
+      "id": "tn-2",
+      "source": "thanhnien",
+      "category": "edu",
+      "title": "Khánh Hòa thưởng cao nhất 100 triệu đồng cho học sinh đoạt giải quốc tế",
+      "summary": "Khánh Hòa thông qua chính sách mới về học bổng, khen thưởng học sinh, tăng mức thưởng cho học sinh giỏi và mở rộng hỗ trợ cho học sinh, sinh viên người đồng bào dân tộc thiểu số.",
+      "url": "https://thanhnien.vn/giao-duc.htm",
+      "pubDate": "11/12/2026",
+      "timestamp": 1796974200000,
+      "isLive": true
+    },
+    {
+      "id": "cand-2",
+      "source": "cand",
+      "category": "edu",
+      "title": "Bộ GD&ĐT nói gì về việc 'siết' chương trình học của học sinh Việt Nam tại trường quốc tế?",
+      "summary": "Dự thảo Nghị định điều chỉnh việc tổ chức chương trình giáo dục tích hợp cho học sinh Việt Nam tại các cơ sở giáo dục tư thục, từ mầm non đến THPT và không giới hạn tỷ lệ tuyển sinh.",
+      "url": "https://cand.vn/bo-gddt-noi-gi-ve-viec-siet-chuong-trinh-hoc-cua-hoc-sinh-viet-nam-tai-truong-quoc-te-post829563.html",
+      "pubDate": "04/12/2026 03:42",
+      "timestamp": 1796330520000,
+      "isLive": true
+    }
+  ]
+}
