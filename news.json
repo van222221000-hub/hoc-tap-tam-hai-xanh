@@ -1,185 +1,207 @@
 {
-  "updatedAt": "21:24:19 — 17/12/2026",
-  "updatedTimestamp": 1797517459646,
+  "updatedAt": "22:12:11 — 17/12/2026",
+  "updatedTimestamp": 1797520331634,
   "articles": [
     {
-      "id": "gh-tuoitre-all-2-1797517458548",
+      "id": "gh-tuoitre-all-0-1797520330777",
       "source": "tuoitre",
       "category": "all",
-      "title": "Hoài Lâm 5 lần đổi nghệ danh, nghỉ hát giữa chừng và chuỗi ngày 'bất ổn'",
-      "summary": "Dòng trạng thái báo 'kết thúc' sau hơn hai tháng cưới một lần nữa đưa đời tư Hoài Lâm trở lại tâm điểm dư luận, gợi nhắc chặng đường hơn sáu năm nhiều thăng trầm của giọng ca Hoa nở không màu.",
-      "url": "https://tuoitre.vn/hoai-lam-5-lan-doi-nghe-danh-nghi-hat-giua-chung-va-chuoi-ngay-bat-on-100261217185044793.htm",
-      "pubDate": "17/12/2026 21:24",
-      "timestamp": 1797517458548,
+      "title": "Vinh danh thành tích tại Đại hội Thể thao toàn quốc 2026 của đoàn thể thao TP.HCM",
+      "summary": "Tối 17-12, tại khu vực trước Nhà hát Thành phố đã diễn ra lễ vinh danh Đoàn thể thao TP.HCM đạt thành tích xuất sắc tại Đại hội Thể thao toàn quốc lần thứ X - năm 2026.",
+      "url": "https://tuoitre.vn/vinh-danh-thanh-tich-tai-dai-hoi-the-thao-toan-quoc-2026-cua-doan-the-thao-tphcm-100261217203143582.htm",
+      "pubDate": "17/12/2026 22:12",
+      "timestamp": 1797520330777,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-all-3-1797517458548",
+      "id": "gh-tuoitre-all-1-1797520330777",
       "source": "tuoitre",
       "category": "all",
-      "title": "Tiết lộ thời gian cuộc gặp đầu tiên giữa Tổng thống Trump và tân Thủ tướng Israel",
-      "summary": "Văn phòng Thủ tướng Israel cho biết cuộc gặp giữa ông Trump và ông Eisenkot sẽ diễn ra trong tuần tới.",
-      "url": "https://tuoitre.vn/tiet-lo-thoi-gian-cuoc-gap-dau-tien-giua-tong-thong-trump-va-tan-thu-tuong-israel-100261217185817934.htm",
-      "pubDate": "17/12/2026 21:24",
-      "timestamp": 1797517458548,
+      "title": "Iran công bố GDP giảm 10,8%",
+      "summary": "Iran rơi vào tình trạng tăng trưởng âm giữa lúc Mỹ siết chặt hoạt động xuất khẩu dầu mỏ của nước này, trong khuôn khổ chiến dịch 'bóp nghẹt kinh tế' nhằm vào Tehran.",
+      "url": "https://tuoitre.vn/iran-cong-bo-gdp-giam-108-100261217210056698.htm",
+      "pubDate": "17/12/2026 22:12",
+      "timestamp": 1797520330777,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-all-4-1797517458548",
+      "id": "gh-tuoitre-all-2-1797520330777",
       "source": "tuoitre",
       "category": "all",
-      "title": "Quân chủng Phòng không - Không quân đề nghị tăng cường tuyên truyền công tác bảo vệ vùng trời Tổ quốc",
-      "summary": "Quân chủng Phòng không - Không quân đề nghị các cơ quan báo chí tăng cường tuyên truyền về công tác huấn luyện, bảo vệ vùng trời Tổ quốc.",
-      "url": "https://tuoitre.vn/quan-chung-phong-khong-khong-quan-de-nghi-tang-cuong-tuyen-truyen-cong-tac-bao-ve-vung-troi-to-quoc-100261217174400733.htm",
-      "pubDate": "17/12/2026 21:24",
-      "timestamp": 1797517458548,
+      "title": "Nông sản Việt đón cơ hội từ nhu cầu bảo đảm an ninh lương thực ở Trung Đông - châu Phi",
+      "summary": "Chỉ riêng Các tiểu vương quốc Ả Rập thống nhất (UAE) chi khoảng 22,5 tỉ USD nhập khẩu thực phẩm mỗi năm, với nguồn hàng nhập khẩu đáp ứng 85-90% nhu cầu tiêu dùng thực phẩm và nông sản, mở ra cơ hội xuất khẩu cho doanh nghiệp Việt Nam.",
+      "url": "https://tuoitre.vn/nong-san-viet-don-co-hoi-tu-nhu-cau-bao-dam-an-ninh-luong-thuc-o-trung-dong-chau-phi-100261217210509738.htm",
+      "pubDate": "17/12/2026 22:12",
+      "timestamp": 1797520330777,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-all-5-1797517458548",
+      "id": "gh-tuoitre-all-3-1797520330777",
       "source": "tuoitre",
       "category": "all",
-      "title": "Thị trường bất động sản Úc 'bốc hơi' hơn 320 tỉ USD sau 12 tháng",
-      "summary": "Tổng giá trị bất động sản nhà ở tại Úc đảo chiều mạnh mẽ từ mức tăng trưởng 7,5% của cùng kỳ năm ngoái sang sụt giảm trong năm 2026.",
-      "url": "https://tuoitre.vn/thi-truong-bat-dong-san-uc-boc-hoi-hon-320-ti-usd-sau-12-thang-100261217175716945.htm",
-      "pubDate": "17/12/2026 21:24",
-      "timestamp": 1797517458548,
+      "title": "Vì sao hãng tăng chuyến nhưng vé máy bay Tết tuyến Thanh Hóa, Vinh vẫn cạn sớm?",
+      "summary": "Các hãng bay tăng thêm khoảng 1,5 triệu ghế so với Tết năm ngoái, giá vé rẻ nhất trục TP.HCM - Hà Nội gần như đi ngang nhưng vé phổ thông về Thanh Hóa, Vinh ngày 25 đến 28 tháng Chạp vẫn cạn sớm như mùa trước.",
+      "url": "https://tuoitre.vn/vi-sao-hang-tang-chuyen-nhung-ve-may-bay-tet-tuyen-thanh-hoa-vinh-van-can-som-100261217204100563.htm",
+      "pubDate": "17/12/2026 22:12",
+      "timestamp": 1797520330777,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-all-6-1797517458548",
+      "id": "gh-tuoitre-all-4-1797520330777",
       "source": "tuoitre",
       "category": "all",
-      "title": "Chiến dịch 'AI cho toàn dân' của Hàn Quốc gây tranh cãi chỉ sau 2 ngày hoạt động",
-      "summary": "Chiến dịch trí tuệ nhân tạo (AI) cho toàn dân của Hàn Quốc khởi đầu với nhiều kỳ vọng, nhưng cũng gặp phải không ít thách thức.",
-      "url": "https://tuoitre.vn/chien-dich-ai-cho-toan-dan-cua-han-quoc-gay-tranh-cai-chi-sau-2-ngay-hoat-dong-100261217182807939.htm",
-      "pubDate": "17/12/2026 21:24",
-      "timestamp": 1797517458548,
+      "title": "Lý do nhiều nước giàu khuyến cáo người dân dự trữ tiền mặt, lương thực",
+      "summary": "Chính phủ nhiều nước phát triển, mới nhất là Canada và New Zealand, khuyến cáo người dân dự trữ tiền mặt, lương thực nhằm chủ động đề phòng trước bối cảnh gián đoạn hạ tầng số ngày càng lớn.",
+      "url": "https://tuoitre.vn/ly-do-nhieu-nuoc-giau-khuyen-cao-nguoi-dan-du-tru-tien-mat-luong-thuc-100261217164741481.htm",
+      "pubDate": "17/12/2026 22:12",
+      "timestamp": 1797520330777,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-all-7-1797517458548",
+      "id": "gh-tuoitre-all-5-1797520330777",
       "source": "tuoitre",
       "category": "all",
-      "title": "Khởi tố 3 người say xỉn, chửi bới, đánh cảnh sát giao thông tại Đắk Lắk",
-      "summary": "Công an tỉnh Đắk Lắk khởi tố 3 người đàn ông có biểu hiện say xỉn chỉ vào mặt, chửi bới, xô đẩy, có người dùng cùi chỏ đánh vào vùng cổ, mặt của cán bộ cảnh sát giao thông.",
-      "url": "https://tuoitre.vn/khoi-to-3-nguoi-say-xin-chui-boi-danh-canh-sat-giao-thong-tai-dak-lak-100261217175050405.htm",
-      "pubDate": "17/12/2026 21:24",
-      "timestamp": 1797517458548,
+      "title": "Đình Bắc sánh ngang tiền đạo Tây Ban Nha, kém Messi ở thống kê cấp độ đội tuyển",
+      "summary": "Tiền đạo Nguyễn Đình Bắc của tuyển Việt Nam bất ngờ lọt vào danh sách 10 cầu thủ ghi nhiều bàn thắng nhất cho tuyển quốc gia trong năm 2026.",
+      "url": "https://tuoitre.vn/dinh-bac-sanh-ngang-tien-dao-tay-ban-nha-kem-messi-o-thong-ke-cap-do-doi-tuyen-100261217211615663.htm",
+      "pubDate": "17/12/2026 22:12",
+      "timestamp": 1797520330777,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-all-0-1797517458547",
+      "id": "gh-tuoitre-all-6-1797520330777",
       "source": "tuoitre",
       "category": "all",
-      "title": "Việt Nam sắp biến tàu cũ thành đầu máy xe lửa chạy bằng nhiên liệu không tốn dầu",
-      "summary": "Thay vì đầu tư đầu máy hoàn toàn mới, ngành đường sắt Việt Nam có thể tận dụng những đầu máy xe lửa diesel hiện có để chuyển sang sử dụng nhiên liệu hydro, hướng tới giảm phát thải.",
-      "url": "https://tuoitre.vn/viet-nam-sap-bien-tau-cu-thanh-dau-may-xe-lua-chay-bang-nhien-lieu-khong-ton-dau-100261217102453405.htm",
-      "pubDate": "17/12/2026 21:24",
-      "timestamp": 1797517458547,
+      "title": "Phó Tổng thống Philippines Sara Duterte bị phế truất, chuyện gì tiếp theo?",
+      "summary": "Vụ phế truất đánh dấu bước ngoặt lớn trong sự nghiệp chính trị của Phó Tổng thống Sara Duterte, ảnh hưởng trực tiếp tham vọng tranh cử tổng thống Philippines vào năm 2028 của bà.",
+      "url": "https://tuoitre.vn/pho-tong-thong-philippines-sara-duterte-bi-phe-truat-chuyen-gi-tiep-theo-100261217192528716.htm",
+      "pubDate": "17/12/2026 22:12",
+      "timestamp": 1797520330777,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-all-1-1797517458547",
+      "id": "gh-tuoitre-all-7-1797520330777",
       "source": "tuoitre",
       "category": "all",
-      "title": "Nhiều quốc gia Đông Nam Á xác nhận người dân bị lừa làm lính đánh thuê trong xung đột Nga - Ukraine",
-      "summary": "Nhiều quốc gia Đông Nam Á và cả Nga lên tiếng chính thức về \"bẫy việc làm\" tuyển dân thường làm lính đánh thuê trong cuộc xung đột Nga - Ukraine.",
-      "url": "https://tuoitre.vn/nhieu-quoc-gia-dong-nam-a-xac-nhan-nguoi-dan-bi-lua-lam-linh-danh-thue-trong-xung-dot-nga-ukraine-100261217191145925.htm",
-      "pubDate": "17/12/2026 21:24",
-      "timestamp": 1797517458547,
+      "title": "V-Culture: Đưa bản sắc Việt thành sức mạnh của công nghiệp văn hóa",
+      "summary": "V-Culture lấy hình tượng chim Lạc làm điểm nhấn, hướng đến lan tỏa bản sắc văn hóa Việt Nam ra thế giới, đồng thời gợi mở cách đưa giá trị văn hóa dân tộc vào các sản phẩm công nghiệp văn hóa.",
+      "url": "https://tuoitre.vn/v-culture-dua-ban-sac-viet-thanh-suc-manh-cua-cong-nghiep-van-hoa-100261217203111912.htm",
+      "pubDate": "17/12/2026 22:12",
+      "timestamp": 1797520330777,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-edu-0-1797517456693",
+      "id": "gh-tuoitre-edu-0-1797520329229",
       "source": "tuoitre",
       "category": "edu",
       "title": "Chỉ còn 20,15% trường đạt chuẩn, Bộ trưởng Hoàng Minh Sơn yêu cầu Cần Thơ rà soát khẩn trương",
       "summary": "Chỉ còn 20,15% trường đạt chuẩn, Bộ trưởng Hoàng Minh Sơn yêu cầu Cần Thơ rà soát khẩn trương.",
       "url": "https://tuoitre.vn/chi-con-2015-truong-dat-chuan-bo-truong-hoang-minh-son-yeu-cau-can-tho-ra-soat-khan-truong-100261217195942218.htm",
-      "pubDate": "17/12/2026 21:24",
-      "timestamp": 1797517456693,
+      "pubDate": "17/12/2026 22:12",
+      "timestamp": 1797520329229,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-edu-1-1797517456693",
+      "id": "gh-tuoitre-edu-1-1797520329229",
       "source": "tuoitre",
       "category": "edu",
       "title": "Tạm đình chỉ thầy giáo véo tai, tát học sinh trong giờ học",
       "summary": "Một nam giáo viên Trường tiểu học và THCS Vân Nội vừa bị tạm đình chỉ để phục vụ công tác xác minh sau khi một đoạn video lan truyền trên mạng, ghi lại cảnh thầy giáo véo tai, tát học sinh trong giờ học.",
       "url": "https://tuoitre.vn/tam-dinh-chi-thay-giao-veo-tai-tat-hoc-sinh-trong-gio-hoc-100261217155117615.htm",
-      "pubDate": "17/12/2026 21:24",
-      "timestamp": 1797517456693,
+      "pubDate": "17/12/2026 22:12",
+      "timestamp": 1797520329229,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-edu-2-1797517456693",
+      "id": "gh-tuoitre-edu-2-1797520329229",
       "source": "tuoitre",
       "category": "edu",
       "title": "Vì sao kiểm tra đề chung ở TP.HCM lại phải khóa cửa cách ly, rọc phách như thi tốt nghiệp THPT?",
       "summary": "Không chỉ là một bài kiểm tra đánh giá định kỳ thông thường, kiểm tra theo đề chung lớp 9, 12 tại TP.HCM mang tính chất phân loại và chuẩn bị trực tiếp cho các kỳ thi chuyển cấp quan trọng nên Sở Giáo dục và Đào tạo TP.HCM vừa ban hành nhữn",
       "url": "https://tuoitre.vn/vi-sao-kiem-tra-de-chung-o-tphcm-lai-phai-khoa-cua-cach-ly-roc-phach-nhu-thi-tot-nghiep-thpt-100261217165219158.htm",
-      "pubDate": "17/12/2026 21:24",
-      "timestamp": 1797517456693,
+      "pubDate": "17/12/2026 22:12",
+      "timestamp": 1797520329229,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-edu-3-1797517456693",
+      "id": "gh-tuoitre-edu-3-1797520329229",
       "source": "tuoitre",
       "category": "edu",
       "title": "Giảng viên đi khởi nghiệp, đại học có lo 'mất người'?",
       "summary": "Giảng viên rời trường để khởi nghiệp có thể trở lại với kinh nghiệm thực tế, nhưng đại học cần hỗ trợ và ghi nhận thế nào?",
       "url": "https://tuoitre.vn/giang-vien-di-khoi-nghiep-dai-hoc-co-lo-mat-nguoi-100261217143808766.htm",
-      "pubDate": "17/12/2026 21:24",
-      "timestamp": 1797517456693,
+      "pubDate": "17/12/2026 22:12",
+      "timestamp": 1797520329229,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-edu-4-1797517456693",
+      "id": "gh-tuoitre-edu-4-1797520329229",
       "source": "tuoitre",
       "category": "edu",
       "title": "Làm sao để trẻ mầm non hết 'ăn vạ', bướng bỉnh?",
       "summary": "Thay vì vội vàng la mắng hay trừng phạt mỗi khi trẻ mầm non bùng nổ cảm xúc, cha mẹ và giáo viên mầm non cần học cách giải mã thông điệp đằng sau những hành vi bướng bỉnh của con.",
       "url": "https://tuoitre.vn/lam-sao-de-tre-mam-non-het-an-va-buong-binh-100261217135204014.htm",
-      "pubDate": "17/12/2026 21:24",
-      "timestamp": 1797517456693,
+      "pubDate": "17/12/2026 22:12",
+      "timestamp": 1797520329229,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-edu-5-1797517456693",
+      "id": "gh-tuoitre-edu-5-1797520329229",
       "source": "tuoitre",
       "category": "edu",
       "title": "GS.TS Trần Ngọc Hải giữ chức Bí thư Đảng ủy, Giám đốc Đại học Cần Thơ",
       "summary": "Bộ trưởng Hoàng Minh Sơn trao quyết định bổ nhiệm GS.TS Trần Ngọc Hải - Quyền Giám đốc Đại học Cần Thơ - giữ chức Giám đốc Đại học Cần Thơ với thời hạn 5 năm.",
       "url": "https://tuoitre.vn/gsts-tran-ngoc-hai-giu-chuc-bi-thu-dang-uy-giam-doc-dai-hoc-can-tho-100261217121441929.htm",
-      "pubDate": "17/12/2026 21:24",
-      "timestamp": 1797517456693,
+      "pubDate": "17/12/2026 22:12",
+      "timestamp": 1797520329229,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-edu-6-1797517456693",
+      "id": "gh-tuoitre-edu-6-1797520329229",
       "source": "tuoitre",
       "category": "edu",
       "title": "Sửa chương trình lớp 1 - 12: Lược bỏ những yêu cầu quá hàn lâm",
       "summary": "Khi chỉnh sửa chương trình giáo dục phổ thông 2018, Bộ Giáo dục và Đào tạo dự kiến lược bỏ những yêu cầu quá hàn lâm, trùng lặp hoặc đòi hỏi học sinh tiếp cận kiến thức trừu tượng quá sớm.",
       "url": "https://tuoitre.vn/sua-chuong-trinh-lop-1-12-luoc-bo-nhung-yeu-cau-qua-han-lam-100261217113313424.htm",
-      "pubDate": "17/12/2026 21:24",
-      "timestamp": 1797517456693,
+      "pubDate": "17/12/2026 22:12",
+      "timestamp": 1797520329229,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-edu-7-1797517456693",
+      "id": "gh-tuoitre-edu-7-1797520329229",
       "source": "tuoitre",
       "category": "edu",
       "title": "Ngõ thi công kéo dài, học sinh ở trung tâm Hà Nội lội bùn đất đến trường",
       "summary": "Ngõ 381 Nguyễn Khang (Hà Nội) lầy lội do thi công mở rộng, khiến phụ huynh chật vật đưa đón, học sinh phải cẩn thận đi qua đường trơn trượt mỗi ngày.",
       "url": "https://tuoitre.vn/ngo-thi-cong-keo-dai-hoc-sinh-o-trung-tam-ha-noi-loi-bun-dat-den-truong-100261217104108379.htm",
-      "pubDate": "17/12/2026 21:24",
-      "timestamp": 1797517456693,
+      "pubDate": "17/12/2026 22:12",
+      "timestamp": 1797520329229,
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-all-0-1797516900000",
+      "id": "gh-thanhnien-edu-0-1797517500000",
+      "source": "thanhnien",
+      "category": "edu",
+      "title": "Bộ trưởng GD-ĐT chất vấn hiệu trưởng 'siêu' trường tiểu học có 238 lớp ở Cần Thơ",
+      "summary": "Khi đối thoại với hiệu trưởng 'siêu' trường tiểu học ở Cần Thơ, Bộ trưởng Bộ GD-ĐT Hoàng Minh Sơn đặt ra nhiều vấn đề đáng suy ngẫm về suất ăn bán trú.",
+      "url": "https://thanhnien.vn/bo-truong-gd-dt-chat-van-hieu-truong-sieu-truong-tieu-hoc-co-238-lop-o-can-tho-185261217202517807.htm",
+      "pubDate": "17/12/2026 21:25",
+      "timestamp": 1797517500000,
+      "isLive": true
+    },
+    {
+      "id": "gh-thanhnien-all-0-1797517500000",
+      "source": "thanhnien",
+      "category": "all",
+      "title": "Bảng xếp hạng V-League mới nhất: CLB CAHN và Hà Nội cùng ở vị trí khó tin, Nam Định 'lo ngay ngáy'",
+      "summary": "Sau lượt trận ngày 17.12, khoảng cách giữa các đội đầu bảng trở về như trước khi cả CLB Công an Hà Nội (CAHN), Hà Nội và Ninh Bình đều giành chiến thắng.",
+      "url": "https://thanhnien.vn/bang-xep-hang-v-league-moi-nhat-clb-cahn-va-ha-noi-cung-o-vi-tri-kho-tin-nam-dinh-lo-ngay-ngay-185261217210733572.htm",
+      "pubDate": "17/12/2026 21:25",
+      "timestamp": 1797517500000,
+      "isLive": true
+    },
+    {
+      "id": "gh-thanhnien-all-2-1797516900000",
       "source": "thanhnien",
       "category": "all",
       "title": "Thầy Kim chứng kiến Đình Bắc tỏa sáng, CLB Công an Hà Nội thắng thuyết phục Hải Phòng 3-1",
@@ -190,7 +212,7 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-all-1-1797516540000",
+      "id": "gh-thanhnien-all-3-1797516540000",
       "source": "thanhnien",
       "category": "all",
       "title": "Mãn nhãn triển lãm lan hồ điệp 2.000m² giữa di sản kiến trúc Đà Lạt",
@@ -201,7 +223,7 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-all-2-1797516420000",
+      "id": "gh-thanhnien-all-4-1797516420000",
       "source": "thanhnien",
       "category": "all",
       "title": "Khởi tố 3 bị can hành hung cảnh sát giao thông",
@@ -212,7 +234,7 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-all-3-1797516360000",
+      "id": "gh-thanhnien-all-5-1797516360000",
       "source": "thanhnien",
       "category": "all",
       "title": "Xe SUV hybrid giá gần 1,2 tỉ đồng, chọn Mazda CX-5 hay Honda CR-V?",
@@ -223,7 +245,7 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-all-4-1797516300000",
+      "id": "gh-thanhnien-all-6-1797516300000",
       "source": "thanhnien",
       "category": "all",
       "title": "Vụ hành hạ, môi giới bán dâm bé gái 13 tuổi ở TP.HCM: Khởi tố 16 bị can",
@@ -234,7 +256,7 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-all-5-1797515040000",
+      "id": "gh-thanhnien-all-7-1797515040000",
       "source": "thanhnien",
       "category": "all",
       "title": "Kết quả xổ số Vietlott Power 6/55 tối 17.12, giải độc đắc cộng dồn 80,1 tỉ đồng",
@@ -245,29 +267,7 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-all-6-1797514140000",
-      "source": "thanhnien",
-      "category": "all",
-      "title": "6 cài đặt pin và sạc cần thay đổi ngay khi 'đập hộp' máy Android",
-      "summary": "Bên cạnh việc tùy chỉnh hình nền hay giao diện, tinh chỉnh các thiết lập năng lượng ngay từ đầu giúp điện thoại Android kéo dài thời lượng sử dụng hằng ngày.",
-      "url": "https://thanhnien.vn/6-cai-dat-pin-va-sac-can-thay-doi-ngay-khi-dap-hop-may-android-185261215141555577.htm",
-      "pubDate": "17/12/2026 20:29",
-      "timestamp": 1797514140000,
-      "isLive": true
-    },
-    {
-      "id": "gh-thanhnien-all-7-1797513540000",
-      "source": "thanhnien",
-      "category": "all",
-      "title": "Nông trại Phạm Văn Đồng được xếp hạng di tích lịch sử cấp tỉnh",
-      "summary": "Nông trại Phạm Văn Đồng, nơi ghi dấu mô hình sản xuất tập thể trong những năm đầu kháng chiến chống Pháp, vừa được UBND tỉnh Quảng Ngãi xếp hạng di tích lịch sử cấp tỉnh.",
-      "url": "https://thanhnien.vn/nong-trai-pham-van-dong-duoc-xep-hang-di-tich-lich-su-cap-tinh-185261217194431853.htm",
-      "pubDate": "17/12/2026 20:19",
-      "timestamp": 1797513540000,
-      "isLive": true
-    },
-    {
-      "id": "gh-thanhnien-edu-0-1797512100000",
+      "id": "gh-thanhnien-edu-1-1797512100000",
       "source": "thanhnien",
       "category": "edu",
       "title": "Thầy cô TP.HCM dạy trẻ về lòng biết ơn từ những năm tháng đầu đời",
@@ -278,7 +278,7 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-edu-1-1797509100000",
+      "id": "gh-thanhnien-edu-2-1797509100000",
       "source": "thanhnien",
       "category": "edu",
       "title": "Tuyển sinh ĐH 2027: Những điểm mới, quan trọng thí sinh cần lưu ý",
@@ -289,7 +289,7 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-edu-2-1797508980000",
+      "id": "gh-thanhnien-edu-3-1797508980000",
       "source": "thanhnien",
       "category": "edu",
       "title": "Nam sinh trường chuyên Thăng Long Đà Lạt hai năm liên tiếp nhận Huân chương Lao động",
@@ -300,7 +300,7 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-edu-3-1797508800000",
+      "id": "gh-thanhnien-edu-4-1797508800000",
       "source": "thanhnien",
       "category": "edu",
       "title": "Hà Nội tạm đình chỉ giáo viên liên tục tát học sinh trong lớp",
@@ -322,7 +322,7 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-edu-4-1797490980000",
+      "id": "gh-thanhnien-edu-5-1797490980000",
       "source": "thanhnien",
       "category": "edu",
       "title": "Bộ GD-ĐT đặt ra 3 yêu cầu khi bổ nhiệm lãnh đạo ĐH Cần Thơ",
@@ -355,7 +355,7 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-edu-5-1797485280000",
+      "id": "gh-thanhnien-edu-6-1797485280000",
       "source": "thanhnien",
       "category": "edu",
       "title": "Chuyên gia quốc tế bàn giải pháp khơi thông, thúc đẩy cho chuyển đổi xanh",
@@ -366,7 +366,7 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-edu-6-1797484860000",
+      "id": "gh-thanhnien-edu-7-1797484860000",
       "source": "thanhnien",
       "category": "edu",
       "title": "Tuyển sinh ĐH 2027: Trường ĐH Hoa Sen dự kiến mở 5 ngành học mới",
@@ -374,17 +374,6 @@
       "url": "https://thanhnien.vn/tuyen-sinh-dh-2027-truong-dh-hoa-sen-du-kien-mo-5-nganh-hoc-moi-185261217104806065.htm",
       "pubDate": "17/12/2026 12:21",
       "timestamp": 1797484860000,
-      "isLive": true
-    },
-    {
-      "id": "gh-thanhnien-edu-7-1797483900000",
-      "source": "thanhnien",
-      "category": "edu",
-      "title": "Lịch nghỉ Tết Nguyên đán 2027 của học sinh TP.HCM kéo dài 10 ngày",
-      "summary": "UBND TP.HCM thống nhất cho học sinh nghỉ Tết Nguyên đán Đinh Mùi 2027 từ ngày 1.2 đến hết ngày 10.2, tức từ 25 tháng chạp đến mùng 5 tháng giêng. Các trường phải bảo đảm đủ 35 tuần thực học.",
-      "url": "https://thanhnien.vn/lich-nghi-tet-nguyen-dan-2027-cua-hoc-sinh-tphcm-keo-dai-10-ngay-185261217114726087.htm",
-      "pubDate": "17/12/2026 12:05",
-      "timestamp": 1797483900000,
       "isLive": true
     },
     {
@@ -396,6 +385,17 @@
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeEhzLTVIMnk5UlBhMkZKQ09UMTRhQjd3eVFlUlZoRmlHOHhkWXdFcGlSY0NEV0lpZW13Q1JvYzZZX01OV3VTLWZJN29SVnpBalBVT3ZoeHdQQVk1dDdEQkp4dnpXVUdIRlE3YUJMWTZ0RnQzb1V1R0R2Qk5LVnphRXFFTW5WNmFzQk1CelJDcmZjbWdmbHp0MUd0VUc?oc=5",
       "pubDate": "16/12/2026 23:09",
       "timestamp": 1797437350000,
+      "isLive": true
+    },
+    {
+      "id": "gh-cand-edu-0-1797416304000",
+      "source": "cand",
+      "category": "edu",
+      "title": "12 loại giấy tờ người dân cần tích hợp ngay trên VNeID",
+      "summary": "12 loại giấy tờ người dân cần tích hợp ngay trên VNeID Báo Công an nhân dân",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOUFzN3BhT3c1VE56eGF5Y3V5ZURYOE9KUDFrNVlWZHQ5Q2NwMnJ1NDNXNkxzVjBBS0tWbnlualJjcm9nQS1BbFluQ1hqSGdVb0Z1bkxSeXltZTE0eE41bWpaYlFiRXpPLW5hQkE0RUNibnQ0amFPREVzemx5ZHZ1OG02SDRGcEtDczY1eU5sVQ?oc=5",
+      "pubDate": "16/12/2026 17:18",
+      "timestamp": 1797416304000,
       "isLive": true
     }
   ]
