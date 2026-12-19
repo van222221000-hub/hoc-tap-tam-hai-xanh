@@ -1,196 +1,284 @@
 {
-  "updatedAt": "07:34:22 — 19/12/2026",
-  "updatedTimestamp": 1797640462976,
+  "updatedAt": "08:36:06 — 19/12/2026",
+  "updatedTimestamp": 1797644166635,
   "articles": [
     {
-      "id": "gh-tuoitre-all-0-1797640461841",
+      "id": "gh-tuoitre-all-0-1797644165728",
       "source": "tuoitre",
       "category": "all",
+      "title": "Sáng nay TP.HCM trời dịu, Đông Nam Bộ có chút se lạnh đầu sáng dịp Giáng sinh",
+      "summary": "Không khí lạnh khuếch tán nhưng không đủ làm thời tiết các tỉnh phía Nam và TP.HCM mát mẻ, trời chỉ dịu hơn đôi chút đầu sáng, về trưa nắng nóng khả năng xuất hiện.",
+      "url": "https://tuoitre.vn/sang-nay-tphcm-troi-diu-dong-nam-bo-co-chut-se-lanh-dau-sang-dip-giang-sinh-100261219064839403.htm",
+      "pubDate": "19/12/2026 08:36",
+      "timestamp": 1797644165728,
+      "isLive": true
+    },
+    {
+      "id": "gh-tuoitre-all-1-1797644165728",
+      "source": "tuoitre",
+      "category": "all",
+      "title": "Vì sao buộc tế bào ung thư tiêu thụ nhiều đường hơn có thể tiêu diệt chúng?",
+      "summary": "Thay vì tìm cách bỏ đói tế bào ung thư, các nhà khoa học phát hiện việc thúc đẩy chúng phân giải nhiều đường hơn, đồng thời ngăn chặn khả năng sử dụng chất béo để tạo năng lượng, có thể khiến chúng tự suy sụp và chết.",
+      "url": "https://tuoitre.vn/vi-sao-buoc-te-bao-ung-thu-tieu-thu-nhieu-duong-hon-co-the-tieu-diet-chung-100261216103405982.htm",
+      "pubDate": "19/12/2026 08:36",
+      "timestamp": 1797644165728,
+      "isLive": true
+    },
+    {
+      "id": "gh-tuoitre-all-2-1797644165728",
+      "source": "tuoitre",
+      "category": "all",
+      "title": "Liên đoàn Luật sư Việt Nam chú trọng nâng cao chất lượng luật sư, không chạy theo số lượng",
+      "summary": "Liên đoàn Luật sư Việt Nam xác định không chạy theo số lượng mà chú trọng lựa chọn, đào tạo và nâng cao chất lượng đội ngũ luật sư, bảo đảm yêu cầu về đạo đức, năng lực và trình độ hành nghề.",
+      "url": "https://tuoitre.vn/lien-doan-luat-su-viet-nam-chu-trong-nang-cao-chat-luong-luat-su-khong-chay-theo-so-luong-10026121810444785.htm",
+      "pubDate": "19/12/2026 08:36",
+      "timestamp": 1797644165728,
+      "isLive": true
+    },
+    {
+      "id": "gh-tuoitre-all-3-1797644165728",
+      "source": "tuoitre",
+      "category": "all",
+      "title": "Miền Tây giao mùa, Bệnh viện Nhi đồng Cần Thơ cảnh báo bệnh đường hô hấp tăng",
+      "summary": "Bệnh viện Nhi đồng TP Cần Thơ cảnh báo bệnh đường hô hấp đang tăng, trong đó nhiều trẻ nhiễm virus hợp bào hô hấp (RSV)",
+      "url": "https://tuoitre.vn/mien-tay-giao-mua-benh-vien-nhi-dong-can-tho-canh-bao-benh-duong-ho-hap-tang-100261218171043974.htm",
+      "pubDate": "19/12/2026 08:36",
+      "timestamp": 1797644165728,
+      "isLive": true
+    },
+    {
+      "id": "gh-tuoitre-all-4-1797644165728",
+      "source": "tuoitre",
+      "category": "all",
+      "title": "Người Việt mất 32 năm thu nhập mới mua nổi chung cư",
+      "summary": "Mặt bằng giá nhà đất, chung cư tại các đô thị lớn ở Việt Nam đã vượt xa khả năng chi trả của phần đông người dân, đòi hỏi những điều chỉnh cơ bản về chính sách lẫn chiến lược kinh doanh để đưa thị trường trở lại quỹ đạo phát triển bền vững.",
+      "url": "https://tuoitre.vn/nguoi-viet-mat-32-nam-thu-nhap-moi-mua-noi-chung-cu-100261218181839082.htm",
+      "pubDate": "19/12/2026 08:36",
+      "timestamp": 1797644165728,
+      "isLive": true
+    },
+    {
+      "id": "gh-tuoitre-all-5-1797644165728",
+      "source": "tuoitre",
+      "category": "all",
+      "title": "Vẫn sắt son lời hiệu triệu Toàn quốc kháng chiến",
+      "summary": "80 năm đã qua, lời hiệu triệu Toàn quốc kháng chiến \"Chúng ta thà hy sinh tất cả, chứ nhất định không chịu mất nước, nhất định không chịu làm nô lệ\" vẫn sắt son trong tim người dân nước Việt",
+      "url": "https://tuoitre.vn/van-sat-son-loi-hieu-trieu-toan-quoc-khang-chien-100261218205805066.htm",
+      "pubDate": "19/12/2026 08:36",
+      "timestamp": 1797644165728,
+      "isLive": true
+    },
+    {
+      "id": "gh-tuoitre-all-6-1797644165728",
+      "source": "tuoitre",
+      "category": "all",
+      "title": "Bác sĩ lão khoa hướng dẫn cách tập luyện cho người từ 60 tuổi, người có bệnh nền",
+      "summary": "Nhiều người cho rằng tuổi cao chỉ nên đi bộ, tập tạ có thể gây nguy hiểm cho tim mạch. Tuy nhiên, theo các bác sĩ Bệnh viện Lão khoa Hà Nội, người trên 60 tuổi vẫn nên duy trì tập sức mạnh nếu sức khỏe cho phép, nhằm giữ khả năng vận động v",
+      "url": "https://tuoitre.vn/bac-si-lao-khoa-huong-dan-cach-tap-luyen-cho-nguoi-tu-60-tuoi-nguoi-co-benh-nen-100261215205202606.htm",
+      "pubDate": "19/12/2026 08:36",
+      "timestamp": 1797644165728,
+      "isLive": true
+    },
+    {
+      "id": "gh-tuoitre-all-7-1797644165728",
+      "source": "tuoitre",
+      "category": "all",
+      "title": "'Tổ quốc mãi tri ân' kể hành trình 500 ngày đêm tìm kiếm hài cốt liệt sĩ",
+      "summary": "Triển lãm ảnh 'Tổ quốc mãi tri ân' giới thiệu 120 tác phẩm của 35 tác giả, ghi lại hành trình chăm lo gia đình chính sách, tri ân người có công và đặc biệt là chiến dịch 500 ngày đêm tìm kiếm, quy tập hài cốt liệt sĩ, đưa các anh trở về với",
+      "url": "https://tuoitre.vn/to-quoc-mai-tri-an-ke-hanh-trinh-500-ngay-dem-tim-kiem-hai-cot-liet-si-100261219072039642.htm",
+      "pubDate": "19/12/2026 08:36",
+      "timestamp": 1797644165728,
+      "isLive": true
+    },
+    {
+      "id": "gh-tuoitre-edu-0-1797644164087",
+      "source": "tuoitre",
+      "category": "edu",
       "title": "100% chương trình đại học ngành kỹ thuật, công nghệ phải có thực hành tại doanh nghiệp",
       "summary": "Thủ tướng vừa phê duyệt đề án hợp tác giữa Nhà nước, nhà trường và doanh nghiệp, đặt mục tiêu đến năm 2030, toàn bộ chương trình đại học ngành kỹ thuật, công nghệ có phần thực hành tại doanh nghiệp.",
       "url": "https://tuoitre.vn/100-chuong-trinh-dai-hoc-nganh-ky-thuat-cong-nghe-phai-co-thuc-hanh-tai-doanh-nghiep-100261218180636363.htm",
-      "pubDate": "19/12/2026 07:34",
-      "timestamp": 1797640461841,
+      "pubDate": "19/12/2026 08:36",
+      "timestamp": 1797644164087,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-all-1-1797640461841",
-      "source": "tuoitre",
-      "category": "all",
-      "title": "6 ca khúc được yêu thích nhất Mai Vàng 2026: Sức hút đến từ đâu?",
-      "summary": "6 ca khúc lọt vào vòng bầu chọn hạng mục Ca khúc được yêu thích nhất Giải Mai Vàng 2026 có những dấu ấn riêng trong năm qua.",
-      "url": "https://tuoitre.vn/6-ca-khuc-duoc-yeu-thich-nhat-mai-vang-2026-suc-hut-den-tu-dau-100261218170947616.htm",
-      "pubDate": "19/12/2026 07:34",
-      "timestamp": 1797640461841,
-      "isLive": true
-    },
-    {
-      "id": "gh-tuoitre-all-2-1797640461841",
-      "source": "tuoitre",
-      "category": "all",
-      "title": "Tôm đập Quảng Đông, trà sữa healthy cùng loạt trend nào khuấy đảo mạng xã hội?",
-      "summary": "Muốn xin tiền người yêu - đã có meme chú chó, thèm món lạ - có ngay tôm đập Quảng Đông, còn mê trà sữa thì tự pha tại nhà theo công thức đang hot. Loạt trend thú vị này đang rủ rê giới trẻ nhập cuộc trên mạng xã hội tuần qua.",
-      "url": "https://tuoitre.vn/tom-dap-quang-dong-tra-sua-healthy-cung-loat-trend-nao-khuay-dao-mang-xa-hoi-100261218111459358.htm",
-      "pubDate": "19/12/2026 07:34",
-      "timestamp": 1797640461841,
-      "isLive": true
-    },
-    {
-      "id": "gh-tuoitre-all-3-1797640461841",
-      "source": "tuoitre",
-      "category": "all",
-      "title": "Ông Medvedev cảnh báo AI xâm nhập hệ thống hạt nhân có thể gây thảm họa toàn cầu",
-      "summary": "Phó chủ tịch Hội đồng An ninh Nga Dmitry Medvedev kêu gọi các nước đạt được một thỏa thuận toàn cầu, trước nguy cơ AI xâm nhập vào các hệ thống hạt nhân.",
-      "url": "https://tuoitre.vn/ong-medvedev-canh-bao-ai-xam-nhap-he-thong-hat-nhan-co-the-gay-tham-hoa-toan-cau-100261219062413788.htm",
-      "pubDate": "19/12/2026 07:34",
-      "timestamp": 1797640461841,
-      "isLive": true
-    },
-    {
-      "id": "gh-tuoitre-all-4-1797640461841",
-      "source": "tuoitre",
-      "category": "all",
-      "title": "Cần Thơ: Cháy 6 căn nhà ở chợ, đang tìm kiếm 5 người tại tiệm kinh doanh điện thoại",
-      "summary": "Vụ cháy tại chợ Trung An ở TP Cần Thơ đã được dập tắt, nhưng công tác tìm kiếm 5 người mất tích trong căn nhà kinh doanh điện thoại vẫn đang được triển khai khẩn trương.",
-      "url": "https://tuoitre.vn/can-tho-chay-6-can-nha-o-cho-dang-tim-kiem-5-nguoi-tai-tiem-kinh-doanh-dien-thoai-100261219065816702.htm",
-      "pubDate": "19/12/2026 07:34",
-      "timestamp": 1797640461841,
-      "isLive": true
-    },
-    {
-      "id": "gh-tuoitre-all-5-1797640461841",
-      "source": "tuoitre",
-      "category": "all",
-      "title": "Robert Downey Jr. kiếm được bao nhiêu tiền qua từng phim Marvel?",
-      "summary": "Sau hơn một thập kỷ gắn bó với Vũ trụ Điện ảnh Marvel, Robert Downey Jr. được cho là đã thu về hàng trăm triệu USD, chưa kể những khoản thưởng dựa trên doanh thu phòng vé.",
-      "url": "https://tuoitre.vn/robert-downey-jr-kiem-duoc-bao-nhieu-tien-qua-tung-phim-marvel-100261218201625899.htm",
-      "pubDate": "19/12/2026 07:34",
-      "timestamp": 1797640461841,
-      "isLive": true
-    },
-    {
-      "id": "gh-tuoitre-all-6-1797640461841",
-      "source": "tuoitre",
-      "category": "all",
-      "title": "Bác yêu cầu phủ nhận quan hệ cha con giữa NSƯT Vũ Linh và Hồng Loan, tòa dựa căn cứ nào?",
-      "summary": "Tòa phúc thẩm xác định bà Võ Thị Hồng Loan là con nuôi hợp pháp, người thừa kế hàng thứ nhất và duy nhất của nghệ sĩ Vũ Linh. Những yêu cầu phủ nhận quan hệ cha con nuôi, hủy giấy khai nhận nuôi con nuôi và giấy khai sinh của bà Loan không ",
-      "url": "https://tuoitre.vn/bac-yeu-cau-phu-nhan-quan-he-cha-con-giua-nsut-vu-linh-va-hong-loan-toa-dua-can-cu-nao-100261218212150856.htm",
-      "pubDate": "19/12/2026 07:34",
-      "timestamp": 1797640461841,
-      "isLive": true
-    },
-    {
-      "id": "gh-tuoitre-all-7-1797640461841",
-      "source": "tuoitre",
-      "category": "all",
-      "title": "Dự đoán tỉ số Ngoại hạng Anh: Tottenham gây bất ngờ trước Liverpool",
-      "summary": "Liverpool có lợi thế sân nhà và đón những trụ cột trở lại. Tuy nhiên, Tottenham vẫn đủ khả năng gây bất ngờ tại Anfield.",
-      "url": "https://tuoitre.vn/du-doan-ti-so-ngoai-hang-anh-tottenham-gay-bat-ngo-truoc-liverpool-100261218151225669.htm",
-      "pubDate": "19/12/2026 07:34",
-      "timestamp": 1797640461841,
-      "isLive": true
-    },
-    {
-      "id": "gh-tuoitre-edu-0-1797640459942",
+      "id": "gh-tuoitre-edu-1-1797644164087",
       "source": "tuoitre",
       "category": "edu",
       "title": "Tăng tiền hỗ trợ ăn trưa cho một số nhóm trẻ mầm non lên 360.000 đồng/tháng",
       "summary": "Nghị định mới nâng mức hỗ trợ tiền ăn trưa cho trẻ mầm non thuộc diện chính sách từ 160.000 đồng lên 360.000 đồng mỗi tháng, áp dụng từ ngày 1-2-2027.",
       "url": "https://tuoitre.vn/tang-tien-ho-tro-an-trua-cho-mot-so-nhom-tre-mam-non-len-360000-dong-thang-100261218223139739.htm",
-      "pubDate": "19/12/2026 07:34",
-      "timestamp": 1797640459942,
+      "pubDate": "19/12/2026 08:36",
+      "timestamp": 1797644164087,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-edu-1-1797640459942",
+      "id": "gh-tuoitre-edu-2-1797644164087",
       "source": "tuoitre",
       "category": "edu",
       "title": "Sửa chương trình ngữ văn theo hướng giảm tải số lượng, độ khó ở từng bậc học ra sao?",
       "summary": "Tối 18-12, PGS.TS Bùi Mạnh Hùng, Trưởng ban chỉnh sửa chương trình giáo dục phổ thông môn ngữ văn chia sẻ về dự thảo điều chỉnh chương trình môn ngữ văn ở bậc phổ thông",
       "url": "https://tuoitre.vn/sua-chuong-trinh-ngu-van-theo-huong-giam-tai-so-luong-do-kho-o-tung-bac-hoc-ra-sao-100261218191057064.htm",
-      "pubDate": "19/12/2026 07:34",
-      "timestamp": 1797640459942,
+      "pubDate": "19/12/2026 08:36",
+      "timestamp": 1797644164087,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-edu-2-1797640459942",
+      "id": "gh-tuoitre-edu-3-1797644164087",
       "source": "tuoitre",
       "category": "edu",
       "title": "Hơn 4.400 sinh viên Trường ĐH Nguyễn Tất Thành học tại Tòa soạn Báo Tuổi Trẻ",
       "summary": "Chiều 18-12, Trường đại học Nguyễn Tất Thành và Báo Tuổi Trẻ đã tổ chức buổi sơ kết hoạt động hợp tác đào tạo giữa hai đơn vị. Sau gần 3 năm triển khai, chương trình đã thu hút 4.446 sinh viên học tập thực chiến tại tòa soạn và hướng tới nâ",
       "url": "https://tuoitre.vn/hon-4400-sinh-vien-truong-dh-nguyen-tat-thanh-hoc-tai-toa-soan-bao-tuoi-tre-10026121818320688.htm",
-      "pubDate": "19/12/2026 07:34",
-      "timestamp": 1797640459942,
+      "pubDate": "19/12/2026 08:36",
+      "timestamp": 1797644164087,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-edu-3-1797640459942",
+      "id": "gh-tuoitre-edu-4-1797644164087",
       "source": "tuoitre",
       "category": "edu",
       "title": "1.808 sinh viên sư phạm phải bồi hoàn hơn 80 tỉ đồng, chỉ mới thu hồi được 34%",
       "summary": "1.808 sinh viên thuộc diện phải bồi hoàn với tổng kinh phí khoảng 80,7 tỉ đồng, nhưng số tiền thu hồi thực tế mới đạt khoảng 34%, theo Bộ Giáo dục và Đào tạo.",
       "url": "https://tuoitre.vn/1808-sinh-vien-su-pham-phai-boi-hoan-hon-80-ti-dong-chi-moi-thu-hoi-duoc-34-100261218161100738.htm",
-      "pubDate": "19/12/2026 07:34",
-      "timestamp": 1797640459942,
+      "pubDate": "19/12/2026 08:36",
+      "timestamp": 1797644164087,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-edu-4-1797640459942",
+      "id": "gh-tuoitre-edu-5-1797644164087",
       "source": "tuoitre",
       "category": "edu",
       "title": "Nam sinh THPT chuyên Lê Quý Đôn Đà Nẵng được tặng Huân chương Lao động",
       "summary": "Phan Đình Triết, cựu học sinh Trường THPT chuyên Lê Quý Đôn, được Chủ tịch nước tặng Huân chương Lao động hạng ba sau thành tích tại Olympic trí tuệ nhân tạo quốc tế.",
       "url": "https://tuoitre.vn/nam-sinh-thpt-chuyen-le-quy-don-da-nang-duoc-tang-huan-chuong-lao-dong-100261218193241849.htm",
-      "pubDate": "19/12/2026 07:34",
-      "timestamp": 1797640459942,
+      "pubDate": "19/12/2026 08:36",
+      "timestamp": 1797644164087,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-edu-5-1797640459942",
+      "id": "gh-tuoitre-edu-6-1797644164087",
       "source": "tuoitre",
       "category": "edu",
       "title": "Thêm giải pháp bảo vệ sinh viên ký túc xá Đại học Quốc gia TP.HCM trước lừa đảo trực tuyến",
       "summary": "Đại tá Trần Hồng Minh, Phó Giám đốc Công an TP.HCM, đề nghị các đơn vị phối hợp đẩy mạnh tuyên truyền, ứng dụng công nghệ giúp sinh viên nhận diện các thủ đoạn lừa đảo trực tuyến và phòng chống ma túy học đường.",
       "url": "https://tuoitre.vn/them-giai-phap-bao-ve-sinh-vien-ky-tuc-xa-dai-hoc-quoc-gia-tphcm-truoc-lua-dao-truc-tuyen-100261218172811054.htm",
-      "pubDate": "19/12/2026 07:34",
-      "timestamp": 1797640459942,
+      "pubDate": "19/12/2026 08:36",
+      "timestamp": 1797644164087,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-edu-6-1797640459942",
+      "id": "gh-tuoitre-edu-7-1797644164087",
       "source": "tuoitre",
       "category": "edu",
       "title": "TP.HCM tiếp tục miễn phí sách giáo khoa, ưu tiên tái sử dụng sách",
       "summary": "Sở GD-ĐT TP.HCM yêu cầu các trường rà soát, tái sử dụng sách giáo khoa đã trang bị, vận động học sinh tặng sách cho khóa sau nhằm tránh lãng phí ngân sách.",
       "url": "https://tuoitre.vn/tphcm-tiep-tuc-mien-phi-sach-giao-khoa-uu-tien-tai-su-dung-sach-100261218155952922.htm",
-      "pubDate": "19/12/2026 07:34",
-      "timestamp": 1797640459942,
+      "pubDate": "19/12/2026 08:36",
+      "timestamp": 1797644164087,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-edu-7-1797640459942",
-      "source": "tuoitre",
-      "category": "edu",
-      "title": "Cuộc thi Mizuiku 2026: Nuôi dưỡng ý thức bảo vệ môi trường từ những sân chơi thiếu nhi",
-      "summary": "Thông qua cuộc thi Mizuiku 2026, học sinh có cơ hội tìm hiểu về giá trị của nguồn nước và thể hiện suy nghĩ về bảo vệ môi trường qua những bức tranh.",
-      "url": "https://tuoitre.vn/cuoc-thi-mizuiku-2026-nuoi-duong-y-thuc-bao-ve-moi-truong-tu-nhung-san-choi-thieu-nhi-100261218162721414.htm",
-      "pubDate": "19/12/2026 07:34",
-      "timestamp": 1797640459942,
-      "isLive": true
-    },
-    {
-      "id": "gh-thanhnien-all-0-1797640260000",
+      "id": "gh-thanhnien-all-0-1797643800000",
       "source": "thanhnien",
       "category": "all",
-      "title": "Cô gái thu nhỏ những xe hàng rong, bán hơn 1.000 chiếc mỗi tháng",
-      "summary": "Từ bỏ công việc văn phòng với mức lương ổn định, Trần Ngọc Minh Châu (29 tuổi, ngụ P.Bình Lợi, TP.HCM) rẽ hướng sang khởi nghiệp với đam mê làm mô hình. Châu gói ghém ký ức đường phố vào từng mô hình xe hàng rong thu nhỏ, mỗi tháng bán hơn ",
-      "url": "https://thanhnien.vn/co-gai-thu-nho-nhung-xe-hang-rong-ban-hon-1000-chiec-moi-thang-1852612181959499.htm",
-      "pubDate": "19/12/2026 07:31",
-      "timestamp": 1797640260000,
+      "title": "Chi tiết 1.113 vị trí việc làm công chức, viên chức đề xuất từ 2027",
+      "summary": "Bộ Nội vụ đề xuất 797 vị trí việc làm công chức, 316 vị trí việc làm viên chức, áp dụng thống nhất trong toàn hệ thống chính trị từ 1.1.2027.",
+      "url": "https://thanhnien.vn/chi-tiet-1113-vi-tri-viec-lam-cong-chuc-vien-chuc-de-xuat-tu-2027-18526121907535463.htm",
+      "pubDate": "19/12/2026 08:30",
+      "timestamp": 1797643800000,
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-edu-0-1797640200000",
+      "id": "gh-thanhnien-all-1-1797643440000",
+      "source": "thanhnien",
+      "category": "all",
+      "title": "Cơm nguội, thức ăn thừa: Bác sĩ chỉ 6 mẹo bảo quản, hâm nóng an toàn",
+      "summary": "Cơm nguội và thức ăn thừa nếu bảo quản, hâm nóng không đúng cách có thể tạo điều kiện cho vi khuẩn phát triển, làm tăng nguy cơ ngộ độc thực phẩm. Bác sĩ hướng dẫn 6 mẹo giúp sử dụng an toàn.",
+      "url": "https://thanhnien.vn/com-nguoi-thuc-an-thua-bac-si-chi-6-meo-bao-quan-ham-nong-an-toan-185261218130210884.htm",
+      "pubDate": "19/12/2026 08:24",
+      "timestamp": 1797643440000,
+      "isLive": true
+    },
+    {
+      "id": "gh-thanhnien-all-2-1797643380000",
+      "source": "thanhnien",
+      "category": "all",
+      "title": "Giá xăng dầu hôm nay 19.12.2026: Tuần tăng mạnh hơn 6%",
+      "summary": "Giá dầu thế giới có một tuần tăng mạnh hơn 5% do căng thẳng tại Trung Đông leo thang. Trong nước, giá xăng dầu duy trì mức thấp sau nhiều phiên giảm liên tiếp nhưng dự báo tuần tới có thể tăng trở lại.",
+      "url": "https://thanhnien.vn/gia-xang-dau-hom-nay-19122026-tuan-tang-manh-hon-6-18526121907552865.htm",
+      "pubDate": "19/12/2026 08:23",
+      "timestamp": 1797643380000,
+      "isLive": true
+    },
+    {
+      "id": "gh-thanhnien-all-3-1797642720000",
+      "source": "thanhnien",
+      "category": "all",
+      "title": "Bệnh viện Trung ương Huế cơ sở 2 duy trì tỷ lệ hài lòng 99%",
+      "summary": "Sau 10 năm tiếp nhận và phát triển, Bệnh viện Trung ương Huế cơ sở 2 không chỉ vươn lên làm chủ nhiều kỹ thuật cao như ghép thận, can thiệp tim mạch mà còn duy trì tỷ lệ hài lòng của người bệnh trên 99%.",
+      "url": "https://thanhnien.vn/benh-vien-trung-uong-hue-co-so-2-duy-tri-ty-le-hai-long-99-185261218190252737.htm",
+      "pubDate": "19/12/2026 08:12",
+      "timestamp": 1797642720000,
+      "isLive": true
+    },
+    {
+      "id": "gh-thanhnien-all-4-1797642420000",
+      "source": "thanhnien",
+      "category": "all",
+      "title": "Môi giới bất động sản nghỉ tết sớm",
+      "summary": "Dù còn gần 1,5 tháng nữa mới đến Tết Nguyên đán thế nhưng nhiều sàn giao dịch bất động sản đã rục rịch cho nhân viên nghỉ tết sớm. Lí do là thanh khoản thị trường xuống thấp trong khi các chi phí hoạt động của doanh nghiệp tăng cao.",
+      "url": "https://thanhnien.vn/moi-gioi-bat-dong-san-nghi-tet-som-185261218182009054.htm",
+      "pubDate": "19/12/2026 08:07",
+      "timestamp": 1797642420000,
+      "isLive": true
+    },
+    {
+      "id": "gh-thanhnien-all-5-1797642300000",
+      "source": "thanhnien",
+      "category": "all",
+      "title": "Một xã ở Đà Nẵng thu ngân sách hơn 12.700 tỉ đồng",
+      "summary": "Năm 2026, tổng thu ngân sách nhà nước trên địa bàn xã Núi Thành ở phía nam thành phố Đà Nẵng, nơi tập trung nhiều dự án lớn thuộc Khu kinh tế mở Chu Lai, ước đạt hơn 12.759 tỉ đồng.",
+      "url": "https://thanhnien.vn/mot-xa-o-da-nang-thu-ngan-sach-hon-12700-ti-dong-185261218165455822.htm",
+      "pubDate": "19/12/2026 08:05",
+      "timestamp": 1797642300000,
+      "isLive": true
+    },
+    {
+      "id": "gh-thanhnien-all-6-1797642060000",
+      "source": "thanhnien",
+      "category": "all",
+      "title": "Công chiếu 5 phim ngắn xuất sắc tại Dự án phim ngắn CJ 2026",
+      "summary": "Sau gần 8 tháng triển khai, Dự án phim ngắn CJ 2026 chính thức khép lại với lễ bế mạc và công chiếu 5 tác phẩm của các đạo diễn trẻ vào chiều 18.12 tại TP.HCM.",
+      "url": "https://thanhnien.vn/cong-chieu-5-phim-ngan-xuat-sac-tai-du-an-phim-ngan-cj-2026-185261219061032213.htm",
+      "pubDate": "19/12/2026 08:01",
+      "timestamp": 1797642060000,
+      "isLive": true
+    },
+    {
+      "id": "gh-thanhnien-all-7-1797642060000",
+      "source": "thanhnien",
+      "category": "all",
+      "title": "Từ 'đứng lên kháng chiến' đến 'đứng lên kiến quốc'",
+      "summary": "80 năm đã qua, tiếng súng đêm 19.12 ở Hà Nội đã lùi vào lịch sử nhưng lời kêu gọi toàn quốc kháng chiến của Bác thì chưa bao giờ cũ. Hôm nay, lời kêu gọi ấy vẫn đang thôi thúc chúng ta đứng lên dựng nước.",
+      "url": "https://thanhnien.vn/tu-dung-len-khang-chien-den-dung-len-kien-quoc-185261210190415048.htm",
+      "pubDate": "19/12/2026 08:01",
+      "timestamp": 1797642060000,
+      "isLive": true
+    },
+    {
+      "id": "gh-thanhnien-edu-0-1797641100000",
+      "source": "thanhnien",
+      "category": "edu",
+      "title": "480 học sinh tranh tài tại Hội diễn \"Giai điệu tuổi hồng\" toàn quốc năm 2026",
+      "summary": "Hội diễn văn nghệ \"Giai điệu tuổi hồng\" toàn quốc dành cho học sinh phổ thông lần thứ 8 năm 2026 quy tụ 480 học sinh đến từ nhiều vùng miền.",
+      "url": "https://thanhnien.vn/480-hoc-sinh-tranh-tai-tai-hoi-dien-giai-dieu-tuoi-hong-toan-quoc-nam-2026-185261219011949732.htm",
+      "pubDate": "19/12/2026 07:45",
+      "timestamp": 1797641100000,
+      "isLive": true
+    },
+    {
+      "id": "gh-thanhnien-edu-1-1797640200000",
       "source": "thanhnien",
       "category": "edu",
       "title": "Cùng giới luật gỡ nút thắt tranh chấp qua tọa đàm về Trọng tài Thương mại ở DTU",
@@ -201,62 +289,7 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-all-2-1797639900000",
-      "source": "thanhnien",
-      "category": "all",
-      "title": "Tăng cường hợp tác giữa Việt Nam với Hàn Quốc, Campuchia",
-      "summary": "Chiều 18.12, tại Nhà Quốc hội, Chủ tịch Quốc hội Trần Thanh Mẫn đã tiếp Đại sứ đặc mệnh toàn quyền Đại Hàn Dân Quốc tại Việt Nam Lee Mi Yon đến chào nhân dịp bắt đầu nhiệm kỳ công tác tại Việt Nam.",
-      "url": "https://thanhnien.vn/tang-cuong-hop-tac-giua-viet-nam-voi-han-quoc-campuchia-185261218225959786.htm",
-      "pubDate": "19/12/2026 07:25",
-      "timestamp": 1797639900000,
-      "isLive": true
-    },
-    {
-      "id": "gh-thanhnien-all-3-1797639660000",
-      "source": "thanhnien",
-      "category": "all",
-      "title": "Đảm bảo an toàn người bệnh trở nên cấp thiết",
-      "summary": "Nâng cao chất lượng khám, chữa bệnh và an toàn người bệnh; hoàn thiện hệ thống tiêu chuẩn chất lượng, đặt ra yêu cầu chuyển đổi từ tư duy tuân thủ sang quản trị chất lượng toàn diện, từ xử lý sự cố sang chủ động phòng ngừa rủi ro.",
-      "url": "https://thanhnien.vn/dam-bao-an-toan-nguoi-benh-tro-nen-cap-thiet-185261219065202323.htm",
-      "pubDate": "19/12/2026 07:21",
-      "timestamp": 1797639660000,
-      "isLive": true
-    },
-    {
-      "id": "gh-thanhnien-all-4-1797639360000",
-      "source": "thanhnien",
-      "category": "all",
-      "title": "Đinh lăng quý như nhân sâm? Bác sĩ chỉ rõ điểm khác biệt",
-      "summary": "Đinh lăng thường được ví như nhân sâm nhờ chứa nhiều hoạt chất sinh học có lợi, trong khi dễ trồng, phổ biến và có giá thành thấp hơn. Tuy nhiên, liệu hai loại thảo dược này có công dụng tương đồng như nhiều người vẫn nghĩ?",
-      "url": "https://thanhnien.vn/dinh-lang-quy-nhu-nhan-sam-bac-si-chi-ro-diem-khac-biet-185261218143605371.htm",
-      "pubDate": "19/12/2026 07:16",
-      "timestamp": 1797639360000,
-      "isLive": true
-    },
-    {
-      "id": "gh-thanhnien-all-5-1797639180000",
-      "source": "thanhnien",
-      "category": "all",
-      "title": "Thủ phạm bắn chết CEO công ty bảo hiểm Mỹ lãnh án hơn 35 năm tù",
-      "summary": "Tòa án liên bang ở quận Manhattan (Mỹ) ngày 18.12 tuyên phạt Luigi Mangione hơn 35 năm tù vì vụ bắn chết Tổng giám đốc (CEO) Tập đoàn bảo hiểm y tế UnitedHealthcare Brian Thompson.",
-      "url": "https://thanhnien.vn/thu-pham-ban-chet-ceo-cong-ty-bao-hiem-my-lanh-an-hon-35-nam-tu-185261219070929454.htm",
-      "pubDate": "19/12/2026 07:13",
-      "timestamp": 1797639180000,
-      "isLive": true
-    },
-    {
-      "id": "gh-thanhnien-all-6-1797639120000",
-      "source": "thanhnien",
-      "category": "all",
-      "title": "Tin quốc tế ngày 19.12: ông Trump hé lộ khả năng gặp ông Kim Jong-un",
-      "summary": "Tổng thống Mỹ Donald Trump đề cập khả năng gặp lãnh đạo CHDCND Triều Tiên, Israel tiếp tục nóng với biểu tình bạo lực, Mỹ tuyên án người bắn chết lãnh đạo công ty bảo hiểm là một số tin tức quốc tế nổi bật ngày 19.12.",
-      "url": "https://thanhnien.vn/tin-quoc-te-ngay-1912-ong-trump-he-lo-kha-nang-gap-ong-kim-jong-un-18526121907083068.htm",
-      "pubDate": "19/12/2026 07:12",
-      "timestamp": 1797639120000,
-      "isLive": true
-    },
-    {
-      "id": "gh-thanhnien-edu-1-1797638640000",
+      "id": "gh-thanhnien-edu-2-1797638640000",
       "source": "thanhnien",
       "category": "edu",
       "title": "Đề xuất giảm nhiều yêu cầu của môn ngữ văn",
@@ -267,18 +300,7 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-all-7-1797638640000",
-      "source": "thanhnien",
-      "category": "all",
-      "title": "TP.HCM duyệt dự án bồi thường kênh Hàng Bàng hơn 3.600 tỉ đồng",
-      "summary": "Dự án cải tạo kênh Hàng Bàng giai đoạn 3 ảnh hưởng 391 trường hợp tại phường Bình Tây và Bình Tiên, tổng vốn bồi thường hơn 3.600 tỉ đồng.",
-      "url": "https://thanhnien.vn/tphcm-duyet-du-an-boi-thuong-kenh-hang-bang-hon-3600-ti-dong-185261218204223374.htm",
-      "pubDate": "19/12/2026 07:04",
-      "timestamp": 1797638640000,
-      "isLive": true
-    },
-    {
-      "id": "gh-thanhnien-edu-2-1797633900000",
+      "id": "gh-thanhnien-edu-3-1797633900000",
       "source": "thanhnien",
       "category": "edu",
       "title": "Chọn người đứng đầu ĐH: Đừng để 'chiếc áo đồng phục' cản bước người tài",
@@ -289,7 +311,7 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-edu-3-1797608160000",
+      "id": "gh-thanhnien-edu-4-1797608160000",
       "source": "thanhnien",
       "category": "edu",
       "title": "Nhà thiết kế Sĩ Hoàng trăn trở về 'bài toán' đầu tư phát triển văn hóa Việt",
@@ -300,7 +322,7 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-edu-4-1797603600000",
+      "id": "gh-thanhnien-edu-5-1797603600000",
       "source": "thanhnien",
       "category": "edu",
       "title": "'Học lịch sử để biết mình cần làm gì cho đất nước hôm nay và mai sau'",
@@ -311,7 +333,7 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-edu-5-1797595020000",
+      "id": "gh-thanhnien-edu-6-1797595020000",
       "source": "thanhnien",
       "category": "edu",
       "title": "Báo Thanh Niên ký kết hợp tác với Trường ĐH Công nghiệp TP.HCM",
@@ -322,7 +344,7 @@
       "isLive": true
     },
     {
-      "id": "gh-cand-edu-6-1797582080000",
+      "id": "gh-cand-edu-5-1797582080000",
       "source": "cand",
       "category": "edu",
       "title": "Đàm phán Mỹ - Iran bế tắc, căng thẳng tại eo biển Hormuz tiếp tục leo thang",
@@ -333,7 +355,7 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-edu-6-1797579960000",
+      "id": "gh-thanhnien-edu-7-1797579960000",
       "source": "thanhnien",
       "category": "edu",
       "title": "TP.HCM có thông báo mới về miễn phí sách giáo khoa cho học sinh",
@@ -341,17 +363,6 @@
       "url": "https://thanhnien.vn/tphcm-co-thong-bao-moi-ve-mien-phi-sach-giao-khoa-cho-hoc-sinh-185261218141629114.htm",
       "pubDate": "18/12/2026 14:46",
       "timestamp": 1797579960000,
-      "isLive": true
-    },
-    {
-      "id": "gh-thanhnien-edu-7-1797578520000",
-      "source": "thanhnien",
-      "category": "edu",
-      "title": "Học sinh Cần Thơ chế tạo robot ứng dụng AI gom rác trên sông, biết 'chừa' cá",
-      "summary": "Từ ý tưởng làm máy chỉ vớt rác, không cuốn nhầm cá, hai học sinh Cần Thơ dành một năm chế tạo ra AquaRobot ứng dụng trí tuệ nhân tạo (AI). Đề tài vừa đoạt giải nhất cuộc thi khoa học, kỹ thuật cấp thành phố.",
-      "url": "https://thanhnien.vn/hoc-sinh-can-tho-che-tao-robot-ung-dung-ai-gom-rac-tren-song-biet-chua-ca-185261218132944165.htm",
-      "pubDate": "18/12/2026 14:22",
-      "timestamp": 1797578520000,
       "isLive": true
     },
     {
@@ -366,17 +377,6 @@
       "isLive": true
     },
     {
-      "id": "gh-cand-all-7-1797565633000",
-      "source": "cand",
-      "category": "all",
-      "title": "Công an xã vượt hơn 1.000km đưa bé trai thất lạc 7 năm về với mẹ",
-      "summary": "Công an xã vượt hơn 1.000km đưa bé trai thất lạc 7 năm về với mẹ Báo Công an nhân dân",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTGdHNGhSaVo1ZDdFZXdiRVlqTjgyQi1DUWtudG43bUJoTGJmRkR3Q0VKVXNURGM4ZUhjZnFqVXh3V2dJeHdzZ0pfczItTDRrTElOc0xGRUVzTFVEa3NZOXZWNFhCYUNycGNtV2dwUXpTcW04WWZzS0tKeHJsVEp0VXJXd1czMDhNOWNycHJRaDl6U3ZfZU9xektIdw?oc=5",
-      "pubDate": "18/12/2026 10:47",
-      "timestamp": 1797565633000,
-      "isLive": true
-    },
-    {
       "id": "gh-cand-all-4-1797556401000",
       "source": "cand",
       "category": "all",
@@ -388,14 +388,14 @@
       "isLive": true
     },
     {
-      "id": "gh-cand-edu-3-1797516699000",
+      "id": "gh-cand-edu-0-1797491356000",
       "source": "cand",
       "category": "edu",
-      "title": "Tạo chuyển biến toàn diện để Y tế Công an nhân dân bứt phá",
-      "summary": "Tạo chuyển biến toàn diện để Y tế Công an nhân dân bứt phá Báo Công an nhân dân",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNT3hLWDZuRWlyYnhHa2JuUThYZm5lYUM2U3hMZWNsUnlVY3pvX1VKWm5nWWdURVlaa1RMR2VLR3pFZmxHdEZ5aGJtZnpkNmxvaEQ5bGYwMTVZX18taWcxODV1cFg1cnpIU05rMElRSjhRXzhZTFNGbUdxMTRvUkc3T3lXT21YS19YMUxLVWdRdEluR2ww?oc=5",
-      "pubDate": "17/12/2026 21:11",
-      "timestamp": 1797516699000,
+      "title": "Dấu mốc quan trọng, mở rộng triển vọng hợp tác sâu rộng Việt Nam - Hoa Kỳ",
+      "summary": "Dấu mốc quan trọng, mở rộng triển vọng hợp tác sâu rộng Việt Nam - Hoa Kỳ Báo Công an nhân dân",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaTBFTmZicnlJRnAzSzFlTGUwVG5wSVdHVjZORUk2Ti1OSzNRUmp0Wk1HNTZSNTBRZ1A0azg0dDAtQlhiRUI2YVNZMDlJa01sVGNDdXdmTUxRMGhJT2JlQ0twbXR1WDNraW5uSnBRU2VFZ2VyNXhlSzRidC13WTRwSkstU2FrVVVpSFlPRm5OMWlvaGpudEVJbnJlalROUXAwYjU0Vg?oc=5",
+      "pubDate": "17/12/2026 14:09",
+      "timestamp": 1797491356000,
       "isLive": true
     }
   ]
