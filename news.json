@@ -1,185 +1,229 @@
 {
-  "updatedAt": "06:46:03 — 20/12/2026",
-  "updatedTimestamp": 1797723963475,
+  "updatedAt": "07:07:43 — 20/12/2026",
+  "updatedTimestamp": 1797725263006,
   "articles": [
     {
-      "id": "gh-tuoitre-all-0-1797723962584",
+      "id": "gh-tuoitre-all-0-1797725262023",
+      "source": "tuoitre",
+      "category": "all",
+      "title": "Raphinha lập 2 kỷ lục, đưa Barca bỏ xa Real Madrid 11 điểm",
+      "summary": "Dù chỉ còn 10 người từ phút 38 nhưng Barca vẫn đè bẹp Real Sociedad 3-0. Trong đó, Raphinha trở thàng người hùng với cú đúp và một kiến tạo.",
+      "url": "https://tuoitre.vn/raphinha-lap-2-ky-luc-dua-barca-bo-xa-real-madrid-11-diem-100261220053052317.htm",
+      "pubDate": "20/12/2026 07:07",
+      "timestamp": 1797725262023,
+      "isLive": true
+    },
+    {
+      "id": "gh-tuoitre-all-1-1797725262023",
+      "source": "tuoitre",
+      "category": "all",
+      "title": "Dự đoán tỉ số Ngoại hạng Anh: Arsenal 'đẩy' Man United lún sâu khủng hoảng",
+      "summary": "Arsenal đã chắc chắn đón Giáng sinh ở ngôi đầu bảng Ngoại hạng Anh. Còn Man United có thể rơi xuống chót bảng ngay trước giờ bóng lăn trên sân Emirates.",
+      "url": "https://tuoitre.vn/du-doan-ti-so-ngoai-hang-anh-arsenal-day-man-united-lun-sau-khung-hoang-100261219174426674.htm",
+      "pubDate": "20/12/2026 07:07",
+      "timestamp": 1797725262023,
+      "isLive": true
+    },
+    {
+      "id": "gh-tuoitre-all-2-1797725262023",
+      "source": "tuoitre",
+      "category": "all",
+      "title": "Lịch trực tiếp vòng 13 V-League: CLB Hà Nội 'đại chiến' Nam Định",
+      "summary": "Lúc 19h15 ngày 21-12, CLB Hà Nội tiếp đón đội đầu bảng Thép Xanh Nam Định trên sân Hàng Đẫy ở vòng 13 V-League 2026-2027.",
+      "url": "https://tuoitre.vn/lich-truc-tiep-vong-13-v-league-clb-ha-noi-dai-chien-nam-dinh-100261219155026799.htm",
+      "pubDate": "20/12/2026 07:07",
+      "timestamp": 1797725262023,
+      "isLive": true
+    },
+    {
+      "id": "gh-tuoitre-all-3-1797725262023",
       "source": "tuoitre",
       "category": "all",
       "title": "Cody Gakpo lập cú đúp đưa Liverpool lên vị trí thứ ba",
       "summary": "Tiền đạo người Hà Lan Cody Gakpo đã giúp Liverpool đánh bại Tottenham 2-1 trên sân nhà Anfield, qua đó đưa đoàn quân của HLV Andoni Iraola vươn lên vị trí thứ ba tại Premier League.",
       "url": "https://tuoitre.vn/cody-gakpo-lap-cu-dup-dua-liverpool-len-vi-tri-thu-ba-100261220050235939.htm",
-      "pubDate": "20/12/2026 06:46",
-      "timestamp": 1797723962584,
+      "pubDate": "20/12/2026 07:07",
+      "timestamp": 1797725262023,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-all-1-1797723962584",
+      "id": "gh-tuoitre-all-4-1797725262023",
       "source": "tuoitre",
       "category": "all",
       "title": "Thời tiết hôm nay 20-12: Bắc Bộ rét đậm, Trung Bộ mưa lớn trên 200mm",
       "summary": "Ảnh hưởng không khí lạnh mạnh nên thời tiết Bắc Bộ rét đậm rét hại, nhiệt độ giảm sâu. Trung Bộ mưa lớn, còn Nam Bộ vẫn oi bức như mùa hè.",
       "url": "https://tuoitre.vn/thoi-tiet-hom-nay-20-12-bac-bo-ret-dam-trung-bo-mua-lon-tren-200mm-100261219165135308.htm",
-      "pubDate": "20/12/2026 06:46",
-      "timestamp": 1797723962584,
+      "pubDate": "20/12/2026 07:07",
+      "timestamp": 1797725262023,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-all-2-1797723962584",
+      "id": "gh-tuoitre-all-5-1797725262023",
       "source": "tuoitre",
       "category": "all",
       "title": "Tin tức sáng 20-12: TP.HCM rà soát hộ nghèo, cận nghèo, mới thoát nghèo; Đồng Nai tuyển nhiều lao động",
       "summary": "Tin tức đáng chú ý: TP.HCM rà soát hộ nghèo, cận nghèo, mới thoát nghèo; Đồng Nai tuyển nhiều lao động; TP.HCM tăng cường kiểm tra cơ sở nuôi động vật hoang dã, chấm dứt hoạt động nuôi gấu lấy mật; Ứng dụng nhiều kỹ thuật điện quang vào điề",
       "url": "https://tuoitre.vn/tin-tuc-sang-20-12-tphcm-ra-soat-ho-ngheo-can-ngheo-moi-thoat-ngheo-dong-nai-tuyen-nhieu-lao-dong-100261219230239081.htm",
-      "pubDate": "20/12/2026 06:46",
-      "timestamp": 1797723962584,
+      "pubDate": "20/12/2026 07:07",
+      "timestamp": 1797725262023,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-all-3-1797723962584",
+      "id": "gh-tuoitre-all-6-1797725262023",
       "source": "tuoitre",
       "category": "all",
       "title": "Haaland lập cú đúp giúp Man City đánh bại Hull City",
       "summary": "Tiền đạo Erling Haaland tỏa sáng với hai bàn thắng, giúp Man City giành chiến thắng trước Hull City.",
       "url": "https://tuoitre.vn/haaland-lap-cu-dup-giup-man-city-danh-bai-hull-city-100261220002634987.htm",
-      "pubDate": "20/12/2026 06:46",
-      "timestamp": 1797723962584,
+      "pubDate": "20/12/2026 07:07",
+      "timestamp": 1797725262023,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-all-4-1797723962584",
+      "id": "gh-tuoitre-all-7-1797725262023",
       "source": "tuoitre",
       "category": "all",
       "title": "Saigontourist Group khẳng định không liên quan công ty vừa bị thu hồi giấy phép lữ hành",
       "summary": "Sau khi Cục Du lịch Quốc gia Việt Nam thu hồi giấy phép kinh doanh dịch vụ lữ hành quốc tế của Công ty TNHH Du lịch Saigon Tourism, Saigontourist Group lên tiếng khẳng định hai doanh nghiệp không có liên quan về pháp lý, sở hữu hay hoạt độn",
       "url": "https://tuoitre.vn/saigontourist-group-khang-dinh-khong-lien-quan-cong-ty-vua-bi-thu-hoi-giay-phep-lu-hanh-100261219233543905.htm",
-      "pubDate": "20/12/2026 06:46",
-      "timestamp": 1797723962584,
+      "pubDate": "20/12/2026 07:07",
+      "timestamp": 1797725262023,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-all-5-1797723962584",
-      "source": "tuoitre",
-      "category": "all",
-      "title": "Giá xăng dầu giảm gần phân nửa, làm sao để người bán cơm, hủ tiếu... chịu giảm giá bán?",
-      "summary": "Giá xăng dầu đã giảm sâu so với mức đỉnh tháng 4-2026, nhưng nhiều hàng quán từng tăng giá bán vì chi phí nhiên liệu nay vẫn giữ nguyên giá, chưa chịu giảm giá bán.",
-      "url": "https://tuoitre.vn/gia-xang-dau-giam-gan-phan-nua-lam-sao-de-nguoi-ban-com-hu-tieu-chiu-giam-gia-ban-100261219211636523.htm",
-      "pubDate": "20/12/2026 06:46",
-      "timestamp": 1797723962584,
-      "isLive": true
-    },
-    {
-      "id": "gh-tuoitre-all-6-1797723962584",
-      "source": "tuoitre",
-      "category": "all",
-      "title": "4 ô tô điện trúng giải nhất Vibrant HCMC vẫn chờ chủ nhân, 6 xe máy đã có người nhận",
-      "summary": "Tối 19-12, phiên livestream quay số lần thứ 5 của chương trình kích cầu Vibrant HCMC tiếp tục chưa tìm được chủ nhân của giải nhất cộng dồn 4 ô tô điện trị giá 1,14 tỉ đồng.",
-      "url": "https://tuoitre.vn/4-o-to-dien-trung-giai-nhat-vibrant-hcmc-van-cho-chu-nhan-6-xe-may-da-co-nguoi-nhan-100261219221751927.htm",
-      "pubDate": "20/12/2026 06:46",
-      "timestamp": 1797723962584,
-      "isLive": true
-    },
-    {
-      "id": "gh-tuoitre-all-7-1797723962584",
-      "source": "tuoitre",
-      "category": "all",
-      "title": "Huyền thoại Steven Gerrard ghi 5 bàn khi sang Việt Nam đá giao hữu",
-      "summary": "Trận giao hữu bóng đá Legends Match với sự xuất hiện của 2 huyền thoại Steven Gerrard và Eden Hazard diễn ra tại Trung tâm Hội chợ và Triển lãm Sài Gòn - SECC (TP.HCM) tối 19-12 đã tạo sức hút lớn.",
-      "url": "https://tuoitre.vn/huyen-thoai-steven-gerrard-ghi-5-ban-khi-sang-viet-nam-da-giao-huu-100261219222353199.htm",
-      "pubDate": "20/12/2026 06:46",
-      "timestamp": 1797723962584,
-      "isLive": true
-    },
-    {
-      "id": "gh-tuoitre-edu-0-1797723960494",
+      "id": "gh-tuoitre-edu-0-1797725260101",
       "source": "tuoitre",
       "category": "edu",
       "title": "Đề xuất học bù để học sinh TP.HCM nghỉ Tết trọn vẹn 2 tuần",
       "summary": "Không chỉ đề xuất dạy học online 3 ngày sau Tết, nhiều phụ huynh TP.HCM còn đưa ra những giải pháp khác nhằm giúp học sinh có kỳ nghỉ Tết Nguyên đán 2027 trọn vẹn 2 tuần.",
       "url": "https://tuoitre.vn/de-xuat-hoc-bu-de-hoc-sinh-tphcm-nghi-tet-tron-ven-2-tuan-100261219200750403.htm",
-      "pubDate": "20/12/2026 06:46",
-      "timestamp": 1797723960494,
+      "pubDate": "20/12/2026 07:07",
+      "timestamp": 1797725260101,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-edu-1-1797723960494",
+      "id": "gh-tuoitre-edu-1-1797725260101",
       "source": "tuoitre",
       "category": "edu",
       "title": "Đề xuất thành lập trường quốc tế Hàn Quốc tại Đà Nẵng, khai giảng năm 2028",
       "summary": "Đề án thành lập Trường quốc tế Hàn Quốc tại Đà Nẵng dự kiến hoàn tất thủ tục trong năm 2027, hướng đến khai giảng năm 2028.",
       "url": "https://tuoitre.vn/de-xuat-thanh-lap-truong-quoc-te-han-quoc-tai-da-nang-khai-giang-nam-2028-100261219192430091.htm",
-      "pubDate": "20/12/2026 06:46",
-      "timestamp": 1797723960494,
+      "pubDate": "20/12/2026 07:07",
+      "timestamp": 1797725260101,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-edu-2-1797723960494",
+      "id": "gh-tuoitre-edu-2-1797725260101",
       "source": "tuoitre",
       "category": "edu",
       "title": "Mẹo dùng Gemini Notebook biến bài giảng PDF thành sơ đồ tư duy trong vài bước",
       "summary": "Đến mùa ôn thi, bạn có tệp PDF bài giảng dày mấy chục trang, đọc đến đâu quên đến đó? Gemini Notebook, công cụ miễn phí của Google, có thể biến chính tệp PDF ấy thành sơ đồ tư duy tương tác, thuận tiện ôn tập.",
       "url": "https://tuoitre.vn/meo-dung-gemini-notebook-bien-bai-giang-pdf-thanh-so-do-tu-duy-trong-vai-buoc-100261219144308539.htm",
-      "pubDate": "20/12/2026 06:46",
-      "timestamp": 1797723960494,
+      "pubDate": "20/12/2026 07:07",
+      "timestamp": 1797725260101,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-edu-3-1797723960494",
+      "id": "gh-tuoitre-edu-3-1797725260101",
       "source": "tuoitre",
       "category": "edu",
       "title": "Anh ngữ AMES nói đã chuyển tiếp học viên 'gần như tất cả', người trong cuộc lên tiếng",
       "summary": "Anh ngữ AMES cho biết gần như tất cả các học viên đã được chuyển tiếp sang học tập tại các trung tâm uy tín khác sau khi loạt chi nhánh đóng cửa. Apollo xác nhận mới có hơn 350/800 phụ huynh đồng ý chuyển tiếp.",
       "url": "https://tuoitre.vn/anh-ngu-ames-noi-da-chuyen-tiep-hoc-vien-gan-nhu-tat-ca-nguoi-trong-cuoc-len-tieng-10026121913293434.htm",
-      "pubDate": "20/12/2026 06:46",
-      "timestamp": 1797723960494,
+      "pubDate": "20/12/2026 07:07",
+      "timestamp": 1797725260101,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-edu-4-1797723960494",
+      "id": "gh-tuoitre-edu-4-1797725260101",
       "source": "tuoitre",
       "category": "edu",
       "title": "'Khi nào người học sẽ rời bỏ chúng ta?'",
       "summary": "'Trong thời buổi AI này, chúng ta cố gắng giữ được vai trò của một sư phụ', GS.TS Phạm Hồng Quang nói về vai trò của người thầy với người học hiện nay.",
       "url": "https://tuoitre.vn/khi-nao-nguoi-hoc-se-roi-bo-chung-ta-100261219124959057.htm",
-      "pubDate": "20/12/2026 06:46",
-      "timestamp": 1797723960494,
+      "pubDate": "20/12/2026 07:07",
+      "timestamp": 1797725260101,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-edu-5-1797723960494",
+      "id": "gh-tuoitre-edu-5-1797725260101",
       "source": "tuoitre",
       "category": "edu",
       "title": "Nghỉ Tết 2027: Phụ huynh TP.HCM đề xuất học online 3 ngày sau Tết",
       "summary": "Nhiều phụ huynh, giáo viên ở TP.HCM đề xuất Sở Giáo dục và Đào tạo cho phép các trường tiểu học, THCS, THPT dạy học trực tuyến vào các ngày mùng 6, 7 và 8 tháng giêng năm 2027, nhằm giúp học sinh có thêm thời gian sum họp cùng gia đình sau ",
       "url": "https://tuoitre.vn/nghi-tet-2027-phu-huynh-tphcm-de-xuat-hoc-online-3-ngay-sau-tet-100261219120512012.htm",
-      "pubDate": "20/12/2026 06:46",
-      "timestamp": 1797723960494,
+      "pubDate": "20/12/2026 07:07",
+      "timestamp": 1797725260101,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-edu-6-1797723960494",
+      "id": "gh-tuoitre-edu-6-1797725260101",
       "source": "tuoitre",
       "category": "edu",
       "title": "Vụ Chủ tịch Mặt trận xã vi phạm tuyển sinh: Trung tâm Giáo dục thường xuyên liên quan gì?",
       "summary": "Sở Giáo dục và Đào tạo Quảng Trị đang xem xét trách nhiệm của Giám đốc Trung tâm Giáo dục thường xuyên Lệ Thủy thời điểm 2004, liên quan đến vụ Chủ tịch Mặt trận xã Sen Ngư vi phạm tuyển sinh.",
       "url": "https://tuoitre.vn/vu-chu-tich-mat-tran-xa-vi-pham-tuyen-sinh-trung-tam-giao-duc-thuong-xuyen-lien-quan-gi-100261219092459696.htm",
-      "pubDate": "20/12/2026 06:46",
-      "timestamp": 1797723960494,
+      "pubDate": "20/12/2026 07:07",
+      "timestamp": 1797725260101,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-edu-7-1797723960494",
+      "id": "gh-tuoitre-edu-7-1797725260101",
       "source": "tuoitre",
       "category": "edu",
       "title": "Trường đại học Y Dược TP.HCM tham gia dự án nghiên cứu gần 6,5 triệu USD về nắng nóng",
       "summary": "Từ 267 đề xuất nghiên cứu của 9 quốc gia Đông Nam Á, dự án HEATS có sự tham gia của Trường đại học Y Dược TP.HCM được lựa chọn vào nhóm nhận tài trợ quốc tế, với tổng kinh phí dự kiến gần 6,5 triệu USD cho toàn liên minh.",
       "url": "https://tuoitre.vn/truong-dai-hoc-y-duoc-tphcm-tham-gia-du-an-nghien-cuu-gan-65-trieu-usd-ve-nang-nong-100261219082631236.htm",
-      "pubDate": "20/12/2026 06:46",
-      "timestamp": 1797723960494,
+      "pubDate": "20/12/2026 07:07",
+      "timestamp": 1797725260101,
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-all-0-1797723360000",
+      "id": "gh-thanhnien-all-0-1797724800000",
+      "source": "thanhnien",
+      "category": "all",
+      "title": "Nam sinh 23 tuổi giành học bổng tiến sĩ toàn phần tại Mỹ",
+      "summary": "Tốt nghiệp cử nhân ngành hóa học tại Trường Đại học Khoa học tự nhiên (Đại học Quốc gia TP.HCM), Nguyễn Hữu Thông giành học bổng thạc sĩ tại Thụy Điển và sau đó là học bổng nghiên cứu sinh toàn phần tại Trường Đại học Houston (Mỹ).",
+      "url": "https://thanhnien.vn/nam-sinh-23-tuoi-gianh-hoc-bong-tien-si-toan-phan-tai-my-185261219232255695.htm",
+      "pubDate": "20/12/2026 07:00",
+      "timestamp": 1797724800000,
+      "isLive": true
+    },
+    {
+      "id": "gh-thanhnien-all-1-1797724800000",
+      "source": "thanhnien",
+      "category": "all",
+      "title": "Khi Mỹ Linh 'Vẫn là tóc ngắn'",
+      "summary": "28 năm sau album Tóc ngắn đình đám, ca sĩ Mỹ Linh gây chú ý khi công bố album phòng thu tiếp theo mang tên Vẫn là tóc ngắn và tour diễn tại 4 thành phố ở Úc trong năm 2027.",
+      "url": "https://thanhnien.vn/khi-my-linh-van-la-toc-ngan-185261219204220584.htm",
+      "pubDate": "20/12/2026 07:00",
+      "timestamp": 1797724800000,
+      "isLive": true
+    },
+    {
+      "id": "gh-thanhnien-all-2-1797724800000",
+      "source": "thanhnien",
+      "category": "all",
+      "title": "Nghệ sĩ thương tiếc Hậu Hoàng: Khép lại hành trình ngắn ngủi nhưng rực rỡ",
+      "summary": "Không chỉ dừng lại ở những bản nhạc chế trăm triệu lượt xem, Hậu Hoàng được đồng nghiệp và khán giả nhớ đến nhiều hơn cả bởi tiếng cười giòn tan và luôn tràn đầy năng lượng. Hôm 19.12, nhiều nghệ sĩ nghẹn ngào đến chia buồn cùng gia đình nữ",
+      "url": "https://thanhnien.vn/nghe-si-thuong-tiec-hau-hoang-khep-lai-hanh-trinh-ngan-ngui-nhung-ruc-ro-185261219195328239.htm",
+      "pubDate": "20/12/2026 07:00",
+      "timestamp": 1797724800000,
+      "isLive": true
+    },
+    {
+      "id": "gh-thanhnien-edu-0-1797724080000",
+      "source": "thanhnien",
+      "category": "edu",
+      "title": "Dạy học tích hợp: Điều chỉnh cần dựa trên cơ sở nào?",
+      "summary": "Bộ GD-ĐT đã đưa ra dự thảo điều chỉnh Chương trình giáo dục phổ thông tổng thể, trong đó điểm đáng chú ý liên quan đến dạy học tích hợp. Vẫn như lâu nay, tiếp tục có nhiều ý kiến tranh luận xung quanh vấn đề này. Trước thực tế đó, Thanh Niê",
+      "url": "https://thanhnien.vn/day-hoc-tich-hop-dieu-chinh-can-dua-tren-co-so-nao-185261220064559089.htm",
+      "pubDate": "20/12/2026 06:48",
+      "timestamp": 1797724080000,
+      "isLive": true
+    },
+    {
+      "id": "gh-thanhnien-all-4-1797723360000",
       "source": "thanhnien",
       "category": "all",
       "title": "Saigontourist Group khẳng định không liên quan Công ty TNHH Du lịch Saigon Tourism",
@@ -190,7 +234,7 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-all-1-1797722280000",
+      "id": "gh-thanhnien-all-5-1797722280000",
       "source": "thanhnien",
       "category": "all",
       "title": "Siết mua bán lòng vòng xăng dầu",
@@ -201,7 +245,7 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-all-2-1797721560000",
+      "id": "gh-thanhnien-all-6-1797721560000",
       "source": "thanhnien",
       "category": "all",
       "title": "Luật sư Nguyễn Hữu Thọ và quan điểm 'quan hệ bằng cơ chế, không bằng hảo tâm'",
@@ -212,7 +256,7 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-all-3-1797721260000",
+      "id": "gh-thanhnien-all-7-1797721260000",
       "source": "thanhnien",
       "category": "all",
       "title": "Trung Đông chưa thoát vòng xoáy bất ổn",
@@ -223,51 +267,7 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-all-4-1797721200000",
-      "source": "thanhnien",
-      "category": "all",
-      "title": "Mạch ngầm kiều hối",
-      "summary": "Mỗi dịp tết đến xuân về, nhiều gia đình nhận được kiều hối từ người thân ở nước ngoài gửi về, và đây là dòng vốn \"vàng\" góp phần phát triển kinh tế - xã hội của đất nước nhiều năm qua.",
-      "url": "https://thanhnien.vn/mach-ngam-kieu-hoi-185261219220111768.htm",
-      "pubDate": "20/12/2026 06:00",
-      "timestamp": 1797721200000,
-      "isLive": true
-    },
-    {
-      "id": "gh-thanhnien-all-5-1797721200000",
-      "source": "thanhnien",
-      "category": "all",
-      "title": "Ông Tạ, vùng 'đất lành chim đậu'",
-      "summary": "Xin được bắt đầu bài viết với một tấm ảnh màu chợ Ông Tạ trước Tết Mậu Thân 1968, do Harold Boehlert, một người Mỹ, chụp khi đi qua đây để ra phi trường Tân Sơn Nhứt.",
-      "url": "https://thanhnien.vn/ong-ta-vung-dat-lanh-chim-dau-185261219212331561.htm",
-      "pubDate": "20/12/2026 06:00",
-      "timestamp": 1797721200000,
-      "isLive": true
-    },
-    {
-      "id": "gh-thanhnien-all-6-1797720600000",
-      "source": "thanhnien",
-      "category": "all",
-      "title": "Không chỉ là kết nối",
-      "summary": "Theo thông tin tại hội thảo quốc gia về Chính phủ số 2026 lần thứ 21 diễn ra ngày 18.12, ứng dụng Công dân số TP.HCM đã có hơn 2 triệu lượt tải.",
-      "url": "https://thanhnien.vn/khong-chi-la-ket-noi-185261219213242813.htm",
-      "pubDate": "20/12/2026 05:50",
-      "timestamp": 1797720600000,
-      "isLive": true
-    },
-    {
-      "id": "gh-thanhnien-all-7-1797720420000",
-      "source": "thanhnien",
-      "category": "all",
-      "title": "Tin tức đặc biệt trên báo in Thanh Niên 20.12.2026",
-      "summary": "Tin tức Trong giai đoạn mới, càng cần \"tinh thần Ngày Toàn quốc kháng chiến\"; Vị thiếu tướng được phong quân hàm trên đường về tiếp quản thủ đô; Washington siết chặt chiến lược kiềm chế AI của Bắc Kinh... là các thông tin bạn đọc có thể đón",
-      "url": "https://thanhnien.vn/tin-tuc-dac-biet-tren-bao-in-thanh-nien-20122026-18526121923164498.htm",
-      "pubDate": "20/12/2026 05:47",
-      "timestamp": 1797720420000,
-      "isLive": true
-    },
-    {
-      "id": "gh-thanhnien-edu-0-1797681540000",
+      "id": "gh-thanhnien-edu-1-1797681540000",
       "source": "thanhnien",
       "category": "edu",
       "title": "Thủ khoa ngành học khó tuyển là đồng tác giả bài báo Q1",
@@ -278,7 +278,7 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-edu-1-1797678480000",
+      "id": "gh-thanhnien-edu-2-1797678480000",
       "source": "thanhnien",
       "category": "edu",
       "title": "Chủ tịch Hội đồng Giáo sư ngành giáo dục: Khi nào người học rời bỏ chúng ta?",
@@ -289,7 +289,7 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-edu-2-1797670260000",
+      "id": "gh-thanhnien-edu-3-1797670260000",
       "source": "thanhnien",
       "category": "edu",
       "title": "Tranh luận lịch nghỉ tết học sinh TP.HCM: Sao không nghỉ thêm 2 ngày, tới mùng 9?",
@@ -300,7 +300,7 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-edu-3-1797659760000",
+      "id": "gh-thanhnien-edu-4-1797659760000",
       "source": "thanhnien",
       "category": "edu",
       "title": "Người mẹ trẻ 4 lần là thủ khoa, 6 năm vượt khó chinh phục tấm bằng bác sĩ",
@@ -333,7 +333,7 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-edu-4-1797648660000",
+      "id": "gh-thanhnien-edu-5-1797648660000",
       "source": "thanhnien",
       "category": "edu",
       "title": "Mỗi trường ĐH phải có ít nhất một thỏa thuận với doanh nghiệp về đào tạo AI",
@@ -344,7 +344,7 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-edu-5-1797647760000",
+      "id": "gh-thanhnien-edu-6-1797647760000",
       "source": "thanhnien",
       "category": "edu",
       "title": "Kỷ niệm ngày 22.12 ở các trường học TP.HCM: Yêu nước từ những điều bình dị",
@@ -355,7 +355,7 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-edu-6-1797641100000",
+      "id": "gh-thanhnien-edu-7-1797641100000",
       "source": "thanhnien",
       "category": "edu",
       "title": "480 học sinh tranh tài tại Hội diễn 'Giai điệu tuổi hồng' toàn quốc năm 2026",
@@ -363,17 +363,6 @@
       "url": "https://thanhnien.vn/480-hoc-sinh-tranh-tai-tai-hoi-dien-giai-dieu-tuoi-hong-toan-quoc-nam-2026-185261219011949732.htm",
       "pubDate": "19/12/2026 07:45",
       "timestamp": 1797641100000,
-      "isLive": true
-    },
-    {
-      "id": "gh-thanhnien-edu-7-1797640200000",
-      "source": "thanhnien",
-      "category": "edu",
-      "title": "Cùng giới luật gỡ nút thắt tranh chấp qua tọa đàm về Trọng tài Thương mại ở DTU",
-      "summary": "Trong bối cảnh tranh chấp thương mại ngày càng đa dạng và phức tạp, lựa chọn Trọng tài Thương mại để giải quyết các bất đồng được nhiều doanh nghiệp đặc biệt quan tâm nhờ tính linh hoạt, bảo mật và hiệu quả.",
-      "url": "https://thanhnien.vn/cung-gioi-luat-go-nut-that-tranh-chap-qua-toa-dam-ve-trong-tai-thuong-mai-o-dtu-185261218205333505.htm",
-      "pubDate": "19/12/2026 07:30",
-      "timestamp": 1797640200000,
       "isLive": true
     },
     {
@@ -396,6 +385,17 @@
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMXFEZXFhNnVWSmRwV2E1bmh3VDFiNG5mM0t1cXdkVjZrc1o0d0FNOUxkNFRLRnprcDRNcUdWRU5pckJ4cXljSnVfOEp2eWNsWUJIZGdmZjd2WE9HMUFTRnNTaE5FVElHQldfYzBqTEJMalBwNFp5R3NLR0gwbHZBajVQSThOTHFUTG5HNjJ0Nk1XeV9MSXFURDdkT1F6X0p4T0traVM1SEFKMDA3Ync?oc=5",
       "pubDate": "18/12/2026 11:53",
       "timestamp": 1797569610000,
+      "isLive": true
+    },
+    {
+      "id": "gh-cand-all-6-1797565633000",
+      "source": "cand",
+      "category": "all",
+      "title": "Công an xã vượt hơn 1.000km đưa bé trai thất lạc 7 năm về với mẹ",
+      "summary": "Công an xã vượt hơn 1.000km đưa bé trai thất lạc 7 năm về với mẹ Báo Công an nhân dân",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTGdHNGhSaVo1ZDdFZXdiRVlqTjgyQi1DUWtudG43bUJoTGJmRkR3Q0VKVXNURGM4ZUhjZnFqVXh3V2dJeHdzZ0pfczItTDRrTElOc0xGRUVzTFVEa3NZOXZWNFhCYUNycGNtV2dwUXpTcW04WWZzS0tKeHJsVEp0VXJXd1czMDhNOWNycHJRaDl6U3ZfZU9xektIdw?oc=5",
+      "pubDate": "18/12/2026 10:47",
+      "timestamp": 1797565633000,
       "isLive": true
     }
   ]
