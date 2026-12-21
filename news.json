@@ -1,185 +1,196 @@
 {
-  "updatedAt": "03:23:17 — 22/12/2026",
-  "updatedTimestamp": 1797884597538,
+  "updatedAt": "04:08:18 — 22/12/2026",
+  "updatedTimestamp": 1797887298670,
   "articles": [
     {
-      "id": "gh-tuoitre-all-0-1797884596538",
+      "id": "gh-tuoitre-all-0-1797887297524",
       "source": "tuoitre",
       "category": "all",
       "title": "Phu nhân Ngô Phương Ly và cuộc hẹn của mỹ thuật Việt Nam tại Singapore",
       "summary": "40 tác phẩm của 20 nghệ sĩ Việt Nam thuộc nhiều thế hệ đã cùng kể lại với công chúng Singapore hành trình bốn thập kỷ của đất nước hình chữ S bằng ngôn ngữ của sắc màu, chất liệu và hình khối.",
       "url": "https://tuoitre.vn/phu-nhan-ngo-phuong-ly-va-cuoc-hen-cua-my-thuat-viet-nam-tai-singapore-100261221182426678.htm",
-      "pubDate": "22/12/2026 03:23",
-      "timestamp": 1797884596538,
+      "pubDate": "22/12/2026 04:08",
+      "timestamp": 1797887297524,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-all-1-1797884596538",
+      "id": "gh-tuoitre-all-1-1797887297524",
       "source": "tuoitre",
       "category": "all",
       "title": "Tiền đạo Tuấn Hải mờ nhạt trong ngày trở lại mái nhà xưa",
       "summary": "Tiền đạo Phạm Tuấn Hải có trận đấu vất vả với CLB Hà Nội, nơi anh từng gắn bó, trưởng thành và gây dựng tên tuổi ở V-League trong gần 5 năm.",
       "url": "https://tuoitre.vn/tien-dao-tuan-hai-mo-nhat-trong-ngay-tro-lai-mai-nha-xua-100261221224627352.htm",
-      "pubDate": "22/12/2026 03:23",
-      "timestamp": 1797884596538,
+      "pubDate": "22/12/2026 04:08",
+      "timestamp": 1797887297524,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-all-2-1797884596538",
+      "id": "gh-tuoitre-all-2-1797887297524",
       "source": "tuoitre",
       "category": "all",
       "title": "Sự giúp đỡ của Việt Nam tạo tiền đề để Campuchia có hòa bình, ổn định và phát triển ngày nay",
       "summary": "Phó Thủ tướng Campuchia Neth Savoeun cảm ơn sự giúp đỡ to lớn của Đảng, Nhà nước và Nhân dân Việt Nam trong những năm qua.",
       "url": "https://tuoitre.vn/su-giup-do-cua-viet-nam-tao-tien-de-de-campuchia-co-hoa-binh-on-dinh-va-phat-trien-ngay-nay-100261221222518489.htm",
-      "pubDate": "22/12/2026 03:23",
-      "timestamp": 1797884596538,
+      "pubDate": "22/12/2026 04:08",
+      "timestamp": 1797887297524,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-all-3-1797884596538",
+      "id": "gh-tuoitre-all-3-1797887297524",
       "source": "tuoitre",
       "category": "all",
       "title": "HLV Harry Kewell: 'CLB Hà Nội tự dâng chiến thắng cho Nam Định'",
       "summary": "HLV trưởng Harry Kewell của CLB Hà Nội cho rằng các học trò của ông gần như tự thua Thép Xanh Nam Định, sau thất bại 1-3 trên sân Hàng Đẫy tại vòng 13 V-League 2026 - 2027.",
       "url": "https://tuoitre.vn/hlv-harry-kewell-clb-ha-noi-tu-dang-chien-thang-cho-nam-dinh-100261221221934588.htm",
-      "pubDate": "22/12/2026 03:23",
-      "timestamp": 1797884596538,
+      "pubDate": "22/12/2026 04:08",
+      "timestamp": 1797887297524,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-all-4-1797884596538",
+      "id": "gh-tuoitre-all-4-1797887297524",
       "source": "tuoitre",
       "category": "all",
       "title": "Bệnh viện Thái Lan tung gói khám tim ưu đãi dành cho fan Man United",
       "summary": "Trước phong độ sa sút của Man United, một hệ thống bệnh viện lớn tại Thái Lan đã có cách động viên khá độc đáo dành cho người hâm mộ đội bóng này: giảm giá khám tim mạch.",
       "url": "https://tuoitre.vn/benh-vien-thai-lan-tung-goi-kham-tim-uu-dai-danh-cho-fan-man-united-10026122122053601.htm",
-      "pubDate": "22/12/2026 03:23",
-      "timestamp": 1797884596538,
+      "pubDate": "22/12/2026 04:08",
+      "timestamp": 1797887297524,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-all-5-1797884596538",
+      "id": "gh-tuoitre-all-5-1797887297524",
       "source": "tuoitre",
       "category": "all",
       "title": "Bí thư thứ nhất Trung ương Đoàn: Phải chuyển từ đánh giá bằng số lượng hoạt động sang sản phẩm đầu ra",
       "summary": "Anh Bùi Quang Huy - Bí thư thứ nhất Trung ương Đoàn Thanh niên cộng sản Hồ Chí Minh - yêu cầu các tổ chức Đoàn phải chuyển từ việc đánh giá kết quả bằng số lượng hoạt động sang sản phẩm đầu ra.",
       "url": "https://tuoitre.vn/bi-thu-thu-nhat-trung-uong-doan-phai-chuyen-tu-danh-gia-bang-so-luong-hoat-dong-sang-san-pham-dau-ra-100261221194915089.htm",
-      "pubDate": "22/12/2026 03:23",
-      "timestamp": 1797884596538,
+      "pubDate": "22/12/2026 04:08",
+      "timestamp": 1797887297524,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-all-6-1797884596538",
+      "id": "gh-tuoitre-all-6-1797887297524",
       "source": "tuoitre",
       "category": "all",
       "title": "Thu hồi 165 sản phẩm mỹ phẩm vi phạm, riêng Cosmetic Garden có 122 sản phẩm",
       "summary": "Cục Quản lý dược, Bộ Y tế yêu cầu đình chỉ lưu hành, thu hồi toàn quốc 165 sản phẩm mỹ phẩm của ba doanh nghiệp tại Hà Nội và Phú Thọ, do vi phạm quy định về điều kiện sản xuất và công bố sản phẩm.",
       "url": "https://tuoitre.vn/thu-hoi-165-san-pham-my-pham-vi-pham-rieng-cosmetic-garden-co-122-san-pham-100261221214220983.htm",
-      "pubDate": "22/12/2026 03:23",
-      "timestamp": 1797884596538,
+      "pubDate": "22/12/2026 04:08",
+      "timestamp": 1797887297524,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-all-7-1797884596538",
+      "id": "gh-tuoitre-all-7-1797887297524",
       "source": "tuoitre",
       "category": "all",
       "title": "Quốc Cường ghi bàn sau pha rê bóng từ giữa sân giúp CLB Công An TP.HCM thắng Hải Phòng 3-1",
       "summary": "Tiền vệ Nguyễn Thái Quốc Cường ghi bàn sau pha phản công sắc lẹm, giúp CLB Công An TP.HCM thắng Hải Phòng 3-1 thuộc vòng 13 LPBank V-League 2026 - 2027.",
       "url": "https://tuoitre.vn/quoc-cuong-ghi-ban-sau-pha-re-bong-tu-giua-san-giup-clb-cong-an-tphcm-thang-hai-phong-3-1-100261221214639014.htm",
-      "pubDate": "22/12/2026 03:23",
-      "timestamp": 1797884596538,
+      "pubDate": "22/12/2026 04:08",
+      "timestamp": 1797887297524,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-edu-4-1797884594270",
-      "source": "tuoitre",
-      "category": "edu",
-      "title": "79 sinh viên y khoa Việt - Đức Trường ĐH Y khoa Phạm Ngọc Thạch vướng điều kiện sang Đức thực hành",
-      "summary": "Theo Trường đại học Y khoa Phạm Ngọc Thạch, hiện còn 79 sinh viên chương trình y khoa Việt - Đức chưa đáp ứng đầy đủ điều kiện để sang Đức thực hành năm cuối, trong khi phía đối tác đã thay đổi kế hoạch hợp tác.",
-      "url": "https://tuoitre.vn/79-sinh-vien-y-khoa-viet-duc-truong-dh-y-khoa-pham-ngoc-thach-vuong-dieu-kien-sang-duc-thuc-hanh-100261221145434555.htm",
-      "pubDate": "22/12/2026 03:23",
-      "timestamp": 1797884594270,
-      "isLive": true
-    },
-    {
-      "id": "gh-tuoitre-edu-5-1797884594270",
-      "source": "tuoitre",
-      "category": "edu",
-      "title": "Lịch nghỉ Tết Nguyên đán 2027 của sinh viên, có trường nghỉ tròn một tháng",
-      "summary": "Các trường đại học, cao đẳng đã lần lượt công bố lịch nghỉ Tết Nguyên đán Đinh Mùi 2027, với thời gian nghỉ kéo dài từ 12 - 30 ngày.",
-      "url": "https://tuoitre.vn/lich-nghi-tet-nguyen-dan-2027-cua-sinh-vien-co-truong-nghi-tron-mot-thang-100261221122619042.htm",
-      "pubDate": "22/12/2026 03:23",
-      "timestamp": 1797884594270,
-      "isLive": true
-    },
-    {
-      "id": "gh-tuoitre-edu-6-1797884594270",
-      "source": "tuoitre",
-      "category": "edu",
-      "title": "Đề kiểm tra cuối học kỳ 1 môn tiếng Việt, ngữ văn lớp 5, 9, 12 ở TP.HCM có gì?",
-      "summary": "Sáng 21-12, hơn 500.000 học sinh lớp 5, 9, 12 tại TP.HCM lần đầu làm bài kiểm tra học kỳ 1 theo đề chung của Sở Giáo dục và Đào tạo. Đề kiểm tra có nội dung gì, mức độ phân hóa ra sao?",
-      "url": "https://tuoitre.vn/de-kiem-tra-cuoi-hoc-ky-1-mon-tieng-viet-ngu-van-lop-5-9-12-o-tphcm-co-gi-100261221124538033.htm",
-      "pubDate": "22/12/2026 03:23",
-      "timestamp": 1797884594270,
-      "isLive": true
-    },
-    {
-      "id": "gh-tuoitre-edu-7-1797884594270",
-      "source": "tuoitre",
-      "category": "edu",
-      "title": "Chuyên gia: Sinh viên cần sớm hình thành 'tư duy tự hành', biết giao việc và giám sát AI",
-      "summary": "Chuyên gia cho rằng sinh viên cần học cách tổ chức công việc, giao nhiệm vụ cho AI, giám sát và chịu trách nhiệm về kết quả, gọi là tư duy tự hành.",
-      "url": "https://tuoitre.vn/chuyen-gia-sinh-vien-can-som-hinh-thanh-tu-duy-tu-hanh-biet-giao-viec-va-giam-sat-ai-100261221120455538.htm",
-      "pubDate": "22/12/2026 03:23",
-      "timestamp": 1797884594270,
-      "isLive": true
-    },
-    {
-      "id": "gh-tuoitre-edu-0-1797884594269",
+      "id": "gh-tuoitre-edu-0-1797887295953",
       "source": "tuoitre",
       "category": "edu",
       "title": "Xét thăng hạng giáo viên ở TP.HCM: công bố kết quả từ 23-12-2026",
       "summary": "TP.HCM có 26.625 nhà giáo đủ điều kiện dự xét thăng hạng trong khi tổng chỉ tiêu là 24.946 người. Thời gian công bố kết quả xét thăng hạng giáo viên ở TP.HCM từ 23 đến 25-12-2026",
       "url": "https://tuoitre.vn/xet-thang-hang-giao-vien-o-tphcm-cong-bo-ket-qua-tu-23-12-2026-1002612212054238.htm",
-      "pubDate": "22/12/2026 03:23",
-      "timestamp": 1797884594269,
+      "pubDate": "22/12/2026 04:08",
+      "timestamp": 1797887295953,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-edu-1-1797884594269",
+      "id": "gh-tuoitre-edu-1-1797887295953",
       "source": "tuoitre",
       "category": "edu",
       "title": "Phó Thủ tướng nêu hạn cuối hoàn thành các trường nội trú biên giới giai đoạn 1",
       "summary": "Kết luận của Phó Thủ tướng Lê Tiến Châu nêu rõ thời hạn hoàn thành các trường giai đoạn 1 đã được điều chỉnh nhiều lần. Trước ngày 31-12 là thời hạn cuối cùng, là căn cứ để đánh giá việc hoàn thành nhiệm vụ của địa phương.",
       "url": "https://tuoitre.vn/pho-thu-tuong-neu-han-cuoi-hoan-thanh-cac-truong-noi-tru-bien-gioi-giai-doan-1-100261221174846063.htm",
-      "pubDate": "22/12/2026 03:23",
-      "timestamp": 1797884594269,
+      "pubDate": "22/12/2026 04:08",
+      "timestamp": 1797887295953,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-edu-2-1797884594269",
+      "id": "gh-tuoitre-edu-2-1797887295953",
       "source": "tuoitre",
       "category": "edu",
       "title": "Khai trương bếp ăn học đường cho hơn 1.000 học sinh vùng biên giới",
       "summary": "Hơn 1.000 học sinh nội trú và bán trú tại xã biên giới Ia Chia, tỉnh Gia Lai sẽ được phục vụ bữa ăn đảm bảo dinh dưỡng, 2.000 suất ăn mỗi ngày.",
       "url": "https://tuoitre.vn/khai-truong-bep-an-hoc-duong-cho-hon-1000-hoc-sinh-vung-bien-gioi-100261221165109357.htm",
-      "pubDate": "22/12/2026 03:23",
-      "timestamp": 1797884594269,
+      "pubDate": "22/12/2026 04:08",
+      "timestamp": 1797887295953,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-edu-3-1797884594269",
+      "id": "gh-tuoitre-edu-3-1797887295953",
       "source": "tuoitre",
       "category": "edu",
       "title": "Nghỉ Tết 2027: Sở Giáo dục và Đào tạo TP.HCM ra công văn hướng dẫn",
       "summary": "Sở Giáo dục và Đào tạo TP.HCM vừa có công văn hướng dẫn các trường thực hiện lịch nghỉ Tết Nguyên đán Đinh Mùi 10 ngày.",
       "url": "https://tuoitre.vn/nghi-tet-2027-so-giao-duc-va-dao-tao-tphcm-ra-cong-van-huong-dan-10026122115441076.htm",
-      "pubDate": "22/12/2026 03:23",
-      "timestamp": 1797884594269,
+      "pubDate": "22/12/2026 04:08",
+      "timestamp": 1797887295953,
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-all-0-1797883740000",
+      "id": "gh-tuoitre-edu-4-1797887295953",
+      "source": "tuoitre",
+      "category": "edu",
+      "title": "79 sinh viên y khoa Việt - Đức Trường ĐH Y khoa Phạm Ngọc Thạch vướng điều kiện sang Đức thực hành",
+      "summary": "Theo Trường đại học Y khoa Phạm Ngọc Thạch, hiện còn 79 sinh viên chương trình y khoa Việt - Đức chưa đáp ứng đầy đủ điều kiện để sang Đức thực hành năm cuối, trong khi phía đối tác đã thay đổi kế hoạch hợp tác.",
+      "url": "https://tuoitre.vn/79-sinh-vien-y-khoa-viet-duc-truong-dh-y-khoa-pham-ngoc-thach-vuong-dieu-kien-sang-duc-thuc-hanh-100261221145434555.htm",
+      "pubDate": "22/12/2026 04:08",
+      "timestamp": 1797887295953,
+      "isLive": true
+    },
+    {
+      "id": "gh-tuoitre-edu-5-1797887295953",
+      "source": "tuoitre",
+      "category": "edu",
+      "title": "Lịch nghỉ Tết Nguyên đán 2027 của sinh viên, có trường nghỉ tròn một tháng",
+      "summary": "Các trường đại học, cao đẳng đã lần lượt công bố lịch nghỉ Tết Nguyên đán Đinh Mùi 2027, với thời gian nghỉ kéo dài từ 12 - 30 ngày.",
+      "url": "https://tuoitre.vn/lich-nghi-tet-nguyen-dan-2027-cua-sinh-vien-co-truong-nghi-tron-mot-thang-100261221122619042.htm",
+      "pubDate": "22/12/2026 04:08",
+      "timestamp": 1797887295953,
+      "isLive": true
+    },
+    {
+      "id": "gh-tuoitre-edu-6-1797887295953",
+      "source": "tuoitre",
+      "category": "edu",
+      "title": "Đề kiểm tra cuối học kỳ 1 môn tiếng Việt, ngữ văn lớp 5, 9, 12 ở TP.HCM có gì?",
+      "summary": "Sáng 21-12, hơn 500.000 học sinh lớp 5, 9, 12 tại TP.HCM lần đầu làm bài kiểm tra học kỳ 1 theo đề chung của Sở Giáo dục và Đào tạo. Đề kiểm tra có nội dung gì, mức độ phân hóa ra sao?",
+      "url": "https://tuoitre.vn/de-kiem-tra-cuoi-hoc-ky-1-mon-tieng-viet-ngu-van-lop-5-9-12-o-tphcm-co-gi-100261221124538033.htm",
+      "pubDate": "22/12/2026 04:08",
+      "timestamp": 1797887295953,
+      "isLive": true
+    },
+    {
+      "id": "gh-tuoitre-edu-7-1797887295953",
+      "source": "tuoitre",
+      "category": "edu",
+      "title": "Chuyên gia: Sinh viên cần sớm hình thành 'tư duy tự hành', biết giao việc và giám sát AI",
+      "summary": "Chuyên gia cho rằng sinh viên cần học cách tổ chức công việc, giao nhiệm vụ cho AI, giám sát và chịu trách nhiệm về kết quả, gọi là tư duy tự hành.",
+      "url": "https://tuoitre.vn/chuyen-gia-sinh-vien-can-som-hinh-thanh-tu-duy-tu-hanh-biet-giao-viec-va-giam-sat-ai-100261221120455538.htm",
+      "pubDate": "22/12/2026 04:08",
+      "timestamp": 1797887295953,
+      "isLive": true
+    },
+    {
+      "id": "gh-thanhnien-all-0-1797886800000",
+      "source": "thanhnien",
+      "category": "all",
+      "title": "Người phụ nữ mở quán cơm 5.000 đồng sau những ngày chăm mẹ chồng ở Bệnh viện Ung Bướu",
+      "summary": "Từng nhận những suất cơm miễn phí khi chăm sóc mẹ chồng tại bệnh viện, chị Vương Kim Long luôn mong có ngày mình cũng có thể giúp đỡ người khác. Nhiều năm sau, chị mở quán cơm chay giá từ 5.000 đồng tại TP.HCM, chấp nhận bù lỗ để duy trì ho",
+      "url": "https://thanhnien.vn/nguoi-phu-nu-mo-quan-com-5000-dong-sau-nhung-ngay-cham-me-chong-o-benh-vien-ung-buou-185261220222857411.htm",
+      "pubDate": "22/12/2026 04:00",
+      "timestamp": 1797886800000,
+      "isLive": true
+    },
+    {
+      "id": "gh-thanhnien-all-1-1797883740000",
       "source": "thanhnien",
       "category": "all",
       "title": "Toan tính mới của HLV Kim Sang-sik với bóng đá Việt Nam",
@@ -190,7 +201,7 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-all-1-1797873300000",
+      "id": "gh-thanhnien-all-2-1797873300000",
       "source": "thanhnien",
       "category": "all",
       "title": "Người bị bệnh thận có nên sử dụng mật ong không?",
@@ -201,7 +212,7 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-all-2-1797873240000",
+      "id": "gh-thanhnien-all-3-1797873240000",
       "source": "thanhnien",
       "category": "all",
       "title": "Nổi hạch không đau: Khi nào cần kiểm tra nguy cơ ung thư?",
@@ -212,7 +223,7 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-all-3-1797872400000",
+      "id": "gh-thanhnien-all-4-1797872400000",
       "source": "thanhnien",
       "category": "all",
       "title": "VFF sẽ nâng tầm bóng đá VN nhờ 600 tỉ đồng từ FIFA",
@@ -223,7 +234,7 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-all-4-1797872400000",
+      "id": "gh-thanhnien-all-5-1797872400000",
       "source": "thanhnien",
       "category": "all",
       "title": "Lịch thi đấu V-League đáng xem hôm nay: Thể Công Viettel đối đầu 'cố nhân'",
@@ -234,7 +245,7 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-all-5-1797872400000",
+      "id": "gh-thanhnien-all-6-1797872400000",
       "source": "thanhnien",
       "category": "all",
       "title": "Đội tuyển Việt Nam hứa hẹn thăng hạng FIFA mạnh mẽ trong năm 2027",
@@ -245,7 +256,7 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-all-6-1797872400000",
+      "id": "gh-thanhnien-all-7-1797872400000",
       "source": "thanhnien",
       "category": "all",
       "title": "Dự đoán tỷ số HAGL thắng Hà Tĩnh 2-1: Sao U.23 Việt Nam tỏa sáng",
@@ -253,17 +264,6 @@
       "url": "https://thanhnien.vn/du-doan-ty-so-hagl-thang-ha-tinh-2-1-sao-u23-viet-nam-toa-sang-185261221170654921.htm",
       "pubDate": "22/12/2026 00:00",
       "timestamp": 1797872400000,
-      "isLive": true
-    },
-    {
-      "id": "gh-thanhnien-all-7-1797868860000",
-      "source": "thanhnien",
-      "category": "all",
-      "title": "Việt Nam không chung bảng với Thái Lan ở vòng loại World Cup, HLV Kim chọn hàng công thế nào?",
-      "summary": "Theo Liên đoàn Bóng đá Thái Lan, đội tuyển Việt Nam và Thái Lan cùng nhóm hạt giống số 2 nên sẽ không chung bảng ở vòng loại thứ hai World Cup 2030. Hướng tới các trận đấu lớn trong năm 2027, HLV Kim Sang-sik có thêm lựa chọn trên hàng công",
-      "url": "https://thanhnien.vn/viet-nam-khong-chung-bang-voi-thai-lan-o-vong-loai-world-cup-hlv-kim-chon-hang-cong-the-nao-185261221214551673.htm",
-      "pubDate": "21/12/2026 23:01",
-      "timestamp": 1797868860000,
       "isLive": true
     },
     {
@@ -275,6 +275,17 @@
       "url": "https://thanhnien.vn/96-muon-hoc-sinh-tphcm-duoc-tang-them-2-ngay-nghi-tet-nguyen-dan-2027-185261221185445112.htm",
       "pubDate": "21/12/2026 20:05",
       "timestamp": 1797858300000,
+      "isLive": true
+    },
+    {
+      "id": "gh-cand-edu-3-1797852089000",
+      "source": "cand",
+      "category": "edu",
+      "title": "Công an tỉnh Hà Tĩnh giữ vững an ninh, trật tự trong tình hình mới",
+      "summary": "Công an tỉnh Hà Tĩnh giữ vững an ninh, trật tự trong tình hình mới Báo Công an nhân dân",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVVZnNXYzMjN2X0liWVkxVkhxdkFucjEzdXZCRHJVMi16YU9tTnZ4MGhUYkJEcFdaTmx0ZFBvN0hGbmlEdWx4R1Y0T3I4ZU5ZcWh3LXR5V1VpUkIzSU53VkNDa2xGNUluSWY1Y0F1ZEMtUVZXZlJCUVpIaEpPdTdweUQtcy12RTNPREJONDMxWnJCMzd0UE5EV3dqTXJIdw?oc=5",
+      "pubDate": "21/12/2026 18:21",
+      "timestamp": 1797852089000,
       "isLive": true
     },
     {
@@ -311,7 +322,7 @@
       "isLive": true
     },
     {
-      "id": "gh-cand-edu-4-1797843520000",
+      "id": "gh-cand-edu-5-1797843520000",
       "source": "cand",
       "category": "edu",
       "title": "Tòa án Mỹ tuyên Hiền Nguyễn thua kiện, phải bồi thường 10.000 USD vì phát tán thông tin xuyên tạc",
@@ -366,7 +377,7 @@
       "isLive": true
     },
     {
-      "id": "gh-cand-edu-6-1797825037000",
+      "id": "gh-cand-edu-7-1797825037000",
       "source": "cand",
       "category": "edu",
       "title": "Vụ nữ sinh bị TNGT ở Vĩnh Long: Tài xế tiếp tục trả lời \"không biết\"",
@@ -385,17 +396,6 @@
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNkpuOVRLcldCU2VpeXF2aFZ4QU1PdTdzLXBEV2gwZUJtRVhiUk1aNGItci1HSUVybmhTaWVhSV96VjlhRU9EMGVrZ1dtaXdvY3JTM2pndjVHYTRndHdwRW5fY09ZODMzNTFWMkJHbXdoQVc0OUl6VFdGV2tjck5YNGx3LWp2cndCdFhyWUxEV25kRTVhZDY2UWJWakRZYTMwNS1Z?oc=5",
       "pubDate": "20/12/2026 18:21",
       "timestamp": 1797765677000,
-      "isLive": true
-    },
-    {
-      "id": "gh-cand-edu-1-1797745924000",
-      "source": "cand",
-      "category": "edu",
-      "title": "Chủ động phòng ngừa tội phạm giết người do mâu thuẫn tình cảm",
-      "summary": "Chủ động phòng ngừa tội phạm giết người do mâu thuẫn tình cảm Báo Công an nhân dân",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdEN1V1ZCYlpwS2ZmSFIyZ1hnNDdob3lZU0dJenRZUWNyT0dhTU5MVGw4eHZqWFk3bTZPWU1sbFQ4d2dOcTVJenlRZUlWZktwYjZxSFA2S0JOQU5mXzhBY2lrak00NFJqYzZfQmlRRmRucHM2b3VVRkVoUFhXVFV2dTFucHYtTnY3U3BwWFNKU1pBck43a0F4SA?oc=5",
-      "pubDate": "20/12/2026 12:52",
-      "timestamp": 1797745924000,
       "isLive": true
     }
   ]
