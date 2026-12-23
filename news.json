@@ -1,185 +1,207 @@
 {
-  "updatedAt": "00:36:32 — 24/12/2026",
-  "updatedTimestamp": 1798047392970,
+  "updatedAt": "01:20:53 — 24/12/2026",
+  "updatedTimestamp": 1798050053516,
   "articles": [
     {
-      "id": "gh-tuoitre-all-0-1798047391992",
+      "id": "gh-tuoitre-all-0-1798050052737",
+      "source": "tuoitre",
+      "category": "all",
+      "title": "Cận cảnh màn thử hiệu ứng hơn 17.000 đèn LED trên cầu đi bộ qua sông Sài Gòn",
+      "summary": "Cầu đi bộ qua sông Sài Gòn thử nghiệm hệ thống chiếu sáng với hơn 17.000 đèn LED, tạo hiệu ứng ánh sáng lấy cảm hứng từ hình ảnh lá dừa nước, sóng nước...",
+      "url": "https://tuoitre.vn/can-canh-man-thu-hieu-ung-hon-17000-den-led-tren-cau-di-bo-qua-song-sai-gon-100261223215316601.htm",
+      "pubDate": "24/12/2026 01:20",
+      "timestamp": 1798050052737,
+      "isLive": true
+    },
+    {
+      "id": "gh-tuoitre-all-1-1798050052737",
+      "source": "tuoitre",
+      "category": "all",
+      "title": "Trung Quốc khai trừ khỏi Đảng cựu Thị trưởng Trùng Khánh",
+      "summary": "Trung Quốc cho biết cựu Thị trưởng Trùng Khánh Hồ Hoành Hoa (Hu Henghua) đã lạm dụng chức quyền, đưa ra những quyết định trái quy định, gây tổn thất đặc biệt nghiêm trọng đến lợi ích của Đảng, Nhà nước và Nhân dân Trung Quốc.",
+      "url": "https://tuoitre.vn/trung-quoc-khai-tru-khoi-dang-cuu-thi-truong-trung-khanh-100261223220545467.htm",
+      "pubDate": "24/12/2026 01:20",
+      "timestamp": 1798050052737,
+      "isLive": true
+    },
+    {
+      "id": "gh-tuoitre-all-2-1798050052737",
+      "source": "tuoitre",
+      "category": "all",
+      "title": "Tối 23-12, nhiều người đồng loạt 'khoe' được gỡ lệnh tạm hoãn xuất cảnh",
+      "summary": "Tối 23-12, nhiều người bất ngờ nhận được thông báo hủy bỏ tạm hoãn xuất cảnh từ cơ quan thuế. Không ít người vui mừng chia sẻ tin vui trên mạng.",
+      "url": "https://tuoitre.vn/toi-23-12-nhieu-nguoi-dong-loat-khoe-duoc-go-lenh-tam-hoan-xuat-canh-100261223224412702.htm",
+      "pubDate": "24/12/2026 01:20",
+      "timestamp": 1798050052737,
+      "isLive": true
+    },
+    {
+      "id": "gh-tuoitre-all-3-1798050052737",
+      "source": "tuoitre",
+      "category": "all",
+      "title": "Khởi tố 2 bị can để điều tra việc làm giả sổ đỏ, lừa đảo hơn 13 tỉ đồng",
+      "summary": "Hai người đàn ông giả danh có quan hệ với cơ quan nhà nước, nhận tiền làm thủ tục đất đai rồi làm giả sổ đỏ, giấy tờ thuế để lừa đảo, chiếm đoạt 13,25 tỉ đồng của 2 người dân.",
+      "url": "https://tuoitre.vn/khoi-to-2-bi-can-de-dieu-tra-viec-lam-gia-so-do-lua-dao-hon-13-ti-dong-100261223230103589.htm",
+      "pubDate": "24/12/2026 01:20",
+      "timestamp": 1798050052737,
+      "isLive": true
+    },
+    {
+      "id": "gh-tuoitre-all-4-1798050052737",
+      "source": "tuoitre",
+      "category": "all",
+      "title": "Trung Quốc chia sẻ với TP.HCM kinh nghiệm xây dựng Đảng",
+      "summary": "Làm việc với lãnh đạo Thành ủy TP.HCM, đoàn Ban Tổ chức Trung ương Đảng Cộng sản Trung Quốc cho biết nước này đã ban hành hơn 3.000 quy định về xây dựng, quản lý Đảng, trong đó có quy định về trách nhiệm của đảng viên trên không gian mạng.",
+      "url": "https://tuoitre.vn/trung-quoc-chia-se-voi-tphcm-kinh-nghiem-xay-dung-dang-100261223225642853.htm",
+      "pubDate": "24/12/2026 01:20",
+      "timestamp": 1798050052737,
+      "isLive": true
+    },
+    {
+      "id": "gh-tuoitre-all-5-1798050052737",
+      "source": "tuoitre",
+      "category": "all",
+      "title": "Doanh nghiệp Thương hiệu Vàng đón vận hội mới từ không gian phát triển TP.HCM",
+      "summary": "Các doanh nghiệp Thương hiệu Vàng TP.HCM kỳ vọng danh hiệu sẽ trở thành cầu nối thúc đẩy hợp tác, mở rộng thị trường và chia sẻ nguồn lực về công nghệ, tri thức, tài chính trong giai đoạn 2026-2030.",
+      "url": "https://tuoitre.vn/doanh-nghiep-thuong-hieu-vang-don-van-hoi-moi-tu-khong-gian-phat-trien-tphcm-100261223190330803.htm",
+      "pubDate": "24/12/2026 01:20",
+      "timestamp": 1798050052737,
+      "isLive": true
+    },
+    {
+      "id": "gh-tuoitre-all-6-1798050052737",
+      "source": "tuoitre",
+      "category": "all",
+      "title": "NXB Giáo Dục Việt Nam ra thông báo mới về sách giáo khoa: Phụ huynh được mua ngoài trường",
+      "summary": "Sau khi bị phản ứng về việc chỉ cung ứng sách giáo khoa qua trường học, Nhà xuất bản Giáo Dục Việt Nam thông báo phụ huynh vẫn được lựa chọn mua sách tại trường hoặc cửa hàng bán lẻ.",
+      "url": "https://tuoitre.vn/nxb-giao-duc-viet-nam-ra-thong-bao-moi-ve-sach-giao-khoa-phu-huynh-duoc-mua-ngoai-truong-100261223221544945.htm",
+      "pubDate": "24/12/2026 01:20",
+      "timestamp": 1798050052737,
+      "isLive": true
+    },
+    {
+      "id": "gh-tuoitre-all-7-1798050052737",
       "source": "tuoitre",
       "category": "all",
       "title": "Trung tâm TP.HCM về đêm: Tiệc ánh sáng những ngày cuối năm",
       "summary": "Khi màn đêm buông xuống, trung tâm TP.HCM khoác lên mình diện mạo đầy sức sống với tâm điểm là dòng sông Sài Gòn uốn lượn giữa những dải ánh sáng rực rỡ đôi bờ. Dịp Giáng sinh, TP càng lung linh màu sắc.",
       "url": "https://tuoitre.vn/trung-tam-tphcm-ve-dem-tiec-anh-sang-giua-long-do-thi-lon-nhat-nhi-dong-nam-a-100261223143625851.htm",
-      "pubDate": "24/12/2026 00:36",
-      "timestamp": 1798047391992,
+      "pubDate": "24/12/2026 01:20",
+      "timestamp": 1798050052737,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-all-1-1798047391992",
-      "source": "tuoitre",
-      "category": "all",
-      "title": "Việt Nam - Nhật Bản tổ chức Đối thoại Ngoại giao và Quốc phòng cấp Thứ trưởng lần thứ hai",
-      "summary": "Việt Nam và Nhật Bản nhất trí làm sâu sắc hợp tác quốc phòng, an ninh và tăng cường phối hợp trước những thách thức ngày càng phức tạp tại khu vực và thế giới.",
-      "url": "https://tuoitre.vn/viet-nam-nhat-ban-to-chuc-doi-thoai-ngoai-giao-va-quoc-phong-cap-thu-truong-lan-thu-hai-100261223214404692.htm",
-      "pubDate": "24/12/2026 00:36",
-      "timestamp": 1798047391992,
-      "isLive": true
-    },
-    {
-      "id": "gh-tuoitre-all-2-1798047391992",
-      "source": "tuoitre",
-      "category": "all",
-      "title": "Đỗ Cẩm Ly mang trang phục pháo hoa đến Miss Cosmo 2026, Ngọc Châu kỳ vọng top 2",
-      "summary": "Á hậu Đỗ Cẩm Ly chính thức trở thành đại diện Việt Nam tại Miss Cosmo 2026. Cô giới thiệu trang phục Carnival Costume lấy cảm hứng từ pháo hoa và dự án cộng đồng hướng đến trẻ em, thanh thiếu niên có hoàn cảnh khó khăn.",
-      "url": "https://tuoitre.vn/do-cam-ly-mang-trang-phuc-phao-hoa-den-miss-cosmo-2026-ngoc-chau-ky-vong-top-2-100261223213509974.htm",
-      "pubDate": "24/12/2026 00:36",
-      "timestamp": 1798047391992,
-      "isLive": true
-    },
-    {
-      "id": "gh-tuoitre-all-3-1798047391992",
-      "source": "tuoitre",
-      "category": "all",
-      "title": "Người trồng đào Nhật Tân tất bật tuốt lá đón Tết, lo nhất chuyện nắng mưa",
-      "summary": "Người dân làng đào Nhật Tân (Hà Nội) đang tất bật tuốt lá, chăm sóc đào phục vụ Tết. Nhưng điều người trồng đào lo lắng nhất lúc này vẫn là thời tiết.",
-      "url": "https://tuoitre.vn/nguoi-trong-dao-nhat-tan-tat-bat-tuot-la-don-tet-lo-nhat-chuyen-nang-mua-100261223183647236.htm",
-      "pubDate": "24/12/2026 00:36",
-      "timestamp": 1798047391992,
-      "isLive": true
-    },
-    {
-      "id": "gh-tuoitre-all-4-1798047391992",
-      "source": "tuoitre",
-      "category": "all",
-      "title": "Tòa trả hồ sơ để điều tra bổ sung vụ gây rối tại bệnh viện Anh Minh",
-      "summary": "Sau một ngày xét xử sơ thẩm vụ án gây rối trật tự công cộng liên quan đến Bệnh viện Đa khoa quốc tế Anh Minh, Tòa án nhân dân khu vực 7, TP.HCM đã quyết định trả hồ sơ để điều tra bổ sung do còn nhiều vấn đề về tố tụng cần làm rõ.",
-      "url": "https://tuoitre.vn/toa-tra-ho-so-de-dieu-tra-bo-sung-vu-gay-roi-tai-benh-vien-anh-minh-100261223192309614.htm",
-      "pubDate": "24/12/2026 00:36",
-      "timestamp": 1798047391992,
-      "isLive": true
-    },
-    {
-      "id": "gh-tuoitre-all-5-1798047391992",
-      "source": "tuoitre",
-      "category": "all",
-      "title": "Các sàn 'sale' Tết rầm rộ, người dân quan tâm mua gì?",
-      "summary": "Dự báo trong tháng 1-2027, với đa dạng chương trình khuyến mại, sức mua trên thương mại điện tử có thể tăng từ 40-50% và được dẫn dắt bởi nhóm thực phẩm sạch, thực phẩm tươi sống; riêng nhóm giỏ quà tặng tri ân gia đình và doanh nghiệp dự k",
-      "url": "https://tuoitre.vn/cac-san-sale-tet-ram-ro-nguoi-dan-quan-tam-mua-gi-100261223211137086.htm",
-      "pubDate": "24/12/2026 00:36",
-      "timestamp": 1798047391992,
-      "isLive": true
-    },
-    {
-      "id": "gh-tuoitre-all-6-1798047391992",
-      "source": "tuoitre",
-      "category": "all",
-      "title": "Qua mùa du lịch, người Cô Tô vẫn làm giàu từ biển",
-      "summary": "Khi những chuyến tàu chở khách thưa dần sau mùa hè, người dân đặc khu Cô Tô lại tất bật với những chuyến đi biển, thu mua, chế biến và tích trữ hải sản, tạo sinh kế.",
-      "url": "https://tuoitre.vn/qua-mua-du-lich-nguoi-co-to-van-lam-giau-tu-bien-100261223164616192.htm",
-      "pubDate": "24/12/2026 00:36",
-      "timestamp": 1798047391992,
-      "isLive": true
-    },
-    {
-      "id": "gh-tuoitre-all-7-1798047391992",
-      "source": "tuoitre",
-      "category": "all",
-      "title": "Thủ tướng Lê Minh Hưng sắp dự hội nghị cấp cao Hợp tác Mekong - Lan Thương tại Trung Quốc",
-      "summary": "Thủ tướng Lê Minh Hưng sẽ dự hội nghị cấp cao Hợp tác Mekong - Lan Thương tại Trung Quốc từ ngày 27 đến 28-12.",
-      "url": "https://tuoitre.vn/thu-tuong-le-minh-hung-sap-du-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-tai-trung-quoc-100261223205727681.htm",
-      "pubDate": "24/12/2026 00:36",
-      "timestamp": 1798047391992,
-      "isLive": true
-    },
-    {
-      "id": "gh-tuoitre-edu-0-1798047389700",
-      "source": "tuoitre",
-      "category": "edu",
-      "title": "NXB Giáo Dục Việt Nam ra thông báo mới về sách giáo khoa: Phụ huynh được mua ngoài trường",
-      "summary": "Sau khi bị phản ứng về việc chỉ cung ứng sách giáo khoa qua trường học, Nhà xuất bản Giáo Dục Việt Nam thông báo phụ huynh vẫn được lựa chọn mua sách tại trường hoặc cửa hàng bán lẻ.",
-      "url": "https://tuoitre.vn/nxb-giao-duc-viet-nam-ra-thong-bao-moi-ve-sach-giao-khoa-phu-huynh-duoc-mua-ngoai-truong-100261223221544945.htm",
-      "pubDate": "24/12/2026 00:36",
-      "timestamp": 1798047389700,
-      "isLive": true
-    },
-    {
-      "id": "gh-tuoitre-edu-1-1798047389700",
+      "id": "gh-tuoitre-edu-1-1798050050927",
       "source": "tuoitre",
       "category": "edu",
       "title": "Trường đại học được bổ nhiệm giáo sư, phó giáo sư theo vị trí việc làm",
       "summary": "Quy định mới của Bộ Giáo dục và Đào tạo giao cơ sở giáo dục đại học tổ chức xét, quyết định bổ nhiệm giáo sư, phó giáo sư theo nhu cầu nhân sự, vị trí việc làm và giới hạn số lượng của từng nhóm ngành.",
       "url": "https://tuoitre.vn/truong-dai-hoc-duoc-bo-nhiem-giao-su-pho-giao-su-theo-vi-tri-viec-lam-100261223203643356.htm",
-      "pubDate": "24/12/2026 00:36",
-      "timestamp": 1798047389700,
+      "pubDate": "24/12/2026 01:20",
+      "timestamp": 1798050050927,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-edu-2-1798047389700",
+      "id": "gh-tuoitre-edu-2-1798050050927",
       "source": "tuoitre",
       "category": "edu",
       "title": "Đề văn lớp 12 ở Khánh Hòa được khen vì câu hỏi về cạm bẫy trên hành trình chinh phục ước mơ",
       "summary": "Đề kiểm tra ngữ văn lớp 12 ở Khánh Hòa nhận được nhiều lời khen trên mạng xã hội nhờ câu hỏi nghị luận xã hội gần gũi, đặt ra vấn đề người trẻ vượt qua cạm bẫy trên hành trình chinh phục ước mơ.",
       "url": "https://tuoitre.vn/de-van-lop-12-o-khanh-hoa-duoc-khen-vi-cau-hoi-ve-cam-bay-tren-hanh-trinh-chinh-phuc-uoc-mo-100261223185704029.htm",
-      "pubDate": "24/12/2026 00:36",
-      "timestamp": 1798047389700,
+      "pubDate": "24/12/2026 01:20",
+      "timestamp": 1798050050927,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-edu-3-1798047389700",
+      "id": "gh-tuoitre-edu-3-1798050050927",
       "source": "tuoitre",
       "category": "edu",
       "title": "Học sinh trường tư thục tại TP.HCM nhận Huân chương Lao động hạng nhì",
       "summary": "Với những thành tích nổi bật trên đấu trường cờ vua trong nước và quốc tế, nữ sinh Minh Phương - lớp 11 tại Sedbergh Vietnam - vừa được nhận Huân chương Lao động hạng nhì.",
       "url": "https://tuoitre.vn/hoc-sinh-truong-tu-thuc-tai-tphcm-nhan-huan-chuong-lao-dong-hang-nhi-100261223155417325.htm",
-      "pubDate": "24/12/2026 00:36",
-      "timestamp": 1798047389700,
+      "pubDate": "24/12/2026 01:20",
+      "timestamp": 1798050050927,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-edu-4-1798047389700",
+      "id": "gh-tuoitre-edu-4-1798050050927",
       "source": "tuoitre",
       "category": "edu",
       "title": "Quảng Trị lập Trường Văn hóa Công an nhân dân, tuyển 120 học sinh ngay học kỳ II",
       "summary": "Trường Văn hóa Công an nhân dân là trường nội trú công lập có 3 cấp học, đặt tại phường Nam Đông Hà và trực thuộc Công an tỉnh Quảng Trị, đào tạo theo chương trình của Bộ Giáo dục và Đào tạo.",
       "url": "https://tuoitre.vn/quang-tri-lap-truong-van-hoa-cong-an-nhan-dan-tuyen-120-hoc-sinh-ngay-hoc-ky-ii-100261223173051597.htm",
-      "pubDate": "24/12/2026 00:36",
-      "timestamp": 1798047389700,
+      "pubDate": "24/12/2026 01:20",
+      "timestamp": 1798050050927,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-edu-5-1798047389700",
+      "id": "gh-tuoitre-edu-5-1798050050927",
       "source": "tuoitre",
       "category": "edu",
       "title": "Phường đông dân nhất TP.HCM sẽ lấy đất nghĩa trang xây dựng thành 2 trường học",
       "summary": "Phường Dĩ An, TP.HCM sẽ tiến hành giải phóng mặt bằng khu nghĩa địa công cộng có diện tích hơn 16.000m² để xây dựng Trường TH-THCS Đông Tác và Trường Tiểu học Dĩ An D.",
       "url": "https://tuoitre.vn/phuong-dong-dan-nhat-tphcm-se-lay-dat-nghia-trang-xay-dung-thanh-2-truong-hoc-100261223172858356.htm",
-      "pubDate": "24/12/2026 00:36",
-      "timestamp": 1798047389700,
+      "pubDate": "24/12/2026 01:20",
+      "timestamp": 1798050050927,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-edu-6-1798047389700",
+      "id": "gh-tuoitre-edu-6-1798050050927",
       "source": "tuoitre",
       "category": "edu",
       "title": "Sở GD-ĐT TP.HCM dự kiến chọn tiếng Anh làm môn thi thứ ba vào lớp 10",
       "summary": "Sở Giáo dục và Đào tạo TP.HCM dự kiến đề xuất UBND thành phố chọn tiếng Anh làm môn thi thứ ba, bên cạnh toán và ngữ văn, trong kỳ thi lớp 10 năm 2027.",
       "url": "https://tuoitre.vn/so-gd-dt-tphcm-du-kien-chon-tieng-anh-lam-mon-thi-thu-ba-vao-lop-10-100261223153359795.htm",
-      "pubDate": "24/12/2026 00:36",
-      "timestamp": 1798047389700,
+      "pubDate": "24/12/2026 01:20",
+      "timestamp": 1798050050927,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-edu-7-1798047389700",
+      "id": "gh-tuoitre-edu-7-1798050050927",
       "source": "tuoitre",
       "category": "edu",
       "title": "TP.HCM yêu cầu trường học chấm dứt gửi danh sách học sinh lên nhóm Zalo, Facebook",
       "summary": "Trước tình trạng lộ, mất dữ liệu cá nhân trong ngành giáo dục diễn biến phức tạp, Sở Giáo dục và Đào tạo TP.HCM yêu cầu các trường chấm dứt gửi danh sách học sinh lên nhóm Zalo, Facebook; không chia sẻ công khai các tệp dữ liệu trên Google ",
       "url": "https://tuoitre.vn/tphcm-yeu-cau-truong-hoc-cham-dut-gui-danh-sach-hoc-sinh-len-nhom-zalo-facebook-100261223142550165.htm",
-      "pubDate": "24/12/2026 00:36",
-      "timestamp": 1798047389700,
+      "pubDate": "24/12/2026 01:20",
+      "timestamp": 1798050050927,
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-all-0-1798046280000",
+      "id": "gh-thanhnien-all-0-1798049160000",
+      "source": "thanhnien",
+      "category": "all",
+      "title": "Ronaldo ghi bàn từ chấm phạt đền, Al Nassr vô địch Siêu cúp Ả Rập Xê Út",
+      "summary": "Rạng sáng 24.12, Ronaldo tự kiếm được quả phạt đền và ghi bàn quyết định từ chấm 11 m giúp Al Nassr đánh bại kình địch Al Ahli với tỷ số 3-1, để lên ngôi vô địch Siêu cúp Ả Rập Xê Út một cách xứng đáng.",
+      "url": "https://thanhnien.vn/ronaldo-ghi-ban-tu-cham-phat-den-al-nassr-vo-dich-sieu-cup-a-rap-xe-ut-1852612240101274.htm",
+      "pubDate": "24/12/2026 01:06",
+      "timestamp": 1798049160000,
+      "isLive": true
+    },
+    {
+      "id": "gh-thanhnien-all-1-1798048560000",
+      "source": "thanhnien",
+      "category": "all",
+      "title": "Tiếp nối hành trình lan tỏa bóng đá học đường",
+      "summary": "Sau 4 mùa giải thành công, giải bóng đá Thanh Niên sinh viên VN lần V - 2027 cúp THACO (TNSV THACO CUP 2027) sẽ tiếp nối hành trình lan tỏa niềm đam mê nơi người trẻ trên tinh thần 'Chơi đẹp - Thắng đẹp - Cổ vũ đẹp'.",
+      "url": "https://thanhnien.vn/tiep-noi-hanh-trinh-lan-toa-bong-da-hoc-duong-185261224003851982.htm",
+      "pubDate": "24/12/2026 00:56",
+      "timestamp": 1798048560000,
+      "isLive": true
+    },
+    {
+      "id": "gh-thanhnien-all-2-1798048260000",
+      "source": "thanhnien",
+      "category": "all",
+      "title": "Thắp sáng ngọn lửa đam mê cho thanh niên",
+      "summary": "Đông đảo HLV, tuyển thủ và cựu tuyển thủ đã đến tham dự lễ công bố giải và bốc thăm xếp lịch thi đấu vòng loại TNSV THACO CUP 2027 hôm qua 23.12.",
+      "url": "https://thanhnien.vn/thap-sang-ngon-lua-dam-me-cho-thanh-nien-185261224000429461.htm",
+      "pubDate": "24/12/2026 00:51",
+      "timestamp": 1798048260000,
+      "isLive": true
+    },
+    {
+      "id": "gh-thanhnien-all-3-1798046280000",
       "source": "thanhnien",
       "category": "all",
       "title": "Tiền tiểu đường: 3 thói quen nhỏ giúp kiểm soát đường huyết tốt hơn",
@@ -190,7 +212,7 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-all-1-1798046100000",
+      "id": "gh-thanhnien-all-4-1798046100000",
       "source": "thanhnien",
       "category": "all",
       "title": "Người lớn tuổi uống cà phê mỗi ngày: Nghiên cứu phát hiện 2 lợi ích đáng chú ý",
@@ -201,7 +223,7 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-all-2-1798046040000",
+      "id": "gh-thanhnien-all-5-1798046040000",
       "source": "thanhnien",
       "category": "all",
       "title": "Người lớn tuổi ăn trứng mỗi tuần: Nghiên cứu 15 năm hé lộ lợi ích bất ngờ",
@@ -212,7 +234,7 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-all-3-1798045200000",
+      "id": "gh-thanhnien-all-6-1798045200000",
       "source": "thanhnien",
       "category": "all",
       "title": "Nhận định đá bù vòng 8 V-League: CLB CAHN vất vả thắng Bắc Ninh, Leo Artur sáng nhất trận",
@@ -223,7 +245,7 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-all-4-1798045200000",
+      "id": "gh-thanhnien-all-7-1798045200000",
       "source": "thanhnien",
       "category": "all",
       "title": "Đội tuyển Việt Nam chạy đua khốc liệt giành vé World Cup, Liên đoàn Bóng đá Thái Lan nói gì?",
@@ -231,39 +253,6 @@
       "url": "https://thanhnien.vn/doi-tuyen-viet-nam-chay-dua-khoc-liet-gianh-ve-world-cup-lien-doan-bong-da-thai-lan-noi-gi-185261222233256808.htm",
       "pubDate": "24/12/2026 00:00",
       "timestamp": 1798045200000,
-      "isLive": true
-    },
-    {
-      "id": "gh-thanhnien-all-5-1798040580000",
-      "source": "thanhnien",
-      "category": "all",
-      "title": "Trào lưu ảnh AI tìm 'con vật giống mình' bùng nổ trên mạng xã hội",
-      "summary": "Chỉ cần một ảnh chân dung và câu lệnh soạn sẵn, trí tuệ nhân tạo sẽ chọn loài vật \"giống\" người dùng nhất rồi dựng bộ ảnh AI thời trang hai bên ngồi cạnh nhau. Trào lưu vui nhưng lại khơi lại câu hỏi cũ về dữ liệu khuôn mặt.",
-      "url": "https://thanhnien.vn/trao-luu-anh-ai-tim-con-vat-giong-minh-bung-no-tren-mang-xa-hoi-18526122322153864.htm",
-      "pubDate": "23/12/2026 22:43",
-      "timestamp": 1798040580000,
-      "isLive": true
-    },
-    {
-      "id": "gh-thanhnien-all-6-1798039920000",
-      "source": "thanhnien",
-      "category": "all",
-      "title": "Vun đắp tình hữu nghị Việt Nam - Thái Lan ngày càng sâu sắc",
-      "summary": "Phu nhân Ngô Phương Ly bày tỏ mong sớm được đón Thủ tướng Anutin Charnvirakul và phu nhân Thananon Charnvirakul tại Việt Nam, cùng tiếp tục vun đắp tình hữu nghị Việt Nam - Thái Lan ngày càng sâu sắc.",
-      "url": "https://thanhnien.vn/vun-dap-tinh-huu-nghi-viet-nam-thai-lan-ngay-cang-sau-sac-18526122321352453.htm",
-      "pubDate": "23/12/2026 22:32",
-      "timestamp": 1798039920000,
-      "isLive": true
-    },
-    {
-      "id": "gh-thanhnien-all-7-1798039800000",
-      "source": "thanhnien",
-      "category": "all",
-      "title": "Ký ức ẩm thực Việt tìm cách hiện diện trong đời sống đương đại",
-      "summary": "Từ bánh hồng Tam Quan, bánh bò thốt nốt vùng Bảy Núi đến trà shan cổ thụ Tây Bắc, những thức quà và sản vật gắn với ký ức từng vùng đất đang được tiếp nối qua cách thưởng thức mới, trong không gian đô thị hôm nay.",
-      "url": "https://thanhnien.vn/ky-uc-am-thuc-viet-tim-cach-hien-dien-trong-doi-song-duong-dai-185261223134203709.htm",
-      "pubDate": "23/12/2026 22:30",
-      "timestamp": 1798039800000,
       "isLive": true
     },
     {
@@ -355,28 +344,6 @@
       "isLive": true
     },
     {
-      "id": "gh-cand-edu-1-1798006347000",
-      "source": "cand",
-      "category": "edu",
-      "title": "Đổi mới mạnh mẽ phương thức kiểm tra, giám sát trong CAND",
-      "summary": "Đổi mới mạnh mẽ phương thức kiểm tra, giám sát trong CAND Báo Công an nhân dân",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMnNkaGNTMU5pNXlTR3RaUHNWbUxnQ3FpLTBRdjhHX2ZLMzk3RDkxUDZDc2NIeThCZGxOUS1EbWhkdllCUjg2QW5MUFdhMGpjcjZhMVVNSi02NkVZRE5XSEoxM1NLN0s2cEtRU0l5MjZnZVRkZTlmWnRsNmdoU3VhMkhDMzFXSHpqRmtOZldqRWxWQQ?oc=5",
-      "pubDate": "23/12/2026 13:12",
-      "timestamp": 1798006347000,
-      "isLive": true
-    },
-    {
-      "id": "gh-cand-edu-6-1798006198000",
-      "source": "cand",
-      "category": "edu",
-      "title": "TP Hồ Chí Minh sáp nhập Sở Du lịch, tổ chức lại Sở An toàn thực phẩm và bổ nhiệm nhiều giám đốc sở",
-      "summary": "TP Hồ Chí Minh sáp nhập Sở Du lịch, tổ chức lại Sở An toàn thực phẩm và bổ nhiệm nhiều giám đốc sở Báo Công an nhân dân",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRGVrd3duWVRHS0JTczJ4Snh4T3gyMURHM0JMT1I5VVNXZUoxQUw0QWstTUpPWC1zVW9ueXcwQ3FIR05yTVpsMHl2NVphcXp5Sm1oTDBIVVZBZEJwaHZ0S3NqaS00Q2pyYVVncXVVTjRjSHN1OTZHSmFzX3owZ3VBTTRyRmJacFpadnJ6amJiZ3dQeVI1ZzFtQ1JhcGo5c3NJdFdHczJuSld1SnFzTFRqa25fSlhkbjFubXZLVmRHUnJzY09yUDcyTA?oc=5",
-      "pubDate": "23/12/2026 13:09",
-      "timestamp": 1798006198000,
-      "isLive": true
-    },
-    {
       "id": "gh-cand-all-7-1797997732000",
       "source": "cand",
       "category": "all",
@@ -388,14 +355,47 @@
       "isLive": true
     },
     {
-      "id": "gh-cand-edu-7-1797996492000",
+      "id": "gh-cand-all-3-1797940838000",
       "source": "cand",
-      "category": "edu",
-      "title": "Xe đầu kéo vận chuyển hàng nghìn sản phẩm không có hóa đơn, chứng từ kèm theo",
-      "summary": "Xe đầu kéo vận chuyển hàng nghìn sản phẩm không có hóa đơn, chứng từ kèm theo Báo Công an nhân dân",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOGpjc0tXelF6d3M3QzVTLXgtdTFQNVE4RDl4dGo0NzZDdzFxMDhEd1ljX2ZyN3RSaGlnbm1YaW5ZQmd6WGtXMXNwV3loQnozYzBrcURWSUtkaTdTTzJyQWU0N0pLc2Y1QXlzaWZVNjMyVDFaNjYtWmdVUDRfdzYya2cxN2ZZYXhvbXpObUJpekZyb0t0S3RSMlVMTzRpa25fSm5IWjJ0ODhhSktk?oc=5",
-      "pubDate": "23/12/2026 10:28",
-      "timestamp": 1797996492000,
+      "category": "all",
+      "title": "Công an Nghệ An đột phá về cải cách hành chính, ứng dụng khoa học công nghệ",
+      "summary": "Công an Nghệ An đột phá về cải cách hành chính, ứng dụng khoa học công nghệ Báo Công an nhân dân",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYWxBY3Bmb2I3endlclhrZ1UwM0lkMGJDeElIUFJEWlBNSkIxUTY0dkpVVzdKYmNGQ3RfSE9qZG1yRjJ1c0VPOWdPS2NQT3lOZktLOHRySENFeVNnRUlnRUNDWUExZ1ZvYWJpMkJqSjhCaUFqTGdEUHE4eUVvd1psX2c3dlJrVDFVaVh6X21mR2VDSThvZ2xzRWFmMUlhTk1xamNqODFhZzY5Zw?oc=5",
+      "pubDate": "22/12/2026 19:00",
+      "timestamp": 1797940838000,
+      "isLive": true
+    },
+    {
+      "id": "gh-cand-all-0-1797918507000",
+      "source": "cand",
+      "category": "all",
+      "title": "Vợ chồng mâu thuẫn, con rể bắn cha vợ và lĩnh án 8 năm tù",
+      "summary": "Vợ chồng mâu thuẫn, con rể bắn cha vợ và lĩnh án 8 năm tù Báo Công an nhân dân",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQ2tHWGFzUVpPOGVYZVpRRGdHbzAtckRGYlVGaDRvNHRHa3oycmxnLWl1Uko3bmhsZFJ6UUZ6X3pBdjYzVnptN2V3Ml92QmNFUWhIQllJZkxVWkstNFNsbW53cFlfRGQ0ZEFabVVhSWdRUTdtLUZhWDVpUmFsWElSZEFUd3ZjdmlYcERETEJTX1NlQQ?oc=5",
+      "pubDate": "22/12/2026 12:48",
+      "timestamp": 1797918507000,
+      "isLive": true
+    },
+    {
+      "id": "gh-cand-all-5-1797907265000",
+      "source": "cand",
+      "category": "all",
+      "title": "Sắp diễn ra đại nhạc hội “No drugs concert – Vì cộng đồng không ma túy”",
+      "summary": "Sắp diễn ra đại nhạc hội “No drugs concert – Vì cộng đồng không ma túy” Báo Công an nhân dân",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMGhVVFR3QXhqcGVxVHFwc3FMNDNORkdmZkNjdXlzNk9HbkxjRHJNR0xrS0l5U3hCMnFGT2VVUE9naXdQTHc5dElGczBGZHFQb2gtLUx1SzNrdUF1b0FhU1MwOTNmY0c2aGVONjQwNUs5bnlvRTF3Rmt3d1gxeTFFRkxzTnAwRldIUzdFLTZDU2s5bTBOUDlsd0pSTDRtX2ZZ?oc=5",
+      "pubDate": "22/12/2026 09:41",
+      "timestamp": 1797907265000,
+      "isLive": true
+    },
+    {
+      "id": "gh-cand-all-6-1797825037000",
+      "source": "cand",
+      "category": "all",
+      "title": "Vụ nữ sinh bị TNGT ở Vĩnh Long: Tài xế tiếp tục trả lời \"không biết\"",
+      "summary": "Vụ nữ sinh bị TNGT ở Vĩnh Long: Tài xế tiếp tục trả lời \"không biết\" Báo Công an nhân dân",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNczFjYnlidkJEcmJMRWQ5SGxBcWgxdFhZOUlxTmxEZDFUQ25WRVJHTWUwdy1pMWs2aEpaSHVucW9pVDZoQmViZlRvaVE1NUdTWXBnZEtOWW5RR21kWFdFOVJmQnlYN2ktM2N3NGdzRG5rVFdMWHhPVVhWSmRlS2FnblREXzg5MDc5Yk9yMmp5emVfMzVJd3BEbk1KZEVHUQ?oc=5",
+      "pubDate": "21/12/2026 10:50",
+      "timestamp": 1797825037000,
       "isLive": true
     }
   ]
