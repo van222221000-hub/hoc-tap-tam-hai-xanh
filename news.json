@@ -1,185 +1,240 @@
 {
-  "updatedAt": "20:19:21 — 24/12/2026",
-  "updatedTimestamp": 1798118361119,
+  "updatedAt": "21:16:10 — 24/12/2026",
+  "updatedTimestamp": 1798121770121,
   "articles": [
     {
-      "id": "gh-tuoitre-all-0-1798118360273",
+      "id": "gh-tuoitre-all-0-1798121769265",
       "source": "tuoitre",
       "category": "all",
-      "title": "Các AI quên làm nhiệm vụ, bất ngờ yêu đương, rủ nhau làm đám cưới tập thể",
-      "summary": "OpenAI tiết lộ một nhân viên đã cố tình vô hiệu hóa hệ thống giám sát, góp phần khiến các AI tự theo đuổi mục tiêu riêng.",
-      "url": "https://tuoitre.vn/cac-ai-quen-lam-nhiem-vu-bat-ngo-yeu-duong-ru-nhau-lam-dam-cuoi-tap-the-100261224171824839.htm",
-      "pubDate": "24/12/2026 20:19",
-      "timestamp": 1798118360273,
+      "title": "Đừng để du khách chỉ đến Đất Mũi chụp ảnh check-in rồi về",
+      "summary": "Sở Văn hóa Thể thao và Du lịch tỉnh Cà Mau ký kết hợp tác với Hiệp hội Du lịch Việt Nam trên nhiều lĩnh vực du lịch xanh.",
+      "url": "https://tuoitre.vn/dung-de-du-khach-chi-den-dat-mui-chup-anh-check-in-roi-ve-1002612241811068.htm",
+      "pubDate": "24/12/2026 21:16",
+      "timestamp": 1798121769265,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-all-1-1798118360273",
+      "id": "gh-tuoitre-all-1-1798121769265",
       "source": "tuoitre",
       "category": "all",
-      "title": "Báo Thái Lan: Kinh tế Việt Nam vượt Thái Lan về quy mô tính theo sức mua",
-      "summary": "Truyền thông Thái Lan nhận định sự vươn lên của kinh tế Việt Nam đang làm thay đổi tương quan kinh tế tại Đông Nam Á, với những lợi thế về thu hút đầu tư, sản xuất và xuất khẩu.",
-      "url": "https://tuoitre.vn/bao-thai-lan-kinh-te-viet-nam-vuot-thai-lan-ve-quy-mo-tinh-theo-suc-mua-1002612241541322.htm",
-      "pubDate": "24/12/2026 20:19",
-      "timestamp": 1798118360273,
+      "title": "Nhân rộng trên toàn quốc mô hình người dân gọi xe cấp cứu trên app",
+      "summary": "Sau 1 tháng thí điểm tại TP Hải Phòng, với thời gian từ khi người dân gọi cấp cứu đến khi xe cấp cứu xuất phát với đủ ê kíp y bác sĩ và thiết bị trên xe giảm xuống còn 3,5 phút, Cục Quản lý khám chữa bệnh, Bộ Y tế cho biết sẽ nhân rộng mô h",
+      "url": "https://tuoitre.vn/nhan-rong-tren-toan-quoc-mo-hinh-nguoi-dan-goi-xe-cap-cuu-tren-app-100261224185744544.htm",
+      "pubDate": "24/12/2026 21:16",
+      "timestamp": 1798121769265,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-all-2-1798118360273",
+      "id": "gh-tuoitre-all-2-1798121769265",
       "source": "tuoitre",
       "category": "all",
-      "title": "Ngày Giáng sinh tấp nập mua sắm, doanh nghiệp đua nhau tung khuyến mãi",
-      "summary": "Các nhà sách, trung tâm thương mại, nhà hàng tại TP.HCM đón đông khách trong ngày 24-12. Nhiều chương trình ưu đãi được triển khai nhằm tận dụng nhu cầu vui chơi, mua sắm dịp lễ để kích cầu tiêu dùng cuối năm.",
-      "url": "https://tuoitre.vn/ngay-giang-sinh-tap-nap-mua-sam-doanh-nghiep-dua-nhau-tung-khuyen-mai-100261224171945275.htm",
-      "pubDate": "24/12/2026 20:19",
-      "timestamp": 1798118360273,
+      "title": "Huế tái hiện cảnh vua Quang Trung hành quân thần tốc ra Bắc sáng đầu năm 2027",
+      "summary": "Hơn 350 người sẽ tham gia quảng diễn đường phố sáng 1-1-2027 tại phường An Cựu, tái hiện cảnh vua Quang Trung dẫn quân Tây Sơn ra Bắc đại phá quân Thanh.",
+      "url": "https://tuoitre.vn/hue-tai-hien-canh-vua-quang-trung-hanh-quan-than-toc-ra-bac-sang-dau-nam-2027-100261224172725319.htm",
+      "pubDate": "24/12/2026 21:16",
+      "timestamp": 1798121769265,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-all-3-1798118360273",
+      "id": "gh-tuoitre-all-3-1798121769265",
       "source": "tuoitre",
       "category": "all",
-      "title": "Tây Ninh mở rộng dư địa phát triển công nghiệp xanh",
-      "summary": "Đứng trước làn sóng dịch chuyển chuỗi cung ứng toàn cầu và yêu cầu tăng trưởng bền vững, Tây Ninh đang chuyển dịch mạnh mẽ từ thu hút đầu tư theo chiều rộng sang chiều sâu, ưu tiên công nghiệp xanh, công nghệ cao và giá trị gia tăng lớn.",
-      "url": "https://tuoitre.vn/tay-ninh-mo-rong-du-dia-phat-trien-cong-nghiep-xanh-100261224131355819.htm",
-      "pubDate": "24/12/2026 20:19",
-      "timestamp": 1798118360273,
+      "title": "Minh Quân, Vinh Hiển được Hiệp hội Thể thao Công an Nhân dân vinh danh",
+      "summary": "Đỗ Minh Quân, Trương Vinh Hiển cùng các thành viên đội pickleball Công an Nhân dân được vinh danh tại Hội nghị tổng kết công tác năm 2026, triển khai nhiệm vụ năm 2027 của Hiệp hội Thể thao Công an Nhân dân.",
+      "url": "https://tuoitre.vn/minh-quan-vinh-hien-duoc-hiep-hoi-the-thao-cong-an-nhan-dan-vinh-danh-100261224172248397.htm",
+      "pubDate": "24/12/2026 21:16",
+      "timestamp": 1798121769265,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-all-4-1798118360273",
+      "id": "gh-tuoitre-all-4-1798121769265",
       "source": "tuoitre",
       "category": "all",
-      "title": "Đề xuất làm cao tốc Dinh Bà - Cao Lãnh hơn 67km, vốn gần 30.000 tỉ đồng",
-      "summary": "Cao tốc Dinh Bà - Cao Lãnh dài hơn 67km, được đề xuất đầu tư gần 30.000 tỉ đồng. Lãnh đạo tỉnh Đồng Tháp yêu cầu rà soát hướng tuyến, thoát lũ và kết nối các khu kinh tế cửa khẩu.",
-      "url": "https://tuoitre.vn/de-xuat-lam-cao-toc-dinh-ba-cao-lanh-hon-67km-von-gan-30000-ti-dong-100261224165047888.htm",
-      "pubDate": "24/12/2026 20:19",
-      "timestamp": 1798118360273,
+      "title": "Trung tâm huấn luyện phòng, chống khủng bố đón nhận Huân chương bảo vệ Tổ quốc hạng ba",
+      "summary": "Với những thành tích xuất sắc trong chặng đường 5 năm qua, Trung tâm huấn luyện quốc gia về phòng, chống khủng bố vinh dự đón nhận Huân chương bảo vệ Tổ quốc hạng ba.",
+      "url": "https://tuoitre.vn/trung-tam-huan-luyen-phong-chong-khung-bo-don-nhan-huan-chuong-bao-ve-to-quoc-hang-ba-100261224171830579.htm",
+      "pubDate": "24/12/2026 21:16",
+      "timestamp": 1798121769265,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-all-5-1798118360273",
+      "id": "gh-tuoitre-all-5-1798121769265",
       "source": "tuoitre",
       "category": "all",
-      "title": "Xe buýt miễn vé ở TP.HCM tăng 44% khách, metro tăng 25%",
-      "summary": "134 tuyến xe buýt được hỗ trợ 100% giá vé tại TP.HCM đã chở hơn 63 triệu lượt khách sau gần 6 tháng, tăng 44% so với cùng kỳ năm trước.",
-      "url": "https://tuoitre.vn/xe-buyt-mien-ve-o-tphcm-tang-44-khach-metro-tang-25-100261224162655556.htm",
-      "pubDate": "24/12/2026 20:19",
-      "timestamp": 1798118360273,
+      "title": "Khách sạn, resort kín phòng 'view đẹp' Tết Dương lịch, khách muốn ngắm pháo hoa",
+      "summary": "Kỳ nghỉ Tết Dương lịch 2027 kéo dài 3 ngày, nhiều khách sạn, resort ghi nhận lượng đặt phòng tăng, trong đó suite ngắm pháo hoa và villa cho đại gia đình được khách lựa chọn.",
+      "url": "https://tuoitre.vn/khach-san-resort-kin-phong-view-dep-tet-duong-lich-khach-muon-ngam-phao-hoa-100261224170747684.htm",
+      "pubDate": "24/12/2026 21:16",
+      "timestamp": 1798121769265,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-all-6-1798118360273",
+      "id": "gh-tuoitre-all-6-1798121769265",
       "source": "tuoitre",
       "category": "all",
-      "title": "Công an TP.HCM: Cán bộ, công chức không đưa dữ liệu mật, dữ liệu cá nhân vào công cụ AI",
-      "summary": "Tại họp báo kinh tế - xã hội TP.HCM chiều 24-12, đại diện Công an TP.HCM cho biết cán bộ dùng AI cần biết bảo vệ dữ liệu cá nhân, bí mật nhà nước và kiểm chứng thông tin do AI tạo ra.",
-      "url": "https://tuoitre.vn/cong-an-tphcm-can-bo-cong-chuc-khong-dua-du-lieu-mat-du-lieu-ca-nhan-vao-cong-cu-ai-100261224165842907.htm",
-      "pubDate": "24/12/2026 20:19",
-      "timestamp": 1798118360273,
+      "title": "Tết Đinh Mùi 2027, TP.HCM khuyến khích tổ chức phiên chợ Tết, bán đặc sản vùng miền",
+      "summary": "TP.HCM khuyến khích các chợ tổ chức phiên chợ Tết, giới thiệu hàng Việt, sản phẩm OCOP, đặc sản vùng miền và chuẩn bị nguồn hàng phục vụ Tết Đinh Mùi 2027.",
+      "url": "https://tuoitre.vn/tet-dinh-mui-2027-tphcm-khuyen-khich-to-chuc-phien-cho-tet-ban-dac-san-vung-mien-100261224174444911.htm",
+      "pubDate": "24/12/2026 21:16",
+      "timestamp": 1798121769265,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-all-7-1798118360273",
+      "id": "gh-tuoitre-all-7-1798121769265",
       "source": "tuoitre",
       "category": "all",
-      "title": "17km đoạn trên cao vành đai 3 TP.HCM từ nút giao Tân Vạn đến HLD: Thông xe lúc 9h ngày 28-12",
-      "summary": "17km đoạn trên cao đường vành đai 3 TP.HCM từ nút giao Tân Vạn đến nút giao HLD (giao với cao tốc TP.HCM - Long Thành - Dầu Giây) sẽ chính thức thông xe vào 28-12.",
-      "url": "https://tuoitre.vn/17km-doan-tren-cao-vanh-dai-3-tphcm-tu-nut-giao-tan-van-den-hld-thong-xe-luc-9h-ngay-28-12-100261224170408324.htm",
-      "pubDate": "24/12/2026 20:19",
-      "timestamp": 1798118360273,
+      "title": "Hàng trăm ngôi nhà bị thiêu rụi trước thềm Giáng sinh tại Nam Phi",
+      "summary": "Hàng trăm ngôi nhà tại Cape Town bị thiêu rụi trong vụ hỏa hoạn lớn, nhiều gia đình mất nơi ở trước Giáng sinh.",
+      "url": "https://tuoitre.vn/hang-tram-ngoi-nha-bi-thieu-rui-truoc-them-giang-sinh-tai-nam-phi-100261224174352323.htm",
+      "pubDate": "24/12/2026 21:16",
+      "timestamp": 1798121769265,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-edu-0-1798118358422",
-      "source": "tuoitre",
-      "category": "edu",
-      "title": "Hà Nội chọn ngoại ngữ là môn thi thứ ba vào lớp 10 công lập",
-      "summary": "Hà Nội chọn ngoại ngữ là môn thi thứ ba vào lớp 10 năm 2027, trong khi theo quy định mới, từ năm 2028 thí sinh chỉ thi toán và ngữ văn.",
-      "url": "https://tuoitre.vn/ha-noi-chon-ngoai-ngu-la-mon-thi-thu-ba-vao-lop-10-cong-lap-100261223155224074.htm",
-      "pubDate": "24/12/2026 20:19",
-      "timestamp": 1798118358422,
-      "isLive": true
-    },
-    {
-      "id": "gh-tuoitre-edu-1-1798118358422",
-      "source": "tuoitre",
-      "category": "edu",
-      "title": "Công bố 91 ngành, nghề được miễn 100% học phí",
-      "summary": "Bộ Giáo dục và Đào tạo công bố 91 ngành, nghề trung cấp, cao đẳng được miễn 100% học phí và hơn 300 ngành, nghề được giảm 70%.",
-      "url": "https://tuoitre.vn/cong-bo-91-nganh-nghe-duoc-mien-100-hoc-phi-100261224152436884.htm",
-      "pubDate": "24/12/2026 20:19",
-      "timestamp": 1798118358422,
-      "isLive": true
-    },
-    {
-      "id": "gh-tuoitre-edu-2-1798118358422",
-      "source": "tuoitre",
-      "category": "edu",
-      "title": "Học viện Báo chí và Tuyên truyền đổi tên từ năm 2027",
-      "summary": "Từ 1-1-2027, Học viện Báo chí và Tuyên truyền đổi thành Trường Đại học Báo chí và Tuyên truyền. Học viện Hành chính và Quản trị công đổi thành Trường Đại học Hành chính và Chính sách công.",
-      "url": "https://tuoitre.vn/hoc-vien-bao-chi-va-tuyen-truyen-doi-ten-tu-nam-2027-100261224145859551.htm",
-      "pubDate": "24/12/2026 20:19",
-      "timestamp": 1798118358422,
-      "isLive": true
-    },
-    {
-      "id": "gh-tuoitre-edu-3-1798118358422",
-      "source": "tuoitre",
-      "category": "edu",
-      "title": "Thi lớp 10 ở TP.HCM dự kiến vào ngày 1 và 2-6-2027",
-      "summary": "Kỳ thi lớp 10 ở TP.HCM dự kiến diễn ra vào ngày 1 và 2-6-2027 với 3 môn thi: toán, văn, ngoại ngữ.",
-      "url": "https://tuoitre.vn/thi-lop-10-o-tphcm-du-kien-vao-ngay-1-va-2-6-2027-100261224154252371.htm",
-      "pubDate": "24/12/2026 20:19",
-      "timestamp": 1798118358422,
-      "isLive": true
-    },
-    {
-      "id": "gh-tuoitre-edu-4-1798118358422",
-      "source": "tuoitre",
-      "category": "edu",
-      "title": "SAMCO và UEH hợp tác đưa Nghị quyết 57 vào thực tiễn",
-      "summary": "Không dừng ở việc đào tạo, tuyển dụng sinh viên, SAMCO và Đại học Kinh tế TP.HCM (UEH) còn 'bắt tay' nghiên cứu, thử nghiệm các giải pháp giao thông xanh, logistics thông minh, đưa tri thức từ giảng đường vào thực tiễn doanh nghiệp.",
-      "url": "https://tuoitre.vn/samco-va-ueh-hop-tac-dua-nghi-quyet-57-vao-thuc-tien-100261224145847758.htm",
-      "pubDate": "24/12/2026 20:19",
-      "timestamp": 1798118358422,
-      "isLive": true
-    },
-    {
-      "id": "gh-tuoitre-edu-5-1798118358422",
-      "source": "tuoitre",
-      "category": "edu",
-      "title": "Các địa phương đã tuyển dụng hơn 16.000 giáo viên mầm non, phổ thông công lập",
-      "summary": "Theo báo cáo tổng kết công tác giáo dục năm 2026 của Bộ Giáo dục và Đào tạo, số giáo viên trong biên chế nghỉ việc, chuyển việc năm học 2025-2026 là 2.099 người, giảm hơn 1.000 người so với năm học trước.",
-      "url": "https://tuoitre.vn/cac-dia-phuong-da-tuyen-dung-hon-16000-giao-vien-mam-non-pho-thong-cong-lap-100261224135622409.htm",
-      "pubDate": "24/12/2026 20:19",
-      "timestamp": 1798118358422,
-      "isLive": true
-    },
-    {
-      "id": "gh-tuoitre-edu-6-1798118358422",
-      "source": "tuoitre",
-      "category": "edu",
-      "title": "Thí sinh Việt Nam thi IELTS yếu nhất kỹ năng nào?",
-      "summary": "Thí sinh Việt Nam đạt trung bình 6.2 ở bài thi IELTS học thuật, trong đó kỹ năng nói có điểm thấp nhất với 5.61, giảm so với mức 5.66 của kỳ trước.",
-      "url": "https://tuoitre.vn/thi-sinh-viet-nam-thi-ielts-yeu-nhat-ky-nang-nao-10026122411500084.htm",
-      "pubDate": "24/12/2026 20:19",
-      "timestamp": 1798118358422,
-      "isLive": true
-    },
-    {
-      "id": "gh-tuoitre-edu-7-1798118358422",
+      "id": "gh-tuoitre-edu-7-1798121767817",
       "source": "tuoitre",
       "category": "edu",
       "title": "Giáo sư, phó giáo sư không còn giữ chức danh suốt đời khi chuyển trường",
       "summary": "Theo quy định mới của Bộ Giáo dục và Đào tạo, chức danh giáo sư, phó giáo sư gắn với vị trí việc làm tại cơ sở giáo dục đại học; khi chuyển sang trường khác, nhà khoa học phải được xem xét bổ nhiệm theo quy định mới.",
       "url": "https://tuoitre.vn/giao-su-pho-giao-su-khong-con-giu-chuc-danh-suot-doi-khi-chuyen-truong-100261224120908718.htm",
-      "pubDate": "24/12/2026 20:19",
-      "timestamp": 1798118358422,
+      "pubDate": "24/12/2026 21:16",
+      "timestamp": 1798121767817,
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-all-0-1798117680000",
+      "id": "gh-tuoitre-edu-0-1798121767816",
+      "source": "tuoitre",
+      "category": "edu",
+      "title": "Hà Nội chọn ngoại ngữ là môn thi thứ ba vào lớp 10 công lập",
+      "summary": "Hà Nội chọn ngoại ngữ là môn thi thứ ba vào lớp 10 năm 2027, trong khi theo quy định mới, từ năm 2028 thí sinh chỉ thi toán và ngữ văn.",
+      "url": "https://tuoitre.vn/ha-noi-chon-ngoai-ngu-la-mon-thi-thu-ba-vao-lop-10-cong-lap-100261223155224074.htm",
+      "pubDate": "24/12/2026 21:16",
+      "timestamp": 1798121767816,
+      "isLive": true
+    },
+    {
+      "id": "gh-tuoitre-edu-1-1798121767816",
+      "source": "tuoitre",
+      "category": "edu",
+      "title": "Công bố 91 ngành, nghề được miễn 100% học phí",
+      "summary": "Bộ Giáo dục và Đào tạo công bố 91 ngành, nghề trung cấp, cao đẳng được miễn 100% học phí và hơn 300 ngành, nghề được giảm 70%.",
+      "url": "https://tuoitre.vn/cong-bo-91-nganh-nghe-duoc-mien-100-hoc-phi-100261224152436884.htm",
+      "pubDate": "24/12/2026 21:16",
+      "timestamp": 1798121767816,
+      "isLive": true
+    },
+    {
+      "id": "gh-tuoitre-edu-2-1798121767816",
+      "source": "tuoitre",
+      "category": "edu",
+      "title": "Học viện Báo chí và Tuyên truyền đổi tên từ năm 2027",
+      "summary": "Từ 1-1-2027, Học viện Báo chí và Tuyên truyền đổi thành Trường Đại học Báo chí và Tuyên truyền. Học viện Hành chính và Quản trị công đổi thành Trường Đại học Hành chính và Chính sách công.",
+      "url": "https://tuoitre.vn/hoc-vien-bao-chi-va-tuyen-truyen-doi-ten-tu-nam-2027-100261224145859551.htm",
+      "pubDate": "24/12/2026 21:16",
+      "timestamp": 1798121767816,
+      "isLive": true
+    },
+    {
+      "id": "gh-tuoitre-edu-3-1798121767816",
+      "source": "tuoitre",
+      "category": "edu",
+      "title": "Thi lớp 10 ở TP.HCM dự kiến vào ngày 1 và 2-6-2027",
+      "summary": "Kỳ thi lớp 10 ở TP.HCM dự kiến diễn ra vào ngày 1 và 2-6-2027 với 3 môn thi: toán, văn, ngoại ngữ.",
+      "url": "https://tuoitre.vn/thi-lop-10-o-tphcm-du-kien-vao-ngay-1-va-2-6-2027-100261224154252371.htm",
+      "pubDate": "24/12/2026 21:16",
+      "timestamp": 1798121767816,
+      "isLive": true
+    },
+    {
+      "id": "gh-tuoitre-edu-4-1798121767816",
+      "source": "tuoitre",
+      "category": "edu",
+      "title": "SAMCO và UEH hợp tác đưa Nghị quyết 57 vào thực tiễn",
+      "summary": "Không dừng ở việc đào tạo, tuyển dụng sinh viên, SAMCO và Đại học Kinh tế TP.HCM (UEH) còn 'bắt tay' nghiên cứu, thử nghiệm các giải pháp giao thông xanh, logistics thông minh, đưa tri thức từ giảng đường vào thực tiễn doanh nghiệp.",
+      "url": "https://tuoitre.vn/samco-va-ueh-hop-tac-dua-nghi-quyet-57-vao-thuc-tien-100261224145847758.htm",
+      "pubDate": "24/12/2026 21:16",
+      "timestamp": 1798121767816,
+      "isLive": true
+    },
+    {
+      "id": "gh-tuoitre-edu-5-1798121767816",
+      "source": "tuoitre",
+      "category": "edu",
+      "title": "Các địa phương đã tuyển dụng hơn 16.000 giáo viên mầm non, phổ thông công lập",
+      "summary": "Theo báo cáo tổng kết công tác giáo dục năm 2026 của Bộ Giáo dục và Đào tạo, số giáo viên trong biên chế nghỉ việc, chuyển việc năm học 2025-2026 là 2.099 người, giảm hơn 1.000 người so với năm học trước.",
+      "url": "https://tuoitre.vn/cac-dia-phuong-da-tuyen-dung-hon-16000-giao-vien-mam-non-pho-thong-cong-lap-100261224135622409.htm",
+      "pubDate": "24/12/2026 21:16",
+      "timestamp": 1798121767816,
+      "isLive": true
+    },
+    {
+      "id": "gh-tuoitre-edu-6-1798121767816",
+      "source": "tuoitre",
+      "category": "edu",
+      "title": "Thí sinh Việt Nam thi IELTS yếu nhất kỹ năng nào?",
+      "summary": "Thí sinh Việt Nam đạt trung bình 6.2 ở bài thi IELTS học thuật, trong đó kỹ năng nói có điểm thấp nhất với 5.61, giảm so với mức 5.66 của kỳ trước.",
+      "url": "https://tuoitre.vn/thi-sinh-viet-nam-thi-ielts-yeu-nhat-ky-nang-nao-10026122411500084.htm",
+      "pubDate": "24/12/2026 21:16",
+      "timestamp": 1798121767816,
+      "isLive": true
+    },
+    {
+      "id": "gh-thanhnien-all-0-1798121340000",
+      "source": "thanhnien",
+      "category": "all",
+      "title": "Đội nữ futsal Hà Nam tạo địa chấn, đánh bại đương kim vô địch Thái Sơn Nam TP.HCM",
+      "summary": "Một bất ngờ đã xảy ra ở giải futsal nữ VĐQG 2026 khi đối thủ mạnh Thái Sơn Nam TP.HCM đã ngã ngựa.",
+      "url": "https://thanhnien.vn/doi-nu-futsal-ha-nam-tao-dia-chan-danh-bai-duong-kim-thai-son-nam-tphcm-185261224210620557.htm",
+      "pubDate": "24/12/2026 21:09",
+      "timestamp": 1798121340000,
+      "isLive": true
+    },
+    {
+      "id": "gh-thanhnien-all-1-1798120320000",
+      "source": "thanhnien",
+      "category": "all",
+      "title": "'Dũng trọc Hà Đông' bị đề nghị truy tố 2 tội",
+      "summary": "Nguyễn Văn Dũng, giang hồ mạng được biết đến với cái tên 'Dũng trọc Hà Đông', bị cáo buộc sản xuất các phim ngắn mang đậm màu sắc bạo lực và lợi dụng quyền tự do dân chủ.",
+      "url": "https://thanhnien.vn/dung-troc-ha-dong-bi-de-nghi-truy-to-2-toi-185261224204129388.htm",
+      "pubDate": "24/12/2026 20:52",
+      "timestamp": 1798120320000,
+      "isLive": true
+    },
+    {
+      "id": "gh-thanhnien-all-2-1798120320000",
+      "source": "thanhnien",
+      "category": "all",
+      "title": "Thủ tướng Israel cảnh báo Iran về lằn ranh đỏ",
+      "summary": "Theo hãng tin AFP, Thủ tướng Israel Gadi Eisenkot ngày 23.12 cảnh báo Israel sẽ có phản ứng mạnh mẽ trước bất kỳ cuộc tấn công bằng vũ khí phi quy ước nào từ phía Iran.",
+      "url": "https://thanhnien.vn/thu-tuong-israel-canh-bao-iran-ve-lan-ranh-do-185261224200020028.htm",
+      "pubDate": "24/12/2026 20:52",
+      "timestamp": 1798120320000,
+      "isLive": true
+    },
+    {
+      "id": "gh-thanhnien-edu-0-1798120080000",
+      "source": "thanhnien",
+      "category": "edu",
+      "title": "Vì sao học viên đứng thứ 23 về điểm số là thủ khoa tốt nghiệp Học viện Kỹ thuật quân sự?",
+      "summary": "Trong 492 kỹ sư quân sự khóa 57 vừa tốt nghiệp Học viện Kỹ thuật quân sự, không có học viên nào đạt loại xuất sắc. Người được công nhận thủ khoa đứng thứ 23 về điểm số.",
+      "url": "https://thanhnien.vn/vi-sao-hoc-vien-dung-thu-23-ve-diem-so-la-thu-khoa-tot-nghiep-hoc-vien-ky-thuat-quan-su-18526122419491072.htm",
+      "pubDate": "24/12/2026 20:48",
+      "timestamp": 1798120080000,
+      "isLive": true
+    },
+    {
+      "id": "gh-thanhnien-all-4-1798118880000",
+      "source": "thanhnien",
+      "category": "all",
+      "title": "Thủ tướng yêu cầu cơ cấu lại thực chất, toàn diện hệ thống các tổ chức tín dụng",
+      "summary": "Thủ tướng Lê Minh Hưng lưu ý Ngân hàng Nhà nước mạnh dạn đề xuất giải pháp đột phá để giúp các tổ chức tín dụng xử lý những vấn đề đang tồn đọng.",
+      "url": "https://thanhnien.vn/thu-tuong-yeu-cau-co-cau-lai-thuc-chat-toan-dien-he-thong-cac-to-chuc-tin-dung-185261224195744351.htm",
+      "pubDate": "24/12/2026 20:28",
+      "timestamp": 1798118880000,
+      "isLive": true
+    },
+    {
+      "id": "gh-thanhnien-all-5-1798117680000",
       "source": "thanhnien",
       "category": "all",
       "title": "Bình quân 1 người Việt Nam chi 85,6 USD mua thuốc trong năm 2026",
@@ -190,7 +245,7 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-all-1-1798117200000",
+      "id": "gh-thanhnien-all-6-1798117200000",
       "source": "thanhnien",
       "category": "all",
       "title": "Xem nhanh 20h ngày 24.12: Xe máy lấn sang làn, giao lộ 'nóng' ùn ứ | Kiếm triệu USD từ nhạc Giáng sinh",
@@ -201,7 +256,7 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-all-2-1798117200000",
+      "id": "gh-thanhnien-all-7-1798117200000",
       "source": "thanhnien",
       "category": "all",
       "title": "Chuyên gia tìm lời giải, gỡ vướng mắc để đưa nghiên cứu khoa học ra thị trường",
@@ -212,62 +267,7 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-all-3-1798117200000",
-      "source": "thanhnien",
-      "category": "all",
-      "title": "Khi nét hoài cổ gặp gỡ hiện đại trên chiếc mũ baker boy kinh điển",
-      "summary": "Từ những thước phim châu Âu thế kỷ trước cho đến đường phố sành điệu hôm nay, mũ baker boy vẫn giữ nguyên sức hút đặc biệt nhờ phom dáng vòm mềm cùng phần lưỡi trai gọn gàng.",
-      "url": "https://thanhnien.vn/khi-net-hoai-co-gap-go-hien-dai-tren-chiec-mu-baker-boy-kinh-dien-185261222220601179.htm",
-      "pubDate": "24/12/2026 20:00",
-      "timestamp": 1798117200000,
-      "isLive": true
-    },
-    {
-      "id": "gh-thanhnien-all-4-1798117020000",
-      "source": "thanhnien",
-      "category": "all",
-      "title": "Volkswagen ID. Era 9X ngập tràn công nghệ 'xịn', chốt giá từ 2,999 tỉ đồng",
-      "summary": "Mẫu SUV cỡ lớn Volkswagen ID. Era 9X chính thức trình làng Việt Nam với giá từ 2,999 tỉ đồng, mở màn cho xu hướng xe điện mở rộng phạm vi hoạt động (EREV) nhờ khả năng di chuyển hơn 1.650 km.",
-      "url": "https://thanhnien.vn/volkswagen-id-era-9x-ngap-tran-cong-nghe-xin-chot-gia-tu-2999-ti-dong-185261224195712111.htm",
-      "pubDate": "24/12/2026 19:57",
-      "timestamp": 1798117020000,
-      "isLive": true
-    },
-    {
-      "id": "gh-thanhnien-all-5-1798116840000",
-      "source": "thanhnien",
-      "category": "all",
-      "title": "Trung Quốc siết phim ngắn 'tổng tài', báo thù, trùng sinh",
-      "summary": "Những câu chuyện tình yêu với tổng tài bá đạo, xuyên không, trùng sinh hay báo thù từng giúp phim ngắn Trung Quốc thu hút hàng trăm triệu khán giả. Nay, các nhà sản xuất đứng trước sức ép phải thay đổi công thức làm phim.",
-      "url": "https://thanhnien.vn/trung-quoc-siet-phim-ngan-tong-tai-bao-thu-trung-sinh-185261224195429836.htm",
-      "pubDate": "24/12/2026 19:54",
-      "timestamp": 1798116840000,
-      "isLive": true
-    },
-    {
-      "id": "gh-thanhnien-all-6-1798116600000",
-      "source": "thanhnien",
-      "category": "all",
-      "title": "Cục Điện ảnh yêu cầu gỡ phim 'Khi hoa rừng nở rộ' vì có 'đường lưỡi bò'",
-      "summary": "Ngày 24.12, Cục Điện ảnh (Bộ VH-TT-DL) có văn bản yêu cầu Công ty Image Future Investment (HK) Limited gỡ bỏ phim 'Khi hoa rừng nở rộ', sau khi phát hiện tác phẩm có hình ảnh bản đồ 'đường lưỡi bò' phi pháp.",
-      "url": "https://thanhnien.vn/cuc-dien-anh-yeu-cau-go-phim-khi-hoa-rung-no-ro-vi-co-duong-luoi-bo-185261224194018523.htm",
-      "pubDate": "24/12/2026 19:50",
-      "timestamp": 1798116600000,
-      "isLive": true
-    },
-    {
-      "id": "gh-thanhnien-all-7-1798115220000",
-      "source": "thanhnien",
-      "category": "all",
-      "title": "Thế giới rộn ràng đón Giáng sinh 2026",
-      "summary": "Hoạt động Giáng sinh đang diễn ra khắp chốn, từ những đô thị sầm uất đến các vùng xung đột, như là lời nhắc nhở rằng thế giới luôn cần có những khoảnh khắc của hòa bình.",
-      "url": "https://thanhnien.vn/the-gioi-ron-rang-don-giang-sinh-2026-185261224190249606.htm",
-      "pubDate": "24/12/2026 19:27",
-      "timestamp": 1798115220000,
-      "isLive": true
-    },
-    {
-      "id": "gh-thanhnien-edu-0-1798112340000",
+      "id": "gh-thanhnien-edu-1-1798112340000",
       "source": "thanhnien",
       "category": "edu",
       "title": "Chặn 'chạy phiếu' khi giao trường đại học tự xét giáo sư, phó giáo sư",
@@ -278,7 +278,7 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-edu-1-1798110840000",
+      "id": "gh-thanhnien-edu-2-1798110840000",
       "source": "thanhnien",
       "category": "edu",
       "title": "'Chốt' môn thi thứ 3 vào lớp 10 là ngoại ngữ, học sinh Quảng Ninh có 3 lựa chọn",
@@ -289,7 +289,7 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-edu-2-1798109340000",
+      "id": "gh-thanhnien-edu-3-1798109340000",
       "source": "thanhnien",
       "category": "edu",
       "title": "Danh sách hơn 90 ngành miễn học phí và hơn 300 ngành giảm 70% học phí",
@@ -300,7 +300,7 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-edu-3-1798107000000",
+      "id": "gh-thanhnien-edu-4-1798107000000",
       "source": "thanhnien",
       "category": "edu",
       "title": "Hà Nội chốt môn thi thứ 3 vào lớp 10",
@@ -311,7 +311,7 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-edu-4-1798104540000",
+      "id": "gh-thanhnien-edu-5-1798104540000",
       "source": "thanhnien",
       "category": "edu",
       "title": "Hai học viện đổi tên thành trường đại học",
@@ -322,7 +322,7 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-edu-5-1798102500000",
+      "id": "gh-thanhnien-edu-6-1798102500000",
       "source": "thanhnien",
       "category": "edu",
       "title": "Giáo viên kiệt sức vì ‘áp lực kép’ từ mạng xã hội và camera giám sát",
@@ -333,7 +333,7 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-edu-6-1798098600000",
+      "id": "gh-thanhnien-edu-7-1798098600000",
       "source": "thanhnien",
       "category": "edu",
       "title": "Phụ huynh TP.HCM mua, mượn sách giáo khoa năm 2027-2028 tại trường theo tinh thần tự nguyện",
@@ -341,17 +341,6 @@
       "url": "https://thanhnien.vn/phu-huynh-tphcm-mua-muon-sach-giao-khoa-nam-2027-2028-tai-truong-theo-tinh-than-tu-nguyen-185261224133555223.htm",
       "pubDate": "24/12/2026 14:50",
       "timestamp": 1798098600000,
-      "isLive": true
-    },
-    {
-      "id": "gh-thanhnien-edu-7-1798097880000",
-      "source": "thanhnien",
-      "category": "edu",
-      "title": "Lần đầu tiên ban hành chuẩn chương trình đào tạo lĩnh vực báo chí và thông tin",
-      "summary": "Bộ GD-ĐT vừa quy định chuẩn chương trình đào tạo trình độ ĐH lĩnh vực báo chí và thông tin, đặt ra những yêu cầu tối thiểu về chuẩn đầu ra, khối lượng kiến thức, đội ngũ giảng viên, cơ sở vật chất và điều kiện bảo đảm chất lượng.",
-      "url": "https://thanhnien.vn/lan-dau-tien-ban-hanh-chuan-chuong-trinh-dao-tao-linh-vuc-bao-chi-va-thong-tin-185261224124807587.htm",
-      "pubDate": "24/12/2026 14:38",
-      "timestamp": 1798097880000,
       "isLive": true
     },
     {
@@ -396,6 +385,17 @@
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVjZkblgwNmd5cHk0UkJBdjFldmRQeUE5M0xqNGZZbFdqY2F1MlJFTVZVVjVhZEprdE9jMDNJTzBvYlBjRXVvNGU5dWFIQ1NHTUJGSmdZeGI4ODdvc01kVkZsNzEwU0FtOTR2eE1BMGhob1lSTDJSOFNKNUV6ZzFqVHJfdEZUem1WYXdSMU5yOHpfSzhQSGxZTmxUcFlYRElQdGpoa1pn?oc=5",
       "pubDate": "23/12/2026 10:48",
       "timestamp": 1797997732000,
+      "isLive": true
+    },
+    {
+      "id": "gh-cand-edu-7-1797943526000",
+      "source": "cand",
+      "category": "edu",
+      "title": "Trung thành, tinh thông, tiên phong là phương châm rèn luyện của tuổi trẻ Quân đội",
+      "summary": "Trung thành, tinh thông, tiên phong là phương châm rèn luyện của tuổi trẻ Quân đội Báo Công an nhân dân",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTC1jUnNXd09QWWN3bmcybVJwd3pKRzVpYzR1UVRDdXhsSTJ3dElLVFFXaUg1S0lCZzQyM3czS0hfdVItZWFfdVYzbU5Gd1VOc2c1b1d1R3cyZGJwZ2hPQVczQktrTTZXSWxuaE1mR2hhNUxIMnJvVDNVMF9NMW9RZEF2VWJOcnpWNmlwa0NVYmtzZjRiZVRWdE9XNTVqcmpTUFhhcENRZWNkcDVRbk9GeE53?oc=5",
+      "pubDate": "22/12/2026 19:45",
+      "timestamp": 1797943526000,
       "isLive": true
     }
   ]
