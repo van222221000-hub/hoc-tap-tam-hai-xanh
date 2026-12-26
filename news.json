@@ -1,174 +1,196 @@
 {
-  "updatedAt": "20:54:57 — 26/12/2026",
-  "updatedTimestamp": 1798293297109,
+  "updatedAt": "21:23:27 — 26/12/2026",
+  "updatedTimestamp": 1798295007235,
   "articles": [
     {
-      "id": "gh-tuoitre-all-0-1798293296266",
+      "id": "gh-tuoitre-all-0-1798295006381",
       "source": "tuoitre",
       "category": "all",
+      "title": "Ông Netanyahu tiếp tục kêu gọi biểu tình, Israel lo bùng phát bạo lực",
+      "summary": "Cựu Thủ tướng Netanyahu tiếp tục kêu gọi người dân biểu tình để phản đối chính phủ của Thủ tướng Gadi Eisenkot.",
+      "url": "https://tuoitre.vn/ong-netanyahu-tiep-tuc-keu-goi-bieu-tinh-israel-lo-bung-phat-bao-luc-100261226203420249.htm",
+      "pubDate": "26/12/2026 21:23",
+      "timestamp": 1798295006381,
+      "isLive": true
+    },
+    {
+      "id": "gh-tuoitre-all-1-1798295006381",
+      "source": "tuoitre",
+      "category": "all",
+      "title": "Lộ diện khu phố Tàu mới nhất của châu Á",
+      "summary": "Doanh nghiệp, nhà đầu tư và du khách Trung Quốc đang ngày càng hiện diện tại thủ đô thương mại Sri Lanka.",
+      "url": "https://tuoitre.vn/lo-dien-khu-pho-tau-moi-nhat-cua-chau-a-100261226200929127.htm",
+      "pubDate": "26/12/2026 21:23",
+      "timestamp": 1798295006381,
+      "isLive": true
+    },
+    {
+      "id": "gh-tuoitre-all-2-1798295006381",
+      "source": "tuoitre",
+      "category": "all",
+      "title": "BTS tái xuất, 'Dưới bóng điện hạ' lập kỷ lục: Giải trí Hàn Quốc năm 2026 có gì?",
+      "summary": "BTS trở lại, cơn sốt Bad của ATEEZ, phim điện ảnh Dưới bóng điện hạ bùng nổ... là những hiện tượng gây chú ý trong làng giải trí Hàn Quốc năm 2026.",
+      "url": "https://tuoitre.vn/bts-tai-xuat-duoi-bong-dien-ha-lap-ky-luc-giai-tri-han-quoc-nam-2026-co-gi-100261226202257318.htm",
+      "pubDate": "26/12/2026 21:23",
+      "timestamp": 1798295006381,
+      "isLive": true
+    },
+    {
+      "id": "gh-tuoitre-all-3-1798295006381",
+      "source": "tuoitre",
+      "category": "all",
+      "title": "Nga xác nhận tập kích lớn vào Ukraine, nêu mục tiêu ở Kiev và Biển Đen",
+      "summary": "Bộ Quốc phòng Nga xác nhận đã nối lại các cuộc tấn công nhằm vào những mục tiêu quân sự tại Ukraine ngay sau khi lệnh ngừng bắn dịp Giáng sinh kết thúc.",
+      "url": "https://tuoitre.vn/nga-xac-nhan-tap-kich-lon-vao-ukraine-neu-muc-tieu-o-kiev-va-bien-den-100261226195708019.htm",
+      "pubDate": "26/12/2026 21:23",
+      "timestamp": 1798295006381,
+      "isLive": true
+    },
+    {
+      "id": "gh-tuoitre-all-4-1798295006381",
+      "source": "tuoitre",
+      "category": "all",
+      "title": "Con trai Clint Eastwood chia sẻ ảnh thời thơ ấu bên cha",
+      "summary": "Sau khi huyền thoại Hollywood Clint Eastwood qua đời ở tuổi 96, con trai ông - diễn viên Scott Eastwood - gửi lời cảm ơn trước tình cảm và sự động viên mà gia đình nhận được.",
+      "url": "https://tuoitre.vn/con-trai-clint-eastwood-chia-se-anh-thoi-tho-au-ben-cha-100261226194937001.htm",
+      "pubDate": "26/12/2026 21:23",
+      "timestamp": 1798295006381,
+      "isLive": true
+    },
+    {
+      "id": "gh-tuoitre-all-5-1798295006381",
+      "source": "tuoitre",
+      "category": "all",
+      "title": "Trung Quốc: Phát hiện 'hộp thời gian' 10.000 năm tuổi dưới lòng đất, bí ẩn không kém 'Atlantis' Tam Tinh Đôi",
+      "summary": "Di chỉ Vân Hồ sâu gần 40m vừa hé lộ dấu tích văn minh biển 10.000 năm tuổi, cùng \"Atlantis\" Tam Tinh Đôi viết lại lịch sử cổ đại Trung Hoa.",
+      "url": "https://tuoitre.vn/trung-quoc-phat-hien-hop-thoi-gian-10000-nam-tuoi-duoi-long-dat-bi-an-khong-kem-atlantis-tam-tinh-doi-100261226193537606.htm",
+      "pubDate": "26/12/2026 21:23",
+      "timestamp": 1798295006381,
+      "isLive": true
+    },
+    {
+      "id": "gh-tuoitre-all-6-1798295006381",
+      "source": "tuoitre",
+      "category": "all",
+      "title": "Techcom Insurance tiếp sức người trao giọt máu hồng ở ‘Dấu chân Y’ lần 10",
+      "summary": "Ngày 23-12, Trường đại học Y Hà Nội phối hợp với Viện Huyết học - Truyền máu Trung ương tổ chức chương trình hiến máu toàn trường 'Dấu chân Y' lần thứ 10.",
+      "url": "https://tuoitre.vn/techcom-insurance-tiep-suc-nguoi-trao-giot-mau-hong-o-dau-chan-y-lan-10-100261226195020092.htm",
+      "pubDate": "26/12/2026 21:23",
+      "timestamp": 1798295006381,
+      "isLive": true
+    },
+    {
+      "id": "gh-tuoitre-all-7-1798295006381",
+      "source": "tuoitre",
+      "category": "all",
+      "title": "Vinh danh đặc biệt chiến dịch Quang Trung thần tốc và 500 ngày đêm",
+      "summary": "Hai chiến dịch có quy mô và ý nghĩa lớn đối với đất nước là Quang Trung thần tốc và 500 ngày đêm đẩy mạnh thực hiện tìm kiếm, quy tập và xác định danh tính hài cốt liệt sĩ sẽ được vinh danh đặc biệt tại lễ trao giải Human Act Prize 2026 vào",
+      "url": "https://tuoitre.vn/vinh-danh-dac-biet-chien-dich-quang-trung-than-toc-va-500-ngay-dem-100261226192125385.htm",
+      "pubDate": "26/12/2026 21:23",
+      "timestamp": 1798295006381,
+      "isLive": true
+    },
+    {
+      "id": "gh-tuoitre-edu-0-1798295004309",
+      "source": "tuoitre",
+      "category": "edu",
       "title": "Thủ khoa tốt nghiệp Học viện Kỹ thuật quân sự kể về anh cả Nhất Thương",
       "summary": "Hình ảnh anh Nguyễn Ngọc Nhất Thương, 32 tuổi, rơi những giọt nước mắt hạnh phúc khi nhìn người em trai mồ côi cả cha lẫn mẹ tốt nghiệp thủ khoa Học viện Kỹ thuật quân sự đã khiến nhiều người không khỏi xúc động.",
       "url": "https://tuoitre.vn/thu-khoa-tot-nghiep-hoc-vien-ky-thuat-quan-su-ke-ve-anh-ca-nhat-thuong-100261226120713231.htm",
-      "pubDate": "26/12/2026 20:54",
-      "timestamp": 1798293296266,
+      "pubDate": "26/12/2026 21:23",
+      "timestamp": 1798295004309,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-all-1-1798293296266",
-      "source": "tuoitre",
-      "category": "all",
-      "title": "Ra mắt bộ tem kỷ niệm 50 năm thành phố mang tên Bác",
-      "summary": "Bộ tem bưu chính kỷ niệm 50 năm thành phố Sài Gòn - Gia Định vinh dự mang tên Chủ tịch Hồ Chí Minh phát hành ngày 26-12, khắc họa hình ảnh thành phố mang tên Bác qua những công trình kiến trúc và biểu tượng tiêu biểu.",
-      "url": "https://tuoitre.vn/ra-mat-bo-tem-ky-niem-50-nam-thanh-pho-mang-ten-bac-100261226184940427.htm",
-      "pubDate": "26/12/2026 20:54",
-      "timestamp": 1798293296266,
-      "isLive": true
-    },
-    {
-      "id": "gh-tuoitre-all-2-1798293296266",
-      "source": "tuoitre",
-      "category": "all",
-      "title": "Thủ tướng yêu cầu chi trả gộp 2 tháng lương hưu, trợ cấp bảo hiểm xã hội dịp Tết 2027",
-      "summary": "Thủ tướng Lê Minh Hưng yêu cầu thực hiện chi trả gộp lương hưu và trợ cấp bảo hiểm xã hội của tháng 1 và tháng 2-2027 vào kỳ chi trả tháng 1-2027, tạo điều kiện để người thụ hưởng vui xuân, đón Tết.",
-      "url": "https://tuoitre.vn/thu-tuong-yeu-cau-chi-tra-gop-2-thang-luong-huu-tro-cap-bao-hiem-xa-hoi-dip-tet-2027-100261226183621134.htm",
-      "pubDate": "26/12/2026 20:54",
-      "timestamp": 1798293296266,
-      "isLive": true
-    },
-    {
-      "id": "gh-tuoitre-all-3-1798293296266",
-      "source": "tuoitre",
-      "category": "all",
-      "title": "Đuông dừa nguy hiểm ra sao mà nhiều địa phương miền Tây cấm nhân nuôi?",
-      "summary": "Đuông dừa là giai đoạn ấu trùng của bọ vòi voi đỏ, có tên khoa học Rhynchophorus ferrugineus Olivier. Đây là loài sinh vật gây hại nguy hiểm đối với cây dừa và nhiều loại cây thuộc họ Cau, trong đó có cọ dầu, chà là và một số loài cau cảnh.",
-      "url": "https://tuoitre.vn/duong-dua-nguy-hiem-ra-sao-ma-nhieu-dia-phuong-mien-tay-cam-nhan-nuoi-100261226173825069.htm",
-      "pubDate": "26/12/2026 20:54",
-      "timestamp": 1798293296266,
-      "isLive": true
-    },
-    {
-      "id": "gh-tuoitre-all-4-1798293296266",
-      "source": "tuoitre",
-      "category": "all",
-      "title": "Đa sắc trải nghiệm mùa lễ hội cuối năm cùng Dalattourist",
-      "summary": "Hòa nhịp Festival Hoa Đà Lạt lần thứ XI - năm 2026 chủ đề “Đà Lạt - Bản giao hòa của sắc hoa và âm nhạc”, Công ty cổ phần Du lịch Lâm Đồng (Dalattourist) mang đến chuỗi trải nghiệm kết nối thiên nhiên, văn hóa bản địa và ẩm thực cao nguyên.",
-      "url": "https://tuoitre.vn/da-sac-trai-nghiem-mua-le-hoi-cuoi-nam-cung-dalattourist-100261226180923212.htm",
-      "pubDate": "26/12/2026 20:54",
-      "timestamp": 1798293296266,
-      "isLive": true
-    },
-    {
-      "id": "gh-tuoitre-all-5-1798293296266",
-      "source": "tuoitre",
-      "category": "all",
-      "title": "Bệnh viện Hoàn Mỹ Sài Gòn: Điểm đến chăm sóc sức khỏe của khách hàng Campuchia",
-      "summary": "Nằm ở trung tâm TP.HCM, chỉ cách Phnom Penh (Campuchia) chuyến bay ngắn, Bệnh viện Hoàn Mỹ Sài Gòn đã phục vụ hàng triệu lượt bệnh nhân trên toàn khu vực từ năm 1999.",
-      "url": "https://tuoitre.vn/benh-vien-hoan-my-sai-gon-diem-den-cham-soc-suc-khoe-cua-khach-hang-campuchia-100261226154733354.htm",
-      "pubDate": "26/12/2026 20:54",
-      "timestamp": 1798293296266,
-      "isLive": true
-    },
-    {
-      "id": "gh-tuoitre-all-6-1798293296266",
-      "source": "tuoitre",
-      "category": "all",
-      "title": "Quýt hồng Cần Thơ mất mùa vẫn hút khách nhờ mô hình 1 vườn, 2 nguồn thu",
-      "summary": "Quýt hồng Cần Thơ chỉ đạt khoảng 25% so với năm ngoái, mất mùa vẫn hút khách nhờ mô hình \"một vườn, hai nguồn thu\".",
-      "url": "https://tuoitre.vn/quyt-hong-can-tho-mat-mua-van-hut-khach-nho-mo-hinh-1-vuon-2-nguon-thu-100261226152347373.htm",
-      "pubDate": "26/12/2026 20:54",
-      "timestamp": 1798293296266,
-      "isLive": true
-    },
-    {
-      "id": "gh-tuoitre-all-7-1798293296266",
-      "source": "tuoitre",
-      "category": "all",
-      "title": "Tư vấn Incheon: Long Thành hướng tới hành trình bay 'ít giấy tờ hơn, thủ tục nhanh hơn'",
-      "summary": "Nhận diện khuôn mặt, tự gửi hành lý và nền tảng dữ liệu dùng chung là những điểm được tư vấn Incheon đánh giá cao tại sân bay Long Thành.",
-      "url": "https://tuoitre.vn/tu-van-incheon-long-thanh-huong-toi-hanh-trinh-bay-it-giay-to-hon-thu-tuc-nhanh-hon-100261226175014065.htm",
-      "pubDate": "26/12/2026 20:54",
-      "timestamp": 1798293296266,
-      "isLive": true
-    },
-    {
-      "id": "gh-tuoitre-edu-1-1798293294529",
+      "id": "gh-tuoitre-edu-1-1798295004309",
       "source": "tuoitre",
       "category": "edu",
       "title": "Nhiều trường tiểu học, trung học TP.HCM cho học sinh nghỉ Tết 2 tuần sau khi được tự chủ",
       "summary": "Trường THCS-THPT Trần Đại Nghĩa, Trường Tiểu học Tân Sơn Nhì, Trường THPT Trường Chinh… vừa có quyết định cho học sinh nghỉ Tết Nguyên đán 2 tuần.",
       "url": "https://tuoitre.vn/nhieu-truong-tieu-hoc-trung-hoc-tphcm-cho-hoc-sinh-nghi-tet-2-tuan-sau-khi-duoc-tu-chu-100261226172944481.htm",
-      "pubDate": "26/12/2026 20:54",
-      "timestamp": 1798293294529,
+      "pubDate": "26/12/2026 21:23",
+      "timestamp": 1798295004309,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-edu-2-1798293294529",
+      "id": "gh-tuoitre-edu-2-1798295004309",
       "source": "tuoitre",
       "category": "edu",
       "title": "50 trường ở TP.HCM có điểm chuẩn dưới 13,75: Những trường nào xét tuyển lớp 10?",
       "summary": "Khoảng 50 trường THPT công lập tại TP.HCM có điểm chuẩn nguyện vọng 1 dưới 13,75 điểm trong kỳ tuyển sinh lớp 10 năm học 2026-2027.",
       "url": "https://tuoitre.vn/50-truong-o-tphcm-co-diem-chuan-duoi-1375-nhung-truong-nao-xet-tuyen-lop-10-100261226165636119.htm",
-      "pubDate": "26/12/2026 20:54",
-      "timestamp": 1798293294529,
+      "pubDate": "26/12/2026 21:23",
+      "timestamp": 1798295004309,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-edu-3-1798293294529",
+      "id": "gh-tuoitre-edu-3-1798295004309",
       "source": "tuoitre",
       "category": "edu",
       "title": "Phía sau khoảnh khắc người anh ngàn thương rơi nước mắt trong lễ tốt nghiệp của em",
       "summary": "Những ngày qua, khoảnh khắc gương mặt khắc khổ của người anh trai Nhất Thương (Gia Lai) rơi nước mắt trong lễ tốt nghiệp của người em tại Học viện Kỹ thuật quân sự lay động cộng đồng mạng.",
       "url": "https://tuoitre.vn/phia-sau-khoanh-khac-nguoi-anh-ngan-thuong-roi-nuoc-mat-trong-le-tot-nghiep-cua-em-100261226160328509.htm",
-      "pubDate": "26/12/2026 20:54",
-      "timestamp": 1798293294529,
+      "pubDate": "26/12/2026 21:23",
+      "timestamp": 1798295004309,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-edu-4-1798293294529",
+      "id": "gh-tuoitre-edu-4-1798295004309",
       "source": "tuoitre",
       "category": "edu",
       "title": "Đi du học về làm shipper: Thế hệ 'hải quy' ở Trung Quốc có hết thời?",
       "summary": "Từng chi hàng tỉ đồng cho những năm tháng du học ở các quốc gia phát triển, không ít 'hải quy' - thế hệ du học sinh trở về Trung Quốc - nay phải chật vật tìm việc, thậm chí chấp nhận làm shipper để gánh khoản vay mua nhà.",
       "url": "https://tuoitre.vn/di-du-hoc-ve-lam-shipper-the-he-hai-quy-o-trung-quoc-co-het-thoi-100261226101821809.htm",
-      "pubDate": "26/12/2026 20:54",
-      "timestamp": 1798293294529,
+      "pubDate": "26/12/2026 21:23",
+      "timestamp": 1798295004309,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-edu-5-1798293294529",
+      "id": "gh-tuoitre-edu-5-1798295004309",
       "source": "tuoitre",
       "category": "edu",
       "title": "TP.HCM chính thức chọn ngoại ngữ là môn thứ ba trong kỳ thi lớp 10",
       "summary": "TP.HCM chính thức chọn ngoại ngữ là môn thứ ba trong kỳ thi lớp 10 năm học 2027-2028. Kỳ thi sẽ diễn ra ngày 1 và 2-6-2027.",
       "url": "https://tuoitre.vn/tphcm-chinh-thuc-chon-ngoai-ngu-la-mon-thu-ba-trong-ky-thi-lop-10-100261226153957672.htm",
-      "pubDate": "26/12/2026 20:54",
-      "timestamp": 1798293294529,
+      "pubDate": "26/12/2026 21:23",
+      "timestamp": 1798295004309,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-edu-6-1798293294529",
+      "id": "gh-tuoitre-edu-6-1798295004309",
       "source": "tuoitre",
       "category": "edu",
       "title": "Học đường sắt tốc độ cao, làm ở doanh nghiệp 4 tháng trước ngày tốt nghiệp",
       "summary": "Học xong kiến thức ở trường, sinh viên sẽ đến doanh nghiệp làm việc 4 tháng như một nhân sự để quen với môi trường làm việc trước ngày ra trường.",
       "url": "https://tuoitre.vn/hoc-duong-sat-toc-do-cao-lam-o-doanh-nghiep-4-thang-truoc-ngay-tot-nghiep-100261226150509824.htm",
-      "pubDate": "26/12/2026 20:54",
-      "timestamp": 1798293294529,
+      "pubDate": "26/12/2026 21:23",
+      "timestamp": 1798295004309,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-edu-7-1798293294529",
+      "id": "gh-tuoitre-edu-7-1798295004309",
       "source": "tuoitre",
       "category": "edu",
       "title": "Miền Tây có trường đào tạo bác sĩ theo đơn đặt hàng của doanh nghiệp y tế",
       "summary": "Trường đại học Cửu Long “bắt tay” doanh nghiệp thuộc lĩnh vực y tế trong việc hướng nghiệp, hỗ trợ kinh phí đào tạo và tuyển dụng sau tốt nghiệp đối với sinh viên khối khoa học sức khỏe của nhà trường.",
       "url": "https://tuoitre.vn/mien-tay-co-truong-dao-tao-bac-si-theo-don-dat-hang-cua-doanh-nghiep-y-te-100261226140113283.htm",
-      "pubDate": "26/12/2026 20:54",
-      "timestamp": 1798293294529,
+      "pubDate": "26/12/2026 21:23",
+      "timestamp": 1798295004309,
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-all-0-1798292880000",
+      "id": "gh-thanhnien-all-0-1798294740000",
+      "source": "thanhnien",
+      "category": "all",
+      "title": "Địa chấn tại sân Thống Nhất: Xuân Trường tỏa sáng, CLB TP.Đồng Nai thắng đậm CLB Công an TP.HCM 3-0",
+      "summary": "Tối 26.12, ở trận đấu bù vòng 12 V-League 2026-2027, CLB Công an TP.HCM bất ngờ thất bại 0-3 trước đội cuối bảng TP.Đồng Nai.",
+      "url": "https://thanhnien.vn/dia-chan-tai-san-thong-nhat-xuan-truong-toa-sang-clb-tpdong-nai-thang-dam-clb-cong-an-tphcm-3-0-185261226211022578.htm",
+      "pubDate": "26/12/2026 21:19",
+      "timestamp": 1798294740000,
+      "isLive": true
+    },
+    {
+      "id": "gh-thanhnien-all-1-1798292880000",
       "source": "thanhnien",
       "category": "all",
       "title": "Ông Netanyahu kêu gọi đợt biểu tình mới chống chính phủ Israel",
@@ -179,7 +201,7 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-all-1-1798292880000",
+      "id": "gh-thanhnien-all-2-1798292880000",
       "source": "thanhnien",
       "category": "all",
       "title": "GAM Esports hướng đến cột mốc mới ở hai bộ môn Liên Minh Huyền Thoại và VALORANT",
@@ -190,7 +212,7 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-all-2-1798292580000",
+      "id": "gh-thanhnien-all-3-1798292580000",
       "source": "thanhnien",
       "category": "all",
       "title": "Băng giá dày đặc dọc đường lên đỉnh Fansipan",
@@ -201,7 +223,7 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-all-3-1798291560000",
+      "id": "gh-thanhnien-all-4-1798291560000",
       "source": "thanhnien",
       "category": "all",
       "title": "Cháy kho vải ở xã Xuân Thới Sơn: Lực lượng chức năng dập lửa xuyên chiều",
@@ -212,7 +234,7 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-all-4-1798290960000",
+      "id": "gh-thanhnien-all-5-1798290960000",
       "source": "thanhnien",
       "category": "all",
       "title": "Điện thoại hiện đại liệu còn cần đến ốp lưng?",
@@ -223,7 +245,7 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-all-5-1798290000000",
+      "id": "gh-thanhnien-all-6-1798290000000",
       "source": "thanhnien",
       "category": "all",
       "title": "Xem nhanh 20h ngày 26.12: Mở đường Cát Lái, dự kiến bồi thường 73 triệu/m² | Kim cương giá rẻ Trung Quốc gây chấn động",
@@ -234,7 +256,7 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-all-6-1798290000000",
+      "id": "gh-thanhnien-all-7-1798290000000",
       "source": "thanhnien",
       "category": "all",
       "title": "Sắc đỏ trở thành điểm nhấn nổi bật của thời trang cuối năm",
@@ -242,17 +264,6 @@
       "url": "https://thanhnien.vn/sac-do-tro-thanh-diem-nhan-noi-bat-cua-thoi-trang-cuoi-nam-185261224001123042.htm",
       "pubDate": "26/12/2026 20:00",
       "timestamp": 1798290000000,
-      "isLive": true
-    },
-    {
-      "id": "gh-thanhnien-all-7-1798289640000",
-      "source": "thanhnien",
-      "category": "all",
-      "title": "Đội Công an Nhân dân đăng quang giải bóng đá lứa tuổi 16 quốc gia – Trường Tươi Cup 2026",
-      "summary": "Đội Công an Nhân dân chính thức đăng quang giải bóng đá lứa tuổi 16 quốc gia – Trường Tươi Cup 2026 sau trận hòa 2-2 trước Sông Lam Nghệ An ở lượt trận cuối, diễn ra chiều 26.12.",
-      "url": "https://thanhnien.vn/doi-cong-an-nhan-dan-dang-quang-giai-bong-da-lua-tuoi-16-quoc-gia-truong-tuoi-cup-2026-185261226195456244.htm",
-      "pubDate": "26/12/2026 19:54",
-      "timestamp": 1798289640000,
       "isLive": true
     },
     {
@@ -385,17 +396,6 @@
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPekZ2d2N1Z0V1QjVGX0k2VVU1ZUJfazkwVFl3eV9tc09aVjQxZmpOUTkxZXlYbDJZUDRIUkdyVTV2YVdvb3pfd09pTVA2eVhSanRLVmRXYjdIeXJZdHpkMmw1QkU4OXpreTlvU2oySkk1SEVFNXNMaVg5OExsb2kySG8zV2w2YmlKMjdlWnhfVE9OSWx2dkVWWE5R?oc=5",
       "pubDate": "25/12/2026 15:34",
       "timestamp": 1798187654000,
-      "isLive": true
-    },
-    {
-      "id": "gh-cand-edu-6-1798182844000",
-      "source": "cand",
-      "category": "edu",
-      "title": "Chuyển trọng tâm công việc từ quản lý thông tin sang dẫn dắt nhận thức xã hội",
-      "summary": "Chuyển trọng tâm công việc từ quản lý thông tin sang dẫn dắt nhận thức xã hội Báo Công an nhân dân",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcS0wQ3JIb0hFcXJGajZRMGppRDlyeEdRb2hPbHZPRTBMRkg1ZEdwelFRN01FZE9yN0VUY1pfaURxME15RnBQdDVwNWtkR1h6TkpycHZGdnduSWtKbXBpU2lPY1d0emN4WU1KeUowZy1UbkRDUFhBamRkZnY4Q21sdldtRWxCZ0dCNnN5ZXlLMnc0Wnh2Rl9GT29UeDd4eGl0QmptS05qQ2xpeGh4dnc?oc=5",
-      "pubDate": "25/12/2026 14:14",
-      "timestamp": 1798182844000,
       "isLive": true
     }
   ]
