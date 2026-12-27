@@ -1,174 +1,218 @@
 {
-  "updatedAt": "17:53:47 — 27/12/2026",
-  "updatedTimestamp": 1798368827350,
+  "updatedAt": "18:29:39 — 27/12/2026",
+  "updatedTimestamp": 1798370979094,
   "articles": [
     {
-      "id": "gh-tuoitre-all-0-1798368826475",
+      "id": "gh-tuoitre-all-0-1798370978061",
+      "source": "tuoitre",
+      "category": "all",
+      "title": "Hình ảnh rừng dừa Cẩm Thanh Hội An thành đại cảnh sân khấu trong tour du lịch mới",
+      "summary": "Sau hơn 10 năm từ thành công của chương trình nghệ thuật “Đêm phố cổ Hội An”, từ ngày 2-1-2027 Hội An đưa vào vận hành tour du lịch mới được khai thác từ không gian, cuộc sống và văn hóa bản địa của cư dân cửa sông ở rừng dừa Cẩm Thanh.",
+      "url": "https://tuoitre.vn/hinh-anh-rung-dua-cam-thanh-hoi-an-thanh-dai-canh-san-khau-trong-tour-du-lich-moi-10026122714001147.htm",
+      "pubDate": "27/12/2026 18:29",
+      "timestamp": 1798370978061,
+      "isLive": true
+    },
+    {
+      "id": "gh-tuoitre-all-1-1798370978061",
       "source": "tuoitre",
       "category": "all",
       "title": "Nữ diễn viên sân khấu trong cuộc đua khó đoán của Mai Vàng",
       "summary": "Bảng Nữ diễn viên sân khấu được yêu thích nhất của giải Mai Vàng năm nay có đến 6 nữ diễn viên được đề cử.",
       "url": "https://tuoitre.vn/nu-dien-vien-san-khau-trong-cuoc-dua-kho-doan-cua-mai-vang-10026122713455398.htm",
-      "pubDate": "27/12/2026 17:53",
-      "timestamp": 1798368826475,
+      "pubDate": "27/12/2026 18:29",
+      "timestamp": 1798370978061,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-all-1-1798368826475",
+      "id": "gh-tuoitre-all-2-1798370978061",
       "source": "tuoitre",
       "category": "all",
       "title": "Thủ tướng Lê Minh Hưng: Hợp tác giữa Quảng Tây với các địa phương Việt Nam ở thời điểm đặc biệt thuận lợi",
       "summary": "Kết nối giao thông là 1 trong 5 hình mẫu mà Thủ tướng Lê Minh Hưng đề nghị trong hợp tác giữa Quảng Tây với các địa phương Việt Nam.",
       "url": "https://tuoitre.vn/thu-tuong-le-minh-hung-hop-tac-giua-quang-tay-voi-cac-dia-phuong-viet-nam-o-thoi-diem-dac-biet-thuan-loi-100261227144750136.htm",
-      "pubDate": "27/12/2026 17:53",
-      "timestamp": 1798368826475,
+      "pubDate": "27/12/2026 18:29",
+      "timestamp": 1798370978061,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-all-2-1798368826475",
+      "id": "gh-tuoitre-all-3-1798370978061",
       "source": "tuoitre",
       "category": "all",
       "title": "Israel lần đầu tiêu diệt chỉ huy quân sự Hezbollah dưới thời Thủ tướng Eisenkot",
       "summary": "Israel đã tiêu diệt ông Bilal Abu Issa, chỉ huy quân sự của Hezbollah, trong một cuộc không kích ở phía nam thủ đô Beirut.",
       "url": "https://tuoitre.vn/israel-lan-dau-tieu-diet-chi-huy-quan-su-hezbollah-duoi-thoi-thu-tuong-eisenkot-100261227163414988.htm",
-      "pubDate": "27/12/2026 17:53",
-      "timestamp": 1798368826475,
+      "pubDate": "27/12/2026 18:29",
+      "timestamp": 1798370978061,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-all-3-1798368826475",
+      "id": "gh-tuoitre-all-4-1798370978061",
       "source": "tuoitre",
       "category": "all",
       "title": "Tìm được nguyên nhân nước thải trào miệng cống chảy thẳng ra biển Nha Trang",
       "summary": "Lực lượng chức năng đã xác định được nguyên nhân nước thải trào ngược từ cống lên mặt đường Phạm Văn Đồng, chảy ra biển Nha Trang mỗi khi mưa lớn hoặc đã tạnh mưa.",
       "url": "https://tuoitre.vn/tim-duoc-nguyen-nhan-nuoc-thai-trao-mieng-cong-chay-thang-ra-bien-nha-trang-100261227150423221.htm",
-      "pubDate": "27/12/2026 17:53",
-      "timestamp": 1798368826475,
+      "pubDate": "27/12/2026 18:29",
+      "timestamp": 1798370978061,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-all-4-1798368826475",
+      "id": "gh-tuoitre-all-5-1798370978061",
       "source": "tuoitre",
       "category": "all",
       "title": "Nhận 464 triệu từ tài khoản lạ, người đàn ông trình báo trả lại cho người chuyển nhầm",
       "summary": "Sau khi nhận gần nửa tỉ đồng từ tài khoản lạ, anh Vì Văn Phương đã chủ động trình báo công an để xác minh, tìm người chuyển nhầm và hoàn trả đầy đủ số tiền.",
       "url": "https://tuoitre.vn/nhan-464-trieu-tu-tai-khoan-la-nguoi-dan-ong-trinh-bao-tra-lai-cho-nguoi-chuyen-nham-100261227161130184.htm",
-      "pubDate": "27/12/2026 17:53",
-      "timestamp": 1798368826475,
+      "pubDate": "27/12/2026 18:29",
+      "timestamp": 1798370978061,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-all-5-1798368826475",
+      "id": "gh-tuoitre-all-6-1798370978061",
       "source": "tuoitre",
       "category": "all",
       "title": "Bắt gặp xe VinFast lạ: To cỡ VF 9, dáng như MPV, dễ là xe điện sạc bằng máy xăng",
       "summary": "Loạt ảnh cận cảnh mẫu SUV VinFast đang chạy thử hé lộ nhiều chi tiết về thiết kế, hệ thống treo và hệ truyền động. Xe được cho là có kích thước tiệm cận VF 9 nhưng có thể không sử dụng động cơ thuần điện.",
       "url": "https://tuoitre.vn/bat-gap-xe-vinfast-la-to-co-vf-9-dang-nhu-mpv-de-la-xe-dien-sac-bang-may-xang-100261227093058116.htm",
-      "pubDate": "27/12/2026 17:53",
-      "timestamp": 1798368826475,
+      "pubDate": "27/12/2026 18:29",
+      "timestamp": 1798370978061,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-all-6-1798368826475",
+      "id": "gh-tuoitre-all-7-1798370978061",
       "source": "tuoitre",
       "category": "all",
       "title": "U23 nữ Việt Nam thắng trận giao hữu thứ hai ở Trung Quốc",
       "summary": "Sáng 27-12, đội tuyển U23 nữ Việt Nam thắng trận giao hữu thứ hai trong đợt tập huấn ở Trung Quốc, khi đánh bại đội U18 nữ Quảng Châu với tỉ số 5-0.",
       "url": "https://tuoitre.vn/u23-nu-viet-nam-thang-tran-giao-huu-thu-hai-o-trung-quoc-100261227151227915.htm",
-      "pubDate": "27/12/2026 17:53",
-      "timestamp": 1798368826475,
+      "pubDate": "27/12/2026 18:29",
+      "timestamp": 1798370978061,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-all-7-1798368826475",
-      "source": "tuoitre",
-      "category": "all",
-      "title": "Nhóm sinh viên giành giải nhất thi thiết kế vi mạch cho đô thị thông minh",
-      "summary": "Nhóm sinh viên TP.HCM thiết kế vi mạch hướng tới giúp camera giao thông tự chạy AI tại chỗ và thiết bị giám sát hành trình trên xe vận tải hoạt động ổn định.",
-      "url": "https://tuoitre.vn/nhom-sinh-vien-gianh-giai-nhat-thi-thiet-ke-vi-mach-cho-do-thi-thong-minh-100261227141153314.htm",
-      "pubDate": "27/12/2026 17:53",
-      "timestamp": 1798368826475,
-      "isLive": true
-    },
-    {
-      "id": "gh-tuoitre-edu-1-1798368824460",
-      "source": "tuoitre",
-      "category": "edu",
-      "title": "Sinh viên các nước châu Á nghỉ Tết 2027: Nơi 3 ngày, nơi... 74 ngày",
-      "summary": "Có trường đại học ở Hàn Quốc cho sinh viên nghỉ Tết kèm nghỉ đông đến 74 ngày, ở Trung Quốc có trường nghỉ 59 ngày, trong khi kỳ nghỉ lễ ở Singapore chỉ đâu đó 3 ngày.",
-      "url": "https://tuoitre.vn/sinh-vien-cac-nuoc-chau-a-nghi-tet-2027-noi-3-ngay-noi-74-ngay-100261227095651395.htm",
-      "pubDate": "27/12/2026 17:53",
-      "timestamp": 1798368824460,
-      "isLive": true
-    },
-    {
-      "id": "gh-tuoitre-edu-2-1798368824460",
-      "source": "tuoitre",
-      "category": "edu",
-      "title": "Thí điểm mô hình trường học xã hội chủ nghĩa từ năm 2027: Những trường nào được ưu tiên?",
-      "summary": "Đại biểu Quốc hội Nguyễn Thị Việt Nga nêu rõ chủ trương thí điểm mô hình trường học xã hội chủ nghĩa rất có ý nghĩa, đặc biệt trong bối cảnh đang thực hiện các đột phá về phát triển giáo dục và đào tạo theo Nghị quyết 71 của Bộ Chính trị.",
-      "url": "https://tuoitre.vn/thi-diem-mo-hinh-truong-hoc-xa-hoi-chu-nghia-tu-nam-2027-nhung-truong-nao-duoc-uu-tien-100261225224245868.htm",
-      "pubDate": "27/12/2026 17:53",
-      "timestamp": 1798368824460,
-      "isLive": true
-    },
-    {
-      "id": "gh-tuoitre-edu-3-1798368824460",
+      "id": "gh-tuoitre-edu-5-1798370975767",
       "source": "tuoitre",
       "category": "edu",
       "title": "Thủ khoa tốt nghiệp Học viện Kỹ thuật quân sự kể về anh cả Nhất Thương",
       "summary": "Hình ảnh anh Nguyễn Ngọc Nhất Thương, 32 tuổi, rơi những giọt nước mắt hạnh phúc khi nhìn người em trai mồ côi cả cha lẫn mẹ tốt nghiệp thủ khoa Học viện Kỹ thuật quân sự đã khiến nhiều người không khỏi xúc động.",
       "url": "https://tuoitre.vn/thu-khoa-tot-nghiep-hoc-vien-ky-thuat-quan-su-ke-ve-anh-ca-nhat-thuong-100261226120713231.htm",
-      "pubDate": "27/12/2026 17:53",
-      "timestamp": 1798368824460,
+      "pubDate": "27/12/2026 18:29",
+      "timestamp": 1798370975767,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-edu-4-1798368824460",
+      "id": "gh-tuoitre-edu-6-1798370975767",
       "source": "tuoitre",
       "category": "edu",
       "title": "Nhiều trường tiểu học, trung học TP.HCM cho học sinh nghỉ Tết 2 tuần sau khi được tự chủ",
       "summary": "Trường THCS-THPT Trần Đại Nghĩa, Trường Tiểu học Tân Sơn Nhì, Trường THPT Trường Chinh… vừa có quyết định cho học sinh nghỉ Tết Nguyên đán 2 tuần.",
       "url": "https://tuoitre.vn/nhieu-truong-tieu-hoc-trung-hoc-tphcm-cho-hoc-sinh-nghi-tet-2-tuan-sau-khi-duoc-tu-chu-100261226172944481.htm",
-      "pubDate": "27/12/2026 17:53",
-      "timestamp": 1798368824460,
+      "pubDate": "27/12/2026 18:29",
+      "timestamp": 1798370975767,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-edu-5-1798368824460",
+      "id": "gh-tuoitre-edu-7-1798370975767",
       "source": "tuoitre",
       "category": "edu",
       "title": "50 trường ở TP.HCM có điểm chuẩn dưới 13,75: Những trường nào xét tuyển lớp 10?",
       "summary": "Khoảng 50 trường THPT công lập tại TP.HCM có điểm chuẩn nguyện vọng 1 dưới 13,75 điểm trong kỳ tuyển sinh lớp 10 năm học 2026-2027.",
       "url": "https://tuoitre.vn/50-truong-o-tphcm-co-diem-chuan-duoi-1375-nhung-truong-nao-xet-tuyen-lop-10-100261226165636119.htm",
-      "pubDate": "27/12/2026 17:53",
-      "timestamp": 1798368824460,
+      "pubDate": "27/12/2026 18:29",
+      "timestamp": 1798370975767,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-edu-6-1798368824460",
+      "id": "gh-tuoitre-edu-0-1798370975766",
       "source": "tuoitre",
       "category": "edu",
-      "title": "Phía sau khoảnh khắc người anh ngàn thương rơi nước mắt trong lễ tốt nghiệp của em",
-      "summary": "Những ngày qua, khoảnh khắc gương mặt khắc khổ của người anh trai Nhất Thương (Gia Lai) rơi nước mắt trong lễ tốt nghiệp của người em tại Học viện Kỹ thuật quân sự lay động cộng đồng mạng.",
-      "url": "https://tuoitre.vn/phia-sau-khoanh-khac-nguoi-anh-ngan-thuong-roi-nuoc-mat-trong-le-tot-nghiep-cua-em-100261226160328509.htm",
-      "pubDate": "27/12/2026 17:53",
-      "timestamp": 1798368824460,
+      "title": "Thủ khoa Ngọc Thạch về làng, xóm giềng chia vui với anh trai Nhất Thương 'một đời thương em'",
+      "summary": "Câu chuyện về tình anh em, đức hy sinh, trách nhiệm gia đình của người anh \"ngàn thương\" tại Gia Lai những ngày qua lay động cộng đồng mạng, khơi lên nguồn cảm hứng đầy tích cực.",
+      "url": "https://tuoitre.vn/thu-khoa-ngoc-thach-ve-lang-xom-gieng-chia-vui-voi-anh-trai-nhat-thuong-mot-doi-thuong-em-100261227152911765.htm",
+      "pubDate": "27/12/2026 18:29",
+      "timestamp": 1798370975766,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-edu-7-1798368824460",
+      "id": "gh-tuoitre-edu-1-1798370975766",
       "source": "tuoitre",
       "category": "edu",
-      "title": "Đi du học về làm shipper: Thế hệ 'hải quy' ở Trung Quốc có hết thời?",
-      "summary": "Từng chi hàng tỉ đồng cho những năm tháng du học ở các quốc gia phát triển, không ít 'hải quy' - thế hệ du học sinh trở về Trung Quốc - nay phải chật vật tìm việc, thậm chí chấp nhận làm shipper để gánh khoản vay mua nhà.",
-      "url": "https://tuoitre.vn/di-du-hoc-ve-lam-shipper-the-he-hai-quy-o-trung-quoc-co-het-thoi-100261226101821809.htm",
-      "pubDate": "27/12/2026 17:53",
-      "timestamp": 1798368824460,
+      "title": "Học sinh nghỉ Tết: Nên tùy trường quyết định hay một phương án chung?",
+      "summary": "Nhiều trường tại TP.HCM đã chủ động cho học sinh nghỉ Tết hai tuần. Tuy nhiên, cũng có ý kiến cho rằng lịch nghỉ chung phụ huynh sẽ thuận tiện hơn trong sắp xếp công việc, kế hoạch về quê và sum họp gia đình.",
+      "url": "https://tuoitre.vn/hoc-sinh-nghi-tet-nen-tuy-truong-quyet-dinh-hay-mot-phuong-an-chung-10026122716235026.htm",
+      "pubDate": "27/12/2026 18:29",
+      "timestamp": 1798370975766,
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-all-0-1798367940000",
+      "id": "gh-tuoitre-edu-2-1798370975766",
+      "source": "tuoitre",
+      "category": "edu",
+      "title": "Nhóm sinh viên giành giải nhất thi thiết kế vi mạch cho đô thị thông minh",
+      "summary": "Nhóm sinh viên TP.HCM thiết kế vi mạch hướng tới giúp camera giao thông tự chạy AI tại chỗ và thiết bị giám sát hành trình trên xe vận tải hoạt động ổn định.",
+      "url": "https://tuoitre.vn/nhom-sinh-vien-gianh-giai-nhat-thi-thiet-ke-vi-mach-cho-do-thi-thong-minh-100261227141153314.htm",
+      "pubDate": "27/12/2026 18:29",
+      "timestamp": 1798370975766,
+      "isLive": true
+    },
+    {
+      "id": "gh-tuoitre-edu-3-1798370975766",
+      "source": "tuoitre",
+      "category": "edu",
+      "title": "Sinh viên các nước châu Á nghỉ Tết 2027: Nơi 3 ngày, nơi... 74 ngày",
+      "summary": "Có trường đại học ở Hàn Quốc cho sinh viên nghỉ Tết kèm nghỉ đông đến 74 ngày, ở Trung Quốc có trường nghỉ 59 ngày, trong khi kỳ nghỉ lễ ở Singapore chỉ đâu đó 3 ngày.",
+      "url": "https://tuoitre.vn/sinh-vien-cac-nuoc-chau-a-nghi-tet-2027-noi-3-ngay-noi-74-ngay-100261227095651395.htm",
+      "pubDate": "27/12/2026 18:29",
+      "timestamp": 1798370975766,
+      "isLive": true
+    },
+    {
+      "id": "gh-tuoitre-edu-4-1798370975766",
+      "source": "tuoitre",
+      "category": "edu",
+      "title": "Thí điểm mô hình trường học xã hội chủ nghĩa từ năm 2027: Những trường nào được ưu tiên?",
+      "summary": "Đại biểu Quốc hội Nguyễn Thị Việt Nga nêu rõ chủ trương thí điểm mô hình trường học xã hội chủ nghĩa rất có ý nghĩa, đặc biệt trong bối cảnh đang thực hiện các đột phá về phát triển giáo dục và đào tạo theo Nghị quyết 71 của Bộ Chính trị.",
+      "url": "https://tuoitre.vn/thi-diem-mo-hinh-truong-hoc-xa-hoi-chu-nghia-tu-nam-2027-nhung-truong-nao-duoc-uu-tien-100261225224245868.htm",
+      "pubDate": "27/12/2026 18:29",
+      "timestamp": 1798370975766,
+      "isLive": true
+    },
+    {
+      "id": "gh-thanhnien-all-0-1798370280000",
+      "source": "thanhnien",
+      "category": "all",
+      "title": "Đề xuất tiếp tục làm rõ trách nhiệm cán bộ vụ 'tòa nhà đẹp nhất Cà Mau'",
+      "summary": "Sở Nội vụ tỉnh Cà Mau đang tham mưu xem xét trách nhiệm cán bộ liên quan đến vụ xây dựng 'tòa nhà đẹp nhất Cà Mau'.",
+      "url": "https://thanhnien.vn/de-xuat-tiep-tuc-lam-ro-trach-nhiem-can-bo-vu-toa-nha-dep-nhat-ca-mau-18526122715420748.htm",
+      "pubDate": "27/12/2026 18:18",
+      "timestamp": 1798370280000,
+      "isLive": true
+    },
+    {
+      "id": "gh-thanhnien-all-1-1798370220000",
+      "source": "thanhnien",
+      "category": "all",
+      "title": "Sửa chữa cao tốc Biên Hòa - Vũng Tàu kịp thông xe đồng bộ trước 31.12",
+      "summary": "Các nhà thầu thuộc dự án thành phần 1 cao tốc Biên Hòa - Vũng Tàu đang gấp rút sửa chữa đoạn đường bị hư hỏng (đoạn qua khu vực sông Buông, thành phố Đồng Nai) để đưa toàn tuyến thông xe đồng bộ trước ngày 31.12.",
+      "url": "https://thanhnien.vn/sua-chua-cao-toc-bien-hoa-vung-tau-kip-thong-xe-dong-bo-truoc-3112-185261227171104347.htm",
+      "pubDate": "27/12/2026 18:17",
+      "timestamp": 1798370220000,
+      "isLive": true
+    },
+    {
+      "id": "gh-thanhnien-all-2-1798369200000",
+      "source": "thanhnien",
+      "category": "all",
+      "title": "Túi có khóa trang trí thu hút mọi ánh nhìn",
+      "summary": "Sức hấp dẫn của một chiếc túi có khóa trang trí không chỉ nằm ở vẻ ngoài bắt mắt mà còn phụ thuộc rất lớn vào bài toán tỷ lệ giữa kích thước phụ kiện và phom dáng của túi xách bạn chọn.",
+      "url": "https://thanhnien.vn/tui-co-khoa-trang-tri-thu-hut-moi-anh-nhin-185261225202221772.htm",
+      "pubDate": "27/12/2026 18:00",
+      "timestamp": 1798369200000,
+      "isLive": true
+    },
+    {
+      "id": "gh-thanhnien-all-3-1798367940000",
       "source": "thanhnien",
       "category": "all",
       "title": "Vì sao phần mộ chiếm gần nửa quốc lộ 24C ở Quảng Ngãi 20 năm chưa thể di dời?",
@@ -179,7 +223,7 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-all-1-1798367400000",
+      "id": "gh-thanhnien-all-4-1798367400000",
       "source": "thanhnien",
       "category": "all",
       "title": "Phố ẩm thực Hà Tôn Quyền: Gõ cửa từng nhà hướng dẫn phòng cháy",
@@ -190,7 +234,7 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-all-2-1798366020000",
+      "id": "gh-thanhnien-all-5-1798366020000",
       "source": "thanhnien",
       "category": "all",
       "title": "Giải nhất xổ số miền Nam ngày 27 tháng 12: 80 vé trúng 2,4 tỉ lộ diện",
@@ -201,7 +245,7 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-all-3-1798365840000",
+      "id": "gh-thanhnien-all-6-1798365840000",
       "source": "thanhnien",
       "category": "all",
       "title": "Chủ tịch VFF lần đầu khen ngợi hành động đặc biệt của Ban Trọng tài và VPF",
@@ -212,7 +256,7 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-all-4-1798365780000",
+      "id": "gh-thanhnien-all-7-1798365780000",
       "source": "thanhnien",
       "category": "all",
       "title": "TP.HCM chính thức khánh thành dự án chống ngập lịch sử sau 10 năm",
@@ -220,39 +264,6 @@
       "url": "https://thanhnien.vn/tphcm-chinh-thuc-khanh-thanh-du-an-chong-ngap-lich-su-sau-10-nam-185261227134032319.htm",
       "pubDate": "27/12/2026 17:03",
       "timestamp": 1798365780000,
-      "isLive": true
-    },
-    {
-      "id": "gh-thanhnien-all-5-1798365600000",
-      "source": "thanhnien",
-      "category": "all",
-      "title": "Toàn cảnh 17h: 8 điểm bắn pháo hoa ở TP.HCM | Phòng khám 'chui' thu hơn 4 tỉ đồng ở Đà Lạt",
-      "summary": "Bản tin Toàn cảnh 17h cập nhật tin tức thời sự nóng nhất trong ngày, các câu chuyện đang thu hút sự quan tâm trên mạng xã hội.",
-      "url": "https://thanhnien.vn/toan-canh-17h-8-diem-ban-phao-hoa-o-tphcm-phong-kham-chui-thu-hon-4-ti-dong-o-da-lat-185261227154701874.htm",
-      "pubDate": "27/12/2026 17:00",
-      "timestamp": 1798365600000,
-      "isLive": true
-    },
-    {
-      "id": "gh-thanhnien-all-6-1798364580000",
-      "source": "thanhnien",
-      "category": "all",
-      "title": "Microsoft giúp SSD NVMe trên Windows 11 nhanh hơn",
-      "summary": "Windows 11 sắp đổi cách giao tiếp với ổ SSD NVMe, giúp ổ cứng hoạt động nhanh hơn mà không cần phần cứng mới.",
-      "url": "https://thanhnien.vn/microsoft-giup-ssd-nvme-tren-windows-11-nhanh-hon-185261227133250934.htm",
-      "pubDate": "27/12/2026 16:43",
-      "timestamp": 1798364580000,
-      "isLive": true
-    },
-    {
-      "id": "gh-thanhnien-all-7-1798363980000",
-      "source": "thanhnien",
-      "category": "all",
-      "title": "Sức mua yếu, giá nhà giảm 15 - 30% vẫn khó bán",
-      "summary": "Theo Bộ Xây dựng, giá chung cư, đất nền giảm tới 15 - 20%, song 2026 chỉ hơn 464.000 giao dịch thành công, giảm gần 20% so năm ngoái. Còn theo HoREA, sức mua yếu nên giá nhà dù giảm đến 15 - 30% vẫn khó bán.",
-      "url": "https://thanhnien.vn/suc-mua-yeu-gia-nha-giam-15-30-van-kho-ban-185261227160337182.htm",
-      "pubDate": "27/12/2026 16:33",
-      "timestamp": 1798363980000,
       "isLive": true
     },
     {
@@ -355,7 +366,7 @@
       "isLive": true
     },
     {
-      "id": "gh-cand-edu-4-1798191563000",
+      "id": "gh-cand-edu-3-1798191563000",
       "source": "cand",
       "category": "edu",
       "title": "Thứ trưởng Đặng Hồng Đức dự và chỉ đạo triển khai công tác năm 2027 của Công an tỉnh Lạng Sơn",
@@ -366,7 +377,7 @@
       "isLive": true
     },
     {
-      "id": "gh-cand-edu-2-1798190936000",
+      "id": "gh-cand-edu-1-1798190936000",
       "source": "cand",
       "category": "edu",
       "title": "Thi đua xây dựng các học viện CAND ngày càng chính quy, tinh nhuệ, hiện đại",
@@ -377,7 +388,7 @@
       "isLive": true
     },
     {
-      "id": "gh-cand-edu-1-1798187654000",
+      "id": "gh-cand-edu-0-1798187654000",
       "source": "cand",
       "category": "edu",
       "title": "Bắt nhóm đối tượng chuyên vận chuyển ma túy qua... đường bưu điện",
@@ -385,17 +396,6 @@
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPekZ2d2N1Z0V1QjVGX0k2VVU1ZUJfazkwVFl3eV9tc09aVjQxZmpOUTkxZXlYbDJZUDRIUkdyVTV2YVdvb3pfd09pTVA2eVhSanRLVmRXYjdIeXJZdHpkMmw1QkU4OXpreTlvU2oySkk1SEVFNXNMaVg5OExsb2kySG8zV2w2YmlKMjdlWnhfVE9OSWx2dkVWWE5R?oc=5",
       "pubDate": "25/12/2026 15:34",
       "timestamp": 1798187654000,
-      "isLive": true
-    },
-    {
-      "id": "gh-cand-edu-5-1798182844000",
-      "source": "cand",
-      "category": "edu",
-      "title": "Chuyển trọng tâm công việc từ quản lý thông tin sang dẫn dắt nhận thức xã hội",
-      "summary": "Chuyển trọng tâm công việc từ quản lý thông tin sang dẫn dắt nhận thức xã hội Báo Công an nhân dân",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcS0wQ3JIb0hFcXJGajZRMGppRDlyeEdRb2hPbHZPRTBMRkg1ZEdwelFRN01FZE9yN0VUY1pfaURxME15RnBQdDVwNWtkR1h6TkpycHZGdnduSWtKbXBpU2lPY1d0emN4WU1KeUowZy1UbkRDUFhBamRkZnY4Q21sdldtRWxCZ0dCNnN5ZXlLMnc0Wnh2Rl9GT29UeDd4eGl0QmptS05qQ2xpeGh4dnc?oc=5",
-      "pubDate": "25/12/2026 14:14",
-      "timestamp": 1798182844000,
       "isLive": true
     }
   ]
