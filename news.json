@@ -1,185 +1,251 @@
 {
-  "updatedAt": "21:20:45 — 30/12/2026",
-  "updatedTimestamp": 1798640445001,
+  "updatedAt": "22:15:54 — 30/12/2026",
+  "updatedTimestamp": 1798643754173,
   "articles": [
     {
-      "id": "gh-tuoitre-all-2-1798640444133",
-      "source": "tuoitre",
-      "category": "all",
-      "title": "Địa phương đua hỗ trợ tiền, kích hoạt thêm 'sóng' đầu tư lắp điện mặt trời mái nhà",
-      "summary": "Nhiều địa phương tung gói hỗ trợ kỹ thuật và hỗ trợ tiền giúp người dân lắp đặt điện mặt trời mái nhà, góp phần tạo nên cú hích cho làn sóng đầu tư và lắp đặt điện mặt trời mái nhà năm 2027.",
-      "url": "https://tuoitre.vn/dia-phuong-dua-ho-tro-tien-kich-hoat-them-song-dau-tu-lap-dien-mat-troi-mai-nha-100261230132241194.htm",
-      "pubDate": "30/12/2026 21:20",
-      "timestamp": 1798640444133,
-      "isLive": true
-    },
-    {
-      "id": "gh-tuoitre-all-3-1798640444133",
-      "source": "tuoitre",
-      "category": "all",
-      "title": "Mỗi trang báo phải thắp sáng niềm tin, mỗi cuốn sách là viên gạch xây nên trí tuệ Việt Nam",
-      "summary": "Ủy viên Bộ Chính trị, Bí thư Trung ương Đảng, Trưởng Ban Tuyên giáo Trung ương Trịnh Văn Quyết nhấn mạnh năm 2027, báo chí cần đi trước mở đường trong tuyên truyền Nghị quyết Đại hội XIV, góp phần xây dựng Đảng và củng cố niềm tin của Nhân ",
-      "url": "https://tuoitre.vn/moi-trang-bao-phai-thap-sang-niem-tin-moi-cuon-sach-la-vien-gach-xay-nen-tri-tue-viet-nam-100261230191152763.htm",
-      "pubDate": "30/12/2026 21:20",
-      "timestamp": 1798640444133,
-      "isLive": true
-    },
-    {
-      "id": "gh-tuoitre-all-4-1798640444133",
-      "source": "tuoitre",
-      "category": "all",
-      "title": "Ông Medvedev chỉ ra ‘trở ngại' khiến Ukraine chưa chấp nhận kết cục chiến tranh",
-      "summary": "Ông Medvedev cho rằng Tổng thống Zelensky là 'trở ngại lớn nhất' đối với việc Ukraine chấp nhận kết cục của cuộc xung đột.",
-      "url": "https://tuoitre.vn/ong-medvedev-chi-ra-tro-ngai-khien-ukraine-chua-chap-nhan-ket-cuc-chien-tranh-100261230195058171.htm",
-      "pubDate": "30/12/2026 21:20",
-      "timestamp": 1798640444133,
-      "isLive": true
-    },
-    {
-      "id": "gh-tuoitre-all-5-1798640444133",
-      "source": "tuoitre",
-      "category": "all",
-      "title": "5 Thứ trưởng Bộ Ngoại giao được bổ nhiệm làm Đại sứ, Trưởng cơ quan đại diện",
-      "summary": "Tại lễ trao quyết định, Tổng Bí thư, Chủ tịch nước Tô Lâm nhấn mạnh mỗi nhiệm kỳ Đại sứ là hữu hạn, song giá trị gây dựng cho đất nước phải vượt ra ngoài nhiệm kỳ.",
-      "url": "https://tuoitre.vn/5-thu-truong-bo-ngoai-giao-duoc-bo-nhiem-lam-dai-su-truong-co-quan-dai-dien-100261230192714025.htm",
-      "pubDate": "30/12/2026 21:20",
-      "timestamp": 1798640444133,
-      "isLive": true
-    },
-    {
-      "id": "gh-tuoitre-all-6-1798640444133",
-      "source": "tuoitre",
-      "category": "all",
-      "title": "Tổng Bí thư, Chủ tịch nước Tô Lâm: Tuyệt đối không để lợi ích cục bộ, lợi ích nhóm chi phối kiến nghị chính sách",
-      "summary": "Tổng Bí thư, Chủ tịch nước đề nghị Ban Chính sách, Chiến lược Trung ương nâng cao năng lực nghiên cứu, dự báo chiến lược để Trung ương có đủ thời gian cân nhắc, quyết định đúng lúc.",
-      "url": "https://tuoitre.vn/tong-bi-thu-chu-tich-nuoc-to-lam-tuyet-doi-khong-de-loi-ich-cuc-bo-loi-ich-nhom-chi-phoi-kien-nghi-chinh-sach-100261230193052317.htm",
-      "pubDate": "30/12/2026 21:20",
-      "timestamp": 1798640444133,
-      "isLive": true
-    },
-    {
-      "id": "gh-tuoitre-all-7-1798640444133",
-      "source": "tuoitre",
-      "category": "all",
-      "title": "3 nghệ sĩ từng đóng Táo quân hội ngộ ở một ‘vũ trụ khác’",
-      "summary": "Thái Sơn, Duy Nam và Anh Đức là ba nghệ sĩ từng đóng Táo quân (tùy từng năm), nhưng tới đây khán giả sẽ gặp lại họ trong phim Làng nhiều chuyện.",
-      "url": "https://tuoitre.vn/3-nghe-si-tung-dong-tao-quan-hoi-ngo-o-mot-vu-tru-khac-100261230192148498.htm",
-      "pubDate": "30/12/2026 21:20",
-      "timestamp": 1798640444133,
-      "isLive": true
-    },
-    {
-      "id": "gh-tuoitre-all-0-1798640444132",
+      "id": "gh-tuoitre-all-0-1798643753033",
       "source": "tuoitre",
       "category": "all",
       "title": "Phẫu thuật lấy trọn khối u buồng trứng nặng 2,5kg cho thai phụ",
       "summary": "Một thai phụ 26 tuổi được các bác sĩ Bệnh viện Quân y 175 (TP.HCM) phẫu thuật bóc tách thành công hai khối u quái buồng trứng khi thai được hơn 14 tuần, có một khối u nặng đến 2,5kg. Sau phẫu thuật, thai phụ được bảo tồn mô buồng trứng lành",
       "url": "https://tuoitre.vn/phau-thuat-lay-tron-khoi-u-buong-trung-nang-25kg-cho-thai-phu-100261230195918787.htm",
-      "pubDate": "30/12/2026 21:20",
-      "timestamp": 1798640444132,
+      "pubDate": "30/12/2026 22:15",
+      "timestamp": 1798643753033,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-all-1-1798640444132",
+      "id": "gh-tuoitre-all-1-1798643753033",
       "source": "tuoitre",
       "category": "all",
       "title": "Xác minh clip nghi con trai ném cha xuống mương nước",
       "summary": "Cơ quan chức năng đang xác minh vụ con trai bị tố ném cha ruột xuống mương nước tại xã Xuân Thọ, Đắk Lắk (trước là Phú Yên), đồng thời làm rõ phản ánh người cha nhiều lần bị con trai bạo hành trong thời gian dài.",
       "url": "https://tuoitre.vn/xac-minh-clip-nghi-con-trai-nem-cha-xuong-muong-nuoc-100261230182654921.htm",
-      "pubDate": "30/12/2026 21:20",
-      "timestamp": 1798640444132,
+      "pubDate": "30/12/2026 22:15",
+      "timestamp": 1798643753033,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-edu-3-1798640442251",
+      "id": "gh-tuoitre-all-2-1798643753033",
       "source": "tuoitre",
-      "category": "edu",
-      "title": "Khi nào sinh viên nên thuyết trình trong giờ học, môn học?",
-      "summary": "Những ngày gần đây, chuyện sinh viên gần như môn nào cũng phải thuyết trình gây tranh luận trên các trang mạng xã hội, có bạn than quá tải và mong được nghe giảng nhiều hơn, có người lại cho rằng đây là kỹ năng cần rèn ở bậc đại học.",
-      "url": "https://tuoitre.vn/khi-nao-sinh-vien-nen-thuyet-trinh-trong-gio-hoc-mon-hoc-100261230140848199.htm",
-      "pubDate": "30/12/2026 21:20",
-      "timestamp": 1798640442251,
+      "category": "all",
+      "title": "Địa phương đua hỗ trợ tiền, kích hoạt thêm 'sóng' đầu tư lắp điện mặt trời mái nhà",
+      "summary": "Nhiều địa phương tung gói hỗ trợ kỹ thuật và hỗ trợ tiền giúp người dân lắp đặt điện mặt trời mái nhà, góp phần tạo nên cú hích cho làn sóng đầu tư và lắp đặt điện mặt trời mái nhà năm 2027.",
+      "url": "https://tuoitre.vn/dia-phuong-dua-ho-tro-tien-kich-hoat-them-song-dau-tu-lap-dien-mat-troi-mai-nha-100261230132241194.htm",
+      "pubDate": "30/12/2026 22:15",
+      "timestamp": 1798643753033,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-edu-4-1798640442251",
+      "id": "gh-tuoitre-all-3-1798643753033",
       "source": "tuoitre",
-      "category": "edu",
-      "title": "27 nhà giáo được phong tặng danh hiệu Nhà giáo nhân dân, TP.HCM có 4 người",
-      "summary": "Chủ tịch nước vừa phong tặng danh hiệu Nhà giáo nhân dân năm 2026 cho 27 cá nhân, trong đó TP.HCM có 4 nhà giáo thuộc các bậc học và lĩnh vực khác nhau.",
-      "url": "https://tuoitre.vn/27-nha-giao-duoc-phong-tang-danh-hieu-nha-giao-nhan-dan-tphcm-co-4-nguoi-100261230144414219.htm",
-      "pubDate": "30/12/2026 21:20",
-      "timestamp": 1798640442251,
+      "category": "all",
+      "title": "Mỗi trang báo phải thắp sáng niềm tin, mỗi cuốn sách là viên gạch xây nên trí tuệ Việt Nam",
+      "summary": "Ủy viên Bộ Chính trị, Bí thư Trung ương Đảng, Trưởng Ban Tuyên giáo Trung ương Trịnh Văn Quyết nhấn mạnh năm 2027, báo chí cần đi trước mở đường trong tuyên truyền Nghị quyết Đại hội XIV, góp phần xây dựng Đảng và củng cố niềm tin của Nhân ",
+      "url": "https://tuoitre.vn/moi-trang-bao-phai-thap-sang-niem-tin-moi-cuon-sach-la-vien-gach-xay-nen-tri-tue-viet-nam-100261230191152763.htm",
+      "pubDate": "30/12/2026 22:15",
+      "timestamp": 1798643753033,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-edu-5-1798640442251",
+      "id": "gh-tuoitre-all-4-1798643753033",
       "source": "tuoitre",
-      "category": "edu",
-      "title": "Bí quyết mở rộng vốn từ tiếng Anh chỉ bằng những mũi tên",
-      "summary": "Thay vì học thuộc hàng trăm từ tiếng Anh một cách rời rạc, người học có thể ghi nhớ từ vựng thông qua một phương pháp trực quan hơn: chỉ cần hình dung hướng đi của từ, chúng ta đã có thể tự suy luận ra ý nghĩa của chúng cho dù chỉ mới gặp l",
-      "url": "https://tuoitre.vn/bi-quyet-mo-rong-von-tu-tieng-anh-chi-bang-nhung-mui-ten-100261230114641164.htm",
-      "pubDate": "30/12/2026 21:20",
-      "timestamp": 1798640442251,
+      "category": "all",
+      "title": "Ông Medvedev chỉ ra ‘trở ngại' khiến Ukraine chưa chấp nhận kết cục chiến tranh",
+      "summary": "Ông Medvedev cho rằng Tổng thống Zelensky là 'trở ngại lớn nhất' đối với việc Ukraine chấp nhận kết cục của cuộc xung đột.",
+      "url": "https://tuoitre.vn/ong-medvedev-chi-ra-tro-ngai-khien-ukraine-chua-chap-nhan-ket-cuc-chien-tranh-100261230195058171.htm",
+      "pubDate": "30/12/2026 22:15",
+      "timestamp": 1798643753033,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-edu-6-1798640442251",
+      "id": "gh-tuoitre-all-5-1798643753033",
+      "source": "tuoitre",
+      "category": "all",
+      "title": "5 Thứ trưởng Bộ Ngoại giao được bổ nhiệm làm Đại sứ, Trưởng cơ quan đại diện",
+      "summary": "Tại lễ trao quyết định, Tổng Bí thư, Chủ tịch nước Tô Lâm nhấn mạnh mỗi nhiệm kỳ Đại sứ là hữu hạn, song giá trị gây dựng cho đất nước phải vượt ra ngoài nhiệm kỳ.",
+      "url": "https://tuoitre.vn/5-thu-truong-bo-ngoai-giao-duoc-bo-nhiem-lam-dai-su-truong-co-quan-dai-dien-100261230192714025.htm",
+      "pubDate": "30/12/2026 22:15",
+      "timestamp": 1798643753033,
+      "isLive": true
+    },
+    {
+      "id": "gh-tuoitre-all-6-1798643753033",
+      "source": "tuoitre",
+      "category": "all",
+      "title": "Tổng Bí thư, Chủ tịch nước Tô Lâm: Tuyệt đối không để lợi ích cục bộ, lợi ích nhóm chi phối kiến nghị chính sách",
+      "summary": "Tổng Bí thư, Chủ tịch nước đề nghị Ban Chính sách, Chiến lược Trung ương nâng cao năng lực nghiên cứu, dự báo chiến lược để Trung ương có đủ thời gian cân nhắc, quyết định đúng lúc.",
+      "url": "https://tuoitre.vn/tong-bi-thu-chu-tich-nuoc-to-lam-tuyet-doi-khong-de-loi-ich-cuc-bo-loi-ich-nhom-chi-phoi-kien-nghi-chinh-sach-100261230193052317.htm",
+      "pubDate": "30/12/2026 22:15",
+      "timestamp": 1798643753033,
+      "isLive": true
+    },
+    {
+      "id": "gh-tuoitre-all-7-1798643753033",
+      "source": "tuoitre",
+      "category": "all",
+      "title": "3 nghệ sĩ từng đóng Táo quân hội ngộ ở một ‘vũ trụ khác’",
+      "summary": "Thái Sơn, Duy Nam và Anh Đức là ba nghệ sĩ từng đóng Táo quân (tùy từng năm), nhưng tới đây khán giả sẽ gặp lại họ trong phim Làng nhiều chuyện.",
+      "url": "https://tuoitre.vn/3-nghe-si-tung-dong-tao-quan-hoi-ngo-o-mot-vu-tru-khac-100261230192148498.htm",
+      "pubDate": "30/12/2026 22:15",
+      "timestamp": 1798643753033,
+      "isLive": true
+    },
+    {
+      "id": "gh-tuoitre-edu-6-1798643750769",
       "source": "tuoitre",
       "category": "edu",
       "title": "Sinh viên Trường ĐH Nguyễn Tất Thành giành quán quân Sinh viên kinh doanh số",
       "summary": "Đội LOGITOP với 5 sinh viên Trường đại học Nguyễn Tất Thành (NTTU) vừa trở thành quán quân cuộc thi Sinh viên kinh doanh số 2026 toàn quốc.",
       "url": "https://tuoitre.vn/sinh-vien-truong-dh-nguyen-tat-thanh-gianh-quan-quan-sinh-vien-kinh-doanh-so-100261230113434501.htm",
-      "pubDate": "30/12/2026 21:20",
-      "timestamp": 1798640442251,
+      "pubDate": "30/12/2026 22:15",
+      "timestamp": 1798643750769,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-edu-7-1798640442251",
+      "id": "gh-tuoitre-edu-7-1798643750769",
       "source": "tuoitre",
       "category": "edu",
       "title": "Tổng Bí thư, Chủ tịch nước Tô Lâm trao Huân chương Hồ Chí Minh cho Học viện Quốc phòng",
       "summary": "Sáng 30-12, Học viện Quốc phòng tổ chức Lễ kỷ niệm 50 năm Ngày truyền thống và đón nhận Huân chương Hồ Chí Minh lần thứ hai. Tổng Bí thư, Chủ tịch nước Tô Lâm, Bí thư Quân ủy Trung ương, dự và phát biểu chỉ đạo.",
       "url": "https://tuoitre.vn/tong-bi-thu-chu-tich-nuoc-to-lam-trao-huan-chuong-ho-chi-minh-cho-hoc-vien-quoc-phong-100261230110110754.htm",
-      "pubDate": "30/12/2026 21:20",
-      "timestamp": 1798640442251,
+      "pubDate": "30/12/2026 22:15",
+      "timestamp": 1798643750769,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-edu-0-1798640442250",
+      "id": "gh-tuoitre-edu-0-1798643750768",
       "source": "tuoitre",
       "category": "edu",
       "title": "Trường đại học Xây dựng Hà Nội có thêm phân hiệu tại Quảng Ninh",
       "summary": "Từ ngày 1-1-2027, Trường cao đẳng Xây dựng và Công nghệ - Xã hội trở thành cơ sở đào tạo thuộc Phân hiệu Trường đại học Xây dựng Hà Nội tại Quảng Ninh.",
       "url": "https://tuoitre.vn/truong-dai-hoc-xay-dung-ha-noi-co-them-phan-hieu-tai-quang-ninh-10026123018235436.htm",
-      "pubDate": "30/12/2026 21:20",
-      "timestamp": 1798640442250,
+      "pubDate": "30/12/2026 22:15",
+      "timestamp": 1798643750768,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-edu-1-1798640442250",
+      "id": "gh-tuoitre-edu-1-1798643750768",
       "source": "tuoitre",
       "category": "edu",
       "title": "Trường ĐH Khoa học xã hội và Nhân văn Hà Nội giảm 200 chỉ tiêu, chỉ còn 3 phương thức xét tuyển",
       "summary": "Trường đại học Khoa học xã hội và Nhân văn, Đại học Quốc gia Hà Nội tuyển 2.450 chỉ tiêu năm 2027, giảm 200 chỉ tiêu so với năm trước và chỉ sử dụng ba phương thức xét tuyển.",
       "url": "https://tuoitre.vn/truong-dh-khoa-hoc-xa-hoi-va-nhan-van-ha-noi-giam-200-chi-tieu-chi-con-3-phuong-thuc-xet-tuyen-100261230190401749.htm",
-      "pubDate": "30/12/2026 21:20",
-      "timestamp": 1798640442250,
+      "pubDate": "30/12/2026 22:15",
+      "timestamp": 1798643750768,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-edu-2-1798640442250",
+      "id": "gh-tuoitre-edu-2-1798643750768",
       "source": "tuoitre",
       "category": "edu",
       "title": "Thêm nhiều trường đại học ở TP.HCM cho sinh viên nghỉ Tết đến rằm tháng Giêng",
       "summary": "Nhiều trường đại học tại TP.HCM đã công bố lịch nghỉ Tết Nguyên đán Đinh Mùi 2027, trong đó có trường bố trí học trực tuyến trước và sau Tết, giúp sinh viên không phải đến trường liên tục đến giữa tháng Giêng âm lịch.",
       "url": "https://tuoitre.vn/them-nhieu-truong-dai-hoc-o-tphcm-cho-sinh-vien-nghi-tet-den-ram-thang-gieng-100261230173152709.htm",
-      "pubDate": "30/12/2026 21:20",
-      "timestamp": 1798640442250,
+      "pubDate": "30/12/2026 22:15",
+      "timestamp": 1798643750768,
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-all-0-1798639380000",
+      "id": "gh-tuoitre-edu-3-1798643750768",
+      "source": "tuoitre",
+      "category": "edu",
+      "title": "Khi nào sinh viên nên thuyết trình trong giờ học, môn học?",
+      "summary": "Những ngày gần đây, chuyện sinh viên gần như môn nào cũng phải thuyết trình gây tranh luận trên các trang mạng xã hội, có bạn than quá tải và mong được nghe giảng nhiều hơn, có người lại cho rằng đây là kỹ năng cần rèn ở bậc đại học.",
+      "url": "https://tuoitre.vn/khi-nao-sinh-vien-nen-thuyet-trinh-trong-gio-hoc-mon-hoc-100261230140848199.htm",
+      "pubDate": "30/12/2026 22:15",
+      "timestamp": 1798643750768,
+      "isLive": true
+    },
+    {
+      "id": "gh-tuoitre-edu-4-1798643750768",
+      "source": "tuoitre",
+      "category": "edu",
+      "title": "27 nhà giáo được phong tặng danh hiệu Nhà giáo nhân dân, TP.HCM có 4 người",
+      "summary": "Chủ tịch nước vừa phong tặng danh hiệu Nhà giáo nhân dân năm 2026 cho 27 cá nhân, trong đó TP.HCM có 4 nhà giáo thuộc các bậc học và lĩnh vực khác nhau.",
+      "url": "https://tuoitre.vn/27-nha-giao-duoc-phong-tang-danh-hieu-nha-giao-nhan-dan-tphcm-co-4-nguoi-100261230144414219.htm",
+      "pubDate": "30/12/2026 22:15",
+      "timestamp": 1798643750768,
+      "isLive": true
+    },
+    {
+      "id": "gh-tuoitre-edu-5-1798643750768",
+      "source": "tuoitre",
+      "category": "edu",
+      "title": "Bí quyết mở rộng vốn từ tiếng Anh chỉ bằng những mũi tên",
+      "summary": "Thay vì học thuộc hàng trăm từ tiếng Anh một cách rời rạc, người học có thể ghi nhớ từ vựng thông qua một phương pháp trực quan hơn: chỉ cần hình dung hướng đi của từ, chúng ta đã có thể tự suy luận ra ý nghĩa của chúng cho dù chỉ mới gặp l",
+      "url": "https://tuoitre.vn/bi-quyet-mo-rong-von-tu-tieng-anh-chi-bang-nhung-mui-ten-100261230114641164.htm",
+      "pubDate": "30/12/2026 22:15",
+      "timestamp": 1798643750768,
+      "isLive": true
+    },
+    {
+      "id": "gh-thanhnien-edu-0-1798643520000",
+      "source": "thanhnien",
+      "category": "edu",
+      "title": "Từ nữ sinh học rất bình thường đến thủ khoa ĐH Dược: Rực rỡ theo cách của riêng mình",
+      "summary": "'Nếu cả đời không rực rỡ thì sao? Em nghĩ rằng cũng chẳng sao cả', đó là chia chia sẻ của tân nữ sinh viên là thủ khoa Trường ĐH Dược Hà Nội, ngôi trường 124 năm truyền thống.",
+      "url": "https://thanhnien.vn/tu-nu-sinh-hoc-rat-binh-thuong-den-thu-khoa-dh-duoc-ruc-ro-theo-cach-cua-rieng-minh-185261230210050064.htm",
+      "pubDate": "30/12/2026 22:12",
+      "timestamp": 1798643520000,
+      "isLive": true
+    },
+    {
+      "id": "gh-thanhnien-all-1-1798642440000",
+      "source": "thanhnien",
+      "category": "all",
+      "title": "Hộ kinh doanh, tài xế công nghệ sẽ được hỗ trợ đào tạo kỹ năng số, AI",
+      "summary": "Hộ kinh doanh, tài xế công nghệ và nhiều nhóm lao động sẽ được hỗ trợ đào tạo kỹ năng số, trí tuệ nhân tạo (AI), thương mại điện tử. Người lao động được kết nối với doanh nghiệp có nhu cầu tuyển dụng qua nền tảng số.",
+      "url": "https://thanhnien.vn/ho-kinh-doanh-tai-xe-cong-nghe-se-duoc-ho-tro-dao-tao-ky-nang-so-ai-185261230182315387.htm",
+      "pubDate": "30/12/2026 21:54",
+      "timestamp": 1798642440000,
+      "isLive": true
+    },
+    {
+      "id": "gh-thanhnien-all-2-1798642260000",
+      "source": "thanhnien",
+      "category": "all",
+      "title": "Nhận hối lộ 39 triệu đồng, đăng kiểm viên bỏ trốn suốt 3 năm, bị Interpol truy nã",
+      "summary": "Cựu trưởng chi nhánh đăng kiểm bị cáo buộc nhận hối lộ 39 triệu đồng, bỏ trốn suốt 3 năm nay, bị truy nã trong nước và Interpol truy nã đỏ.",
+      "url": "https://thanhnien.vn/nhan-hoi-lo-39-trieu-dong-dang-kiem-vien-bo-tron-suot-3-nam-bi-interpol-truy-na-185261230194027792.htm",
+      "pubDate": "30/12/2026 21:51",
+      "timestamp": 1798642260000,
+      "isLive": true
+    },
+    {
+      "id": "gh-thanhnien-all-3-1798641660000",
+      "source": "thanhnien",
+      "category": "all",
+      "title": "Ủy ban Kiểm tra T.Ư kỷ luật nguyên Bí thư Huyện ủy Nhơn Trạch",
+      "summary": "Ủy ban Kiểm tra T.Ư quyết định cách chức tất cả chức vụ trong Đảng đối với ông Lê Thành Mỹ, nguyên Bí thư Huyện ủy Nhơn Trạch (cũ), TP.Đồng Nai; khai trừ Đảng đối với ông Trương Văn Ảnh, nguyên Ủy viên HĐQT Tổng công ty Lương thực miền Nam.",
+      "url": "https://thanhnien.vn/uy-ban-kiem-tra-tu-ky-luat-nguyen-bi-thu-huyen-uy-nhon-trach-185261230204014706.htm",
+      "pubDate": "30/12/2026 21:41",
+      "timestamp": 1798641660000,
+      "isLive": true
+    },
+    {
+      "id": "gh-thanhnien-all-4-1798641600000",
+      "source": "thanhnien",
+      "category": "all",
+      "title": "Đề nghị Mặt trận tăng cường giám sát hoạt động của chính quyền địa phương 2 cấp",
+      "summary": "Tại Hội nghị Ủy ban T.Ư Mặt trận Tổ quốc Việt Nam, Phó thủ tướng Lê Tiến Châu đề nghị Mặt trận tập trung thực hiện 5 nhiệm vụ trọng tâm trong năm 2027, trong đó tăng cường giám sát hoạt động của chính quyền địa phương 2 cấp.",
+      "url": "https://thanhnien.vn/de-nghi-mat-tran-tang-cuong-giam-sat-hoat-dong-cua-chinh-quyen-dia-phuong-2-cap-185261230190249449.htm",
+      "pubDate": "30/12/2026 21:40",
+      "timestamp": 1798641600000,
+      "isLive": true
+    },
+    {
+      "id": "gh-thanhnien-all-5-1798639800000",
+      "source": "thanhnien",
+      "category": "all",
+      "title": "Giải thưởng Sao Vàng Đất Việt 2026: Menas nhận danh hiệu top 100 thương hiệu tiêu biểu Việt Nam",
+      "summary": "Lễ trao Giải thưởng Sao Vàng Đất Việt 2026 vinh danh MENAS với danh hiệu Top 100 Thương hiệu tiêu biểu Việt Nam.",
+      "url": "https://thanhnien.vn/giai-thuong-sao-vang-dat-viet-2026-menas-nhan-danh-hieu-top-100-thuong-hieu-tieu-bieu-viet-nam-185261230211618234.htm",
+      "pubDate": "30/12/2026 21:10",
+      "timestamp": 1798639800000,
+      "isLive": true
+    },
+    {
+      "id": "gh-thanhnien-all-6-1798639380000",
       "source": "thanhnien",
       "category": "all",
       "title": "5 Thứ trưởng Bộ Ngoại giao làm đại sứ, trưởng cơ quan đại diện Việt Nam ở nước ngoài",
@@ -190,7 +256,7 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-all-1-1798639260000",
+      "id": "gh-thanhnien-all-7-1798639260000",
       "source": "thanhnien",
       "category": "all",
       "title": "Cơ thủ billiards Việt Nam kiếm tiền nhiều nhất 2026: Bất ngờ vị trí số 1, không phải Trần Quyết Chiến",
@@ -201,40 +267,7 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-all-2-1798639260000",
-      "source": "thanhnien",
-      "category": "all",
-      "title": "Cựu kế toán Quỹ Bảo vệ môi trường tham ô hơn 54 tỉ đồng để đánh bạc",
-      "summary": "Dùng giấy tờ giả chiếm đoạt hơn 54 tỉ đồng từ Quỹ Bảo vệ môi trường, chủ yếu để đánh bạc, bị can Trần Minh Tân bị Cơ quan CSĐT Công an tỉnh An Giang khởi tố bổ sung về hành vi tham ô tài sản và rửa tiền.",
-      "url": "https://thanhnien.vn/cuu-ke-toan-quy-bao-ve-moi-truong-tham-o-hon-54-ti-dong-de-danh-bac-185261230195956439.htm",
-      "pubDate": "30/12/2026 21:01",
-      "timestamp": 1798639260000,
-      "isLive": true
-    },
-    {
-      "id": "gh-thanhnien-all-3-1798638600000",
-      "source": "thanhnien",
-      "category": "all",
-      "title": "Báo Thanh Niên vào top 10 cơ quan báo chí chuyển đổi số xuất sắc",
-      "summary": "Báo Thanh Niên là một trong 10 cơ quan báo chí có mức độ trưởng thành chuyển đổi số cao nhất năm 2026, được Bộ VH-TT-DL trao giấy chứng nhận xuất sắc tại Hội nghị báo chí, xuất bản toàn quốc chiều 30.12.",
-      "url": "https://thanhnien.vn/bao-thanh-nien-vao-top-10-co-quan-bao-chi-chuyen-doi-so-xuat-sac-185261230200650144.htm",
-      "pubDate": "30/12/2026 20:50",
-      "timestamp": 1798638600000,
-      "isLive": true
-    },
-    {
-      "id": "gh-thanhnien-all-4-1798637880000",
-      "source": "thanhnien",
-      "category": "all",
-      "title": "Hơn 250.000 trường hợp nợ thuế được gỡ tạm hoãn xuất cảnh, dữ liệu liên thông tự động",
-      "summary": "Tại buổi đối thoại trực tiếp về thủ tục hành chính trong lĩnh vực xuất nhập cảnh và bảo đảm an ninh hàng không sáng 30.12.2026, lãnh đạo Cục Quản lý xuất nhập cảnh (A08), Bộ Công an cho biết hơn 250.000 trường hợp đã được tự động gỡ bỏ tạm ",
-      "url": "https://thanhnien.vn/hon-250000-truong-hop-no-thue-duoc-go-tam-hoan-xuat-canh-du-lieu-lien-thong-tu-dong-185261230173351946.htm",
-      "pubDate": "30/12/2026 20:38",
-      "timestamp": 1798637880000,
-      "isLive": true
-    },
-    {
-      "id": "gh-thanhnien-edu-0-1798637760000",
+      "id": "gh-thanhnien-edu-1-1798637760000",
       "source": "thanhnien",
       "category": "edu",
       "title": "Gần 58% doanh nghiệp IT giảm tuyển người 0-2 năm kinh nghiệm",
@@ -245,29 +278,7 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-all-6-1798637400000",
-      "source": "thanhnien",
-      "category": "all",
-      "title": "Bí quyết chăm sóc bé sơ sinh đúng chuẩn từ những ngày đầu với Bobby",
-      "summary": "3 tháng đầu đời của con là thời điểm 'bối rối' nhất với nhiều ba mẹ mới, khi không biết phải chăm em bé thế nào cho đúng. Để hỗ trợ hành trình chăm sóc con của ba mẹ, Bobby đã cho ra mắt Màng thấm Poo-Extra mới trên dòng tã Bobby Siêu Khô T",
-      "url": "https://thanhnien.vn/bi-quyet-cham-soc-be-so-sinh-dung-chuan-tu-nhung-ngay-dau-voi-bobby-185261230191549507.htm",
-      "pubDate": "30/12/2026 20:30",
-      "timestamp": 1798637400000,
-      "isLive": true
-    },
-    {
-      "id": "gh-thanhnien-all-7-1798637100000",
-      "source": "thanhnien",
-      "category": "all",
-      "title": "Khởi tố 2 bị can dùng hóa chất biến 54 tấn thịt heo thành thịt bò giả, thu lợi gần 2 tỉ đồng",
-      "summary": "Dùng hóa chất để khử mùi, tạo màu nhằm 'phù phép' thịt heo thành thịt bò, 2 nghi phạm đã tuồn ra thị trường khoảng 54 tấn, thu lợi bất chính gần 2 tỉ đồng trước khi bị Công an TP.HCM triệt phá.",
-      "url": "https://thanhnien.vn/khoi-to-2-bi-can-dung-hoa-chat-bien-54-tan-thit-heo-thanh-thit-bo-gia-thu-loi-gan-2-ti-dong-185261230194400979.htm",
-      "pubDate": "30/12/2026 20:25",
-      "timestamp": 1798637100000,
-      "isLive": true
-    },
-    {
-      "id": "gh-thanhnien-edu-1-1798629300000",
+      "id": "gh-thanhnien-edu-2-1798629300000",
       "source": "thanhnien",
       "category": "edu",
       "title": "Ý kiến khác nhau về nhiệm kỳ của hiệu trưởng trường phổ thông",
@@ -278,7 +289,7 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-edu-2-1798628460000",
+      "id": "gh-thanhnien-edu-3-1798628460000",
       "source": "thanhnien",
       "category": "edu",
       "title": "Hơn 310 chuyên gia từ 6 quốc gia bàn về kinh tế số trong kỷ nguyên AI",
@@ -289,7 +300,7 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-edu-3-1798627140000",
+      "id": "gh-thanhnien-edu-4-1798627140000",
       "source": "thanhnien",
       "category": "edu",
       "title": "Trường ĐH Tôn Đức Thắng công bố thông tin tuyển sinh 2027",
@@ -300,7 +311,7 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-edu-4-1798617600000",
+      "id": "gh-thanhnien-edu-5-1798617600000",
       "source": "thanhnien",
       "category": "edu",
       "title": "SV Duy Tân giành giải Nhất Cuộc thi Hùng biện tiếng Trung Toàn quốc 2026",
@@ -311,7 +322,7 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-edu-5-1798617420000",
+      "id": "gh-thanhnien-edu-6-1798617420000",
       "source": "thanhnien",
       "category": "edu",
       "title": "27 thầy cô được phong tặng danh hiệu Nhà giáo nhân dân",
@@ -322,7 +333,7 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-edu-6-1798613820000",
+      "id": "gh-thanhnien-edu-7-1798613820000",
       "source": "thanhnien",
       "category": "edu",
       "title": "Đề thi học sinh giỏi quốc gia môn văn: Có chiều sâu nhưng chưa sắc bén",
@@ -333,7 +344,7 @@
       "isLive": true
     },
     {
-      "id": "gh-cand-edu-4-1798613397000",
+      "id": "gh-cand-edu-3-1798613397000",
       "source": "cand",
       "category": "edu",
       "title": "Đang bị khởi tố lại mạo danh lãnh đạo Trung ương Đoàn để dự lễ hội",
@@ -344,7 +355,7 @@
       "isLive": true
     },
     {
-      "id": "gh-cand-edu-6-1798612774000",
+      "id": "gh-cand-edu-5-1798612774000",
       "source": "cand",
       "category": "edu",
       "title": "Mâu thuẫn vì tiền nhậu, 9 đối tượng đánh nhau trước quán ốc",
@@ -352,17 +363,6 @@
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZWVfOTk1dmhqOUhvZFZvdmpxUmlYQzVWazZkY09LZHZacGVoQTNYU0VqUUNpNlJDNm96UFY2UlBzdnd4czlQY0tnVzhiUDZWU2xUWktxZUtLTmhVYmZvWjdkQjVqYUtyeWkzd3pvUHliLXVKc3NFMGRWX2lQVWlYbHM0X2JDRERQNk85cjk0dzZ2SXox?oc=5",
       "pubDate": "30/12/2026 13:39",
       "timestamp": 1798612774000,
-      "isLive": true
-    },
-    {
-      "id": "gh-thanhnien-edu-7-1798612140000",
-      "source": "thanhnien",
-      "category": "edu",
-      "title": "IELTS điều chỉnh lệ phí thi từ đầu năm 2027 do áp dụng VAT mới",
-      "summary": "Xác nhận với Thanh Niên, đại diện IDP Việt Nam thông tin từ ngày 1.1.2027, đơn vị sẽ áp dụng mức thuế giá trị gia tăng (VAT) 10% đối với lệ phí thi IELTS và các dịch vụ khác.",
-      "url": "https://thanhnien.vn/ielts-tang-le-phi-thi-va-cham-phuc-khao-tu-dau-nam-2027-185261230130921343.htm",
-      "pubDate": "30/12/2026 13:29",
-      "timestamp": 1798612140000,
       "isLive": true
     },
     {
@@ -377,6 +377,17 @@
       "isLive": true
     },
     {
+      "id": "gh-cand-edu-7-1798595257000",
+      "source": "cand",
+      "category": "edu",
+      "title": "Tổng thống Putin điện đàm với Chủ tịch Cuba",
+      "summary": "Tổng thống Putin điện đàm với Chủ tịch Cuba Báo Công an nhân dân",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPY2lfZC1ubU4tLUk0bnR0d0Q1cHUtMjMwb3B3RjFpUzhFWXlkaXBoSnhmLTdjVktweWlLdUxRZ2dFS1V3UldPcGNVNTBkUjhaYm80VmpPX2ZpbFNvTWoxZUhYVlZKb1B4QUcxR19TVXkxRGlMVUkwVUVUSWVUSHhwTg?oc=5",
+      "pubDate": "30/12/2026 08:47",
+      "timestamp": 1798595257000,
+      "isLive": true
+    },
+    {
       "id": "gh-cand-edu-0-1798560162000",
       "source": "cand",
       "category": "edu",
@@ -385,17 +396,6 @@
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQldxVUtSeERQMEoxeHFhV3BuT1diWURueHoxenl4Q2ItWTBSSVVuOFdobEE2VGtqaFZWZ2JZa3dJWXh6V0h1VnlFOC1ZRGhCOFF2X2F5cGJ2QU83R2oxRW55MFFCcXVaQUE2VW5OY3Y0OGpxQXBmV1MyR2NjQy1iZW80YWFNNGlWQkhvZTdEa2JSVUNLQVpF?oc=5",
       "pubDate": "29/12/2026 23:02",
       "timestamp": 1798560162000,
-      "isLive": true
-    },
-    {
-      "id": "gh-cand-edu-1-1798545321000",
-      "source": "cand",
-      "category": "edu",
-      "title": "Khởi công dự án nhà ở CAND tại Quảng Ninh",
-      "summary": "Khởi công dự án nhà ở CAND tại Quảng Ninh Báo Công an nhân dân",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5MUU9PSzAxOXJyc2dTU1NNbFZUSjhROUxSLVRnRndXWUUwQ0Q5SDZLa0FyLXBVVk0xRWhYWjh5YkN1RHQ3WTF0RTAzdTlLcFd3bnpEcVdFUFZ0MlJ4bW45SFdRcGwzaDkyNXJwZ1Y2MFBldlV3c1FJekFqdmJuZw?oc=5",
-      "pubDate": "29/12/2026 18:55",
-      "timestamp": 1798545321000,
       "isLive": true
     }
   ]
