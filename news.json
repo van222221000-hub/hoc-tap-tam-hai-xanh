@@ -1,185 +1,218 @@
 {
-  "updatedAt": "06:26:12 — 01/01/2027",
-  "updatedTimestamp": 1798759572466,
+  "updatedAt": "06:58:32 — 01/01/2027",
+  "updatedTimestamp": 1798761512198,
   "articles": [
     {
-      "id": "gh-tuoitre-all-0-1798759571591",
+      "id": "gh-tuoitre-all-0-1798761511370",
+      "source": "tuoitre",
+      "category": "all",
+      "title": "Tin tức thế giới 1-1-2027: Chủ tịch Cuba nói về đối thoại với Mỹ; Tổng thống Ukraine kêu gọi người dân tiếp tục chiến đấu",
+      "summary": "Ông Zelensky gọi Ukraine là 'con sư tử bị thương'; Bé gái 9 tuổi bị sát hại ở Hungary, gây chấn động cả nước.",
+      "url": "https://tuoitre.vn/tin-tuc-the-gioi-1-1-2027-chu-tich-cuba-noi-ve-doi-thoai-voi-my-tong-thong-ukraine-keu-goi-nguoi-dan-tiep-tuc-chien-dau-100270101051902049.htm",
+      "pubDate": "01/01/2027 06:58",
+      "timestamp": 1798761511370,
+      "isLive": true
+    },
+    {
+      "id": "gh-tuoitre-all-1-1798761511370",
+      "source": "tuoitre",
+      "category": "all",
+      "title": "10 dấu ấn nổi bật của TP.HCM năm 2026",
+      "summary": "Trên cơ sở kết quả bình chọn, UBND TP.HCM công bố '10 dấu ấn nổi bật của TP.HCM năm 2026'.",
+      "url": "https://tuoitre.vn/10-dau-an-noi-bat-cua-tphcm-nam-2026-100261224212026283.htm",
+      "pubDate": "01/01/2027 06:58",
+      "timestamp": 1798761511370,
+      "isLive": true
+    },
+    {
+      "id": "gh-tuoitre-all-2-1798761511370",
+      "source": "tuoitre",
+      "category": "all",
+      "title": "'Thần đồng' của Arsenal mừng sinh nhật 17 bằng bản hợp đồng chuyên nghiệp đầu tiên",
+      "summary": "Max Dowman đã kỷ niệm sinh nhật lần thứ 17 của mình vào ngày 31-12, bằng việc ký kết bản hợp đồng chuyên nghiệp đầu tiên với nhà vô địch Premier League Arsenal.",
+      "url": "https://tuoitre.vn/than-dong-cua-arsenal-mung-sinh-nhat-17-bang-ban-hop-dong-chuyen-nghiep-dau-tien-10027010105543359.htm",
+      "pubDate": "01/01/2027 06:58",
+      "timestamp": 1798761511370,
+      "isLive": true
+    },
+    {
+      "id": "gh-tuoitre-all-3-1798761511370",
+      "source": "tuoitre",
+      "category": "all",
+      "title": "Vỡ òa cảm xúc chào đón những công dân mới chào đời từ lúc 0h ngày đầu năm 2027",
+      "summary": "Vào thời khắc chuyển giao sang năm mới 2027, 8 em bé (4 bé trai, 4 bé gái) đã cất tiếng khóc chào đời bình an tại Bệnh viện Từ Dũ, TP.HCM. Không chỉ là niềm hạnh phúc vỡ òa của các gia đình, khoảnh khắc này còn mang ý nghĩa đặc biệt đối với",
+      "url": "https://tuoitre.vn/vo-oa-cam-xuc-chao-don-nhung-cong-dan-moi-chao-doi-tu-luc-0h-ngay-dau-nam-2027-100270101032112289.htm",
+      "pubDate": "01/01/2027 06:58",
+      "timestamp": 1798761511370,
+      "isLive": true
+    },
+    {
+      "id": "gh-tuoitre-all-4-1798761511370",
+      "source": "tuoitre",
+      "category": "all",
+      "title": "Những dấu ấn đáng tự hào của bóng đá Việt Nam trong năm 2026",
+      "summary": "Năm 2026 thực sự là một năm đáng tự hào của bóng đá Việt Nam. Từ chức vô địch Đông Nam Á, huy chương châu lục cho đến những cột mốc lịch sử ở U17 World Cup.",
+      "url": "https://tuoitre.vn/dau-an-dang-tu-hao-cua-bong-da-viet-nam-trong-nam-2026-100261229152225965.htm",
+      "pubDate": "01/01/2027 06:58",
+      "timestamp": 1798761511370,
+      "isLive": true
+    },
+    {
+      "id": "gh-tuoitre-all-5-1798761511370",
+      "source": "tuoitre",
+      "category": "all",
+      "title": "Thời tiết hôm nay 1-1: Bắc Bộ rét sâu dịp đầu năm, Nam Bộ nắng nóng",
+      "summary": "Sáng nay 1-1, không khí lạnh đã tác động đến Đông Bắc Bộ, sau đó lan sang Tây Bắc Bộ, Bắc Trung Bộ và một số nơi ở Trung Trung Bộ và sẽ tiếp tục mở rộng ra các khu vực khác.",
+      "url": "https://tuoitre.vn/thoi-tiet-hom-nay-1-1-bac-bo-ret-sau-dip-dau-nam-nam-bo-nang-nong-100261231162242537.htm",
+      "pubDate": "01/01/2027 06:58",
+      "timestamp": 1798761511370,
+      "isLive": true
+    },
+    {
+      "id": "gh-tuoitre-all-6-1798761511370",
+      "source": "tuoitre",
+      "category": "all",
+      "title": "Nội lực Việt Nam trong năm tăng tốc 2027",
+      "summary": "Nhân dịp năm mới, Tổng Bí thư, Chủ tịch nước Tô Lâm có bài viết “Nội lực Việt Nam trong năm tăng tốc 2027” và Thiệp chúc mừng năm mới tới các ban, bộ, ngành, Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam và các địa phương. Báo điện tử Tuổi Tr",
+      "url": "https://tuoitre.vn/noi-luc-viet-nam-trong-nam-tang-toc-2027-100261230153627708.htm",
+      "pubDate": "01/01/2027 06:58",
+      "timestamp": 1798761511370,
+      "isLive": true
+    },
+    {
+      "id": "gh-tuoitre-all-7-1798761511370",
       "source": "tuoitre",
       "category": "all",
       "title": "Từ hôm nay 1-1-2027, hàng loạt chính sách thuế thay đổi, người dân cần biết",
       "summary": "Từ ngày 1-1-2027, một số ưu đãi thuế xăng dầu được kéo dài đến hết quý 1. Trong khi đó, nhiều hàng hóa, dịch vụ trở lại mức thuế giá trị gia tăng (VAT) 10%; rượu, bia, thuốc lá tăng thuế, nước ngọt có đường áp thuế tiêu thụ đặc biệt 8%.",
       "url": "https://tuoitre.vn/tu-hom-nay-1-1-2027-hang-loat-chinh-sach-thue-thay-doi-nguoi-dan-can-biet-100261231215233774.htm",
-      "pubDate": "01/01/2027 06:26",
-      "timestamp": 1798759571591,
+      "pubDate": "01/01/2027 06:58",
+      "timestamp": 1798761511370,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-all-1-1798759571591",
-      "source": "tuoitre",
-      "category": "all",
-      "title": "Giá vàng thế giới tăng 50 USD/ounce trước khi kết thúc năm 2026",
-      "summary": "0h30 ngày 1-1, giá vàng thế giới tăng 50 USD/ounce, lên mức 3.576 USD/ounce. Vài tiếng nữa giá vàng thế giới sẽ khép lại một năm đầy sóng gió khi giảm 37% so với mức đỉnh.",
-      "url": "https://tuoitre.vn/gia-vang-the-gioi-tang-50-usd-ounce-truoc-khi-ket-thuc-nam-2026-100270101010043988.htm",
-      "pubDate": "01/01/2027 06:26",
-      "timestamp": 1798759571591,
-      "isLive": true
-    },
-    {
-      "id": "gh-tuoitre-all-2-1798759571591",
-      "source": "tuoitre",
-      "category": "all",
-      "title": "Tin tức sáng 1-1: TP.HCM lập tổ công tác xây dựng kế hoạch về quy hoạch tầm nhìn 100 năm",
-      "summary": "Tin tức đáng chú ý: TP.HCM lập tổ công tác xây dựng kế hoạch về quy hoạch tầm nhìn 100 năm; Toàn bộ 103 quỹ cổ phiếu có hiệu suất âm, dòng tiền bị rút ròng tháng thứ 25 liên tiếp; Ra mắt website hỗ trợ cai nghiện thuốc lá và thuốc lá điện t",
-      "url": "https://tuoitre.vn/tin-tuc-sang-1-1-tphcm-lap-to-cong-tac-xay-dung-ke-hoach-ve-quy-hoach-tam-nhin-100-nam-100270101000044279.htm",
-      "pubDate": "01/01/2027 06:26",
-      "timestamp": 1798759571591,
-      "isLive": true
-    },
-    {
-      "id": "gh-tuoitre-all-3-1798759571591",
-      "source": "tuoitre",
-      "category": "all",
-      "title": "Petrolimex, PV Oil, SaigonPetro tăng gần 1.900 đồng/lít xăng E10RON95-III từ 0h00 ngày 1-1-2027",
-      "summary": "Việc áp dụng chính sách thuế VAT khiến cho các hãng kinh doanh xăng dầu đồng loạt công bố điều chỉnh giá bán kể từ 0h00 ngày 1-1-2027.",
-      "url": "https://tuoitre.vn/petrolimex-pv-oil-saigonpetro-tang-gan-1900-dong-lit-xang-e10ron95-iii-tu-0h00-ngay-1-1-2027-100261231170255142.htm",
-      "pubDate": "01/01/2027 06:26",
-      "timestamp": 1798759571591,
-      "isLive": true
-    },
-    {
-      "id": "gh-tuoitre-all-4-1798759571591",
-      "source": "tuoitre",
-      "category": "all",
-      "title": "Tiger Remix - City Of Dreams khuấy động phố đi bộ Nguyễn Huệ đêm cuối cùng 2026, chào 2027",
-      "summary": "Tối 31-12, hàng chục nghìn khán giả đổ về phố đi bộ Nguyễn Huệ (phường Sài Gòn, TP.HCM) hòa mình vào đêm nhạc 'Tiger Remix - City of Dreams' quy tụ nhiều nghệ sĩ như SOOBIN, Tóc Tiên, Hoàng Thùy Linh... và cùng đếm ngược chào đón năm mới 20",
-      "url": "https://tuoitre.vn/tiger-remix-city-of-dreams-khuay-dong-pho-di-bo-nguyen-hue-dem-cuoi-cung-2026-chao-2027-100261231143133236.htm",
-      "pubDate": "01/01/2027 06:26",
-      "timestamp": 1798759571591,
-      "isLive": true
-    },
-    {
-      "id": "gh-tuoitre-all-5-1798759571591",
-      "source": "tuoitre",
-      "category": "all",
-      "title": "Thời khắc năm mới 2027 đến gần, công nhân vẫn tất bật trên công trường metro Bến Thành - Tham Lương",
-      "summary": "Thời khắc giao thừa chào đón năm mới 2027 đang đến gần nhưng công nhân tại công trường ga ngầm Tao Đàn, tuyến metro số 2 Bến Thành - Tham Lương vẫn tất bật làm việc để đảm bảo tiến độ dự án.",
-      "url": "https://tuoitre.vn/thoi-khac-nam-moi-2027-den-gan-cong-nhan-van-tat-bat-tren-cong-truong-metro-ben-thanh-tham-luong-100261231233619485.htm",
-      "pubDate": "01/01/2027 06:26",
-      "timestamp": 1798759571591,
-      "isLive": true
-    },
-    {
-      "id": "gh-tuoitre-all-6-1798759571591",
-      "source": "tuoitre",
-      "category": "all",
-      "title": "Dấu ấn 2026: Chuyển động mạnh mẽ của đất nước",
-      "summary": "Mở đầu với bài trình tấu Thênh thang đường mới do dàn nhạc giao hưởng thể hiện, chương trình Dấu ấn 2026 đã cùng điểm lại những dấu ấn nổi bật của đất nước ta trong năm 2026.",
-      "url": "https://tuoitre.vn/dau-an-2026-chuyen-dong-manh-me-cua-dat-nuoc-100261231233550124.htm",
-      "pubDate": "01/01/2027 06:26",
-      "timestamp": 1798759571591,
-      "isLive": true
-    },
-    {
-      "id": "gh-tuoitre-all-7-1798759571591",
-      "source": "tuoitre",
-      "category": "all",
-      "title": "Ngắm những khoảnh khắc pháo hoa rực rỡ chào năm 2027 trên khắp Việt Nam",
-      "summary": "Đúng vào thời khắc chuyển giao chào năm 2027, pháo hoa tại thủ đô Hà Nội, TP.HCM, Cần Thơ, Đà Nẵng, Phú Quốc và nhiều địa phương trên cả nước đồng loạt rực rỡ trên bầu trời",
-      "url": "https://tuoitre.vn/ngam-nhung-khoanh-khac-phao-hoa-ruc-ro-chao-nam-2027-tren-khap-viet-nam-100261231203825146.htm",
-      "pubDate": "01/01/2027 06:26",
-      "timestamp": 1798759571591,
-      "isLive": true
-    },
-    {
-      "id": "gh-tuoitre-edu-0-1798759569295",
+      "id": "gh-tuoitre-edu-0-1798761509830",
       "source": "tuoitre",
       "category": "edu",
       "title": "Trường đại học Khoa học tự nhiên bỏ 8 tổ hợp xét tuyển, xét thêm A-Level, ACT",
       "summary": "Năm 2027, Trường đại học Khoa học tự nhiên, Đại học Quốc gia Hà Nội giảm từ 26 xuống còn 18 tổ hợp xét tuyển so với năm 2026.",
       "url": "https://tuoitre.vn/truong-dai-hoc-khoa-hoc-tu-nhien-bo-8-to-hop-xet-tuyen-xet-them-a-level-act-100261231195432489.htm",
-      "pubDate": "01/01/2027 06:26",
-      "timestamp": 1798759569295,
+      "pubDate": "01/01/2027 06:58",
+      "timestamp": 1798761509830,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-edu-1-1798759569295",
+      "id": "gh-tuoitre-edu-1-1798761509830",
       "source": "tuoitre",
       "category": "edu",
       "title": "Trường đại học Sư phạm TP.HCM tuyển sinh 5 phương thức, thêm đánh giá năng lực",
       "summary": "Trường đại học Sư phạm TP.HCM dự kiến tuyển sinh năm 2027 bằng 5 phương thức, trong đó có xét điểm thi đánh giá năng lực của hai trường sư phạm tại TP.HCM và Hà Nội kết hợp điểm thi tốt nghiệp THPT.",
       "url": "https://tuoitre.vn/truong-dai-hoc-su-pham-tphcm-tuyen-sinh-5-phuong-thuc-them-danh-gia-nang-luc-100261231201027928.htm",
-      "pubDate": "01/01/2027 06:26",
-      "timestamp": 1798759569295,
+      "pubDate": "01/01/2027 06:58",
+      "timestamp": 1798761509830,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-edu-2-1798759569295",
+      "id": "gh-tuoitre-edu-2-1798761509830",
       "source": "tuoitre",
       "category": "edu",
       "title": "Dạy nghề cho người cai nghiện, mãn hạn tù: Phải hỏi doanh nghiệp cần gì",
       "summary": "Trước khi mở lớp dạy nghề cho người cai nghiện, mãn hạn tù, nơi đào tạo cần hỏi doanh nghiệp đang tuyển vị trí nào, đòi hỏi kỹ năng gì và nhận được bao nhiêu người.",
       "url": "https://tuoitre.vn/day-nghe-cho-nguoi-cai-nghien-man-han-tu-phai-hoi-doanh-nghiep-can-gi-100261231190032292.htm",
-      "pubDate": "01/01/2027 06:26",
-      "timestamp": 1798759569295,
+      "pubDate": "01/01/2027 06:58",
+      "timestamp": 1798761509830,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-edu-3-1798759569295",
+      "id": "gh-tuoitre-edu-3-1798761509830",
       "source": "tuoitre",
       "category": "edu",
       "title": "Trường học không được thu phụ huynh khoản tiền suất ăn đã có nguồn hỗ trợ",
       "summary": "Theo quy định mới của Bộ Giáo dục và Đào tạo, nhà trường không được thu của phụ huynh phần kinh phí tổ chức bữa ăn bán trú đã được ngân sách nhà nước hoặc nguồn hỗ trợ khác bảo đảm.",
       "url": "https://tuoitre.vn/truong-hoc-khong-duoc-thu-phu-huynh-khoan-tien-suat-an-da-co-nguon-ho-tro-100261231185558755.htm",
-      "pubDate": "01/01/2027 06:26",
-      "timestamp": 1798759569295,
+      "pubDate": "01/01/2027 06:58",
+      "timestamp": 1798761509830,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-edu-4-1798759569295",
+      "id": "gh-tuoitre-edu-4-1798761509830",
       "source": "tuoitre",
       "category": "edu",
       "title": "Đại học Kinh tế quốc dân bỏ toàn bộ điểm cộng, giảm 11% chỉ tiêu tuyển sinh",
       "summary": "Năm 2027, Đại học Kinh tế quốc dân dự kiến tuyển 8.000 chỉ tiêu, không cộng điểm thưởng ở bất kỳ phương thức xét tuyển nào, kể cả tuyển thẳng.",
       "url": "https://tuoitre.vn/dai-hoc-kinh-te-quoc-dan-bo-toan-bo-diem-cong-giam-11-chi-tieu-tuyen-sinh-100261231173906631.htm",
-      "pubDate": "01/01/2027 06:26",
-      "timestamp": 1798759569295,
+      "pubDate": "01/01/2027 06:58",
+      "timestamp": 1798761509830,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-edu-5-1798759569295",
+      "id": "gh-tuoitre-edu-5-1798761509830",
       "source": "tuoitre",
       "category": "edu",
       "title": "Trường đại học Sư phạm Hà Nội bỏ phương thức xét tuyển thí sinh vượt trội, thi SPT trên máy tính",
       "summary": "Năm 2027, Trường đại học Sư phạm Hà Nội bỏ phương thức xét tuyển thí sinh có năng lực, thành tích vượt trội, đồng thời chuyển kỳ thi đánh giá năng lực SPT từ thi trên giấy sang máy tính.",
       "url": "https://tuoitre.vn/truong-dai-hoc-su-pham-ha-noi-bo-phuong-thuc-xet-tuyen-thi-sinh-vuot-troi-thi-spt-tren-may-tinh-1002612311705338.htm",
-      "pubDate": "01/01/2027 06:26",
-      "timestamp": 1798759569295,
+      "pubDate": "01/01/2027 06:58",
+      "timestamp": 1798761509830,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-edu-6-1798759569295",
+      "id": "gh-tuoitre-edu-6-1798761509830",
       "source": "tuoitre",
       "category": "edu",
       "title": "Trường ĐH Kinh tế - Luật tuyển 3.530 chỉ tiêu, IELTS 6.0 được quy đổi 10 điểm môn tiếng Anh",
       "summary": "Năm 2027, Trường ĐH Kinh tế - Luật (Đại học Quốc gia TP.HCM) tuyển 3.530 sinh viên bằng hai phương thức, trong đó chứng chỉ IELTS 6.0 trở lên được quy đổi thành 10 điểm môn tiếng Anh, thay vì cộng điểm như trước.",
       "url": "https://tuoitre.vn/truong-dh-kinh-te-luat-tuyen-3530-chi-tieu-ielts-60-duoc-quy-doi-10-diem-mon-tieng-anh-100261231152353327.htm",
-      "pubDate": "01/01/2027 06:26",
-      "timestamp": 1798759569295,
+      "pubDate": "01/01/2027 06:58",
+      "timestamp": 1798761509830,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-edu-7-1798759569295",
+      "id": "gh-tuoitre-edu-7-1798761509830",
       "source": "tuoitre",
       "category": "edu",
       "title": "Hai học viện công an công bố tổ hợp xét tuyển hệ dân sự và học phí năm 2027",
       "summary": "Học viện Chính trị Công an nhân dân và Học viện Kỹ thuật và Công nghệ an ninh vừa công bố các tổ hợp xét tuyển hệ dân sự năm 2027.",
       "url": "https://tuoitre.vn/hai-hoc-vien-cong-an-cong-bo-to-hop-xet-tuyen-he-dan-su-va-hoc-phi-nam-2027-100261231152251343.htm",
-      "pubDate": "01/01/2027 06:26",
-      "timestamp": 1798759569295,
+      "pubDate": "01/01/2027 06:58",
+      "timestamp": 1798761509830,
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-all-0-1798759500000",
+      "id": "gh-thanhnien-edu-0-1798760700000",
+      "source": "thanhnien",
+      "category": "edu",
+      "title": "Phương thức tuyển sinh ĐH 2027: Những xu hướng đáng chú ý",
+      "summary": "Đến sáng 1.1.2027, hàng loạt trường đại học trên cả nước đã công bố thông tin tuyển sinh dự kiến năm 2027 với nhiều điều chỉnh đáng chú ý về phương thức xét tuyển.",
+      "url": "https://thanhnien.vn/phuong-thuc-tuyen-sinh-dh-2027-nhung-xu-huong-dang-chu-y-185261231225813974.htm",
+      "pubDate": "01/01/2027 06:45",
+      "timestamp": 1798760700000,
+      "isLive": true
+    },
+    {
+      "id": "gh-thanhnien-all-1-1798760580000",
+      "source": "thanhnien",
+      "category": "all",
+      "title": "Cận cảnh wallaby và thỏ khổng lồ vừa về Thảo Cầm Viên Sài Gòn",
+      "summary": "Ngay trong chiều cuối cùng của năm 2026, Thảo Cầm Viên Sài Gòn đón 3 con wallaby mang tên Happy, New và Year cùng 2 con thỏ tai cụp khổng lồ nặng 6,5 kg mỗi con.",
+      "url": "https://thanhnien.vn/can-canh-wallaby-va-tho-khong-lo-vua-ve-thao-cam-vien-sai-gon-185270101010025972.htm",
+      "pubDate": "01/01/2027 06:43",
+      "timestamp": 1798760580000,
+      "isLive": true
+    },
+    {
+      "id": "gh-thanhnien-all-2-1798759800000",
+      "source": "thanhnien",
+      "category": "all",
+      "title": "Chính thức tăng lương tối thiểu vùng từ hôm nay 1.1",
+      "summary": "Từ hôm nay 1.1.2027, mức lương tối thiểu tháng của người lao động làm việc theo hợp đồng lao động tăng từ 310.000 - 390.000 đồng tùy từng vùng.",
+      "url": "https://thanhnien.vn/chinh-thuc-tang-luong-toi-thieu-vung-tu-hom-nay-11-185261231152041177.htm",
+      "pubDate": "01/01/2027 06:30",
+      "timestamp": 1798759800000,
+      "isLive": true
+    },
+    {
+      "id": "gh-thanhnien-all-3-1798759500000",
       "source": "thanhnien",
       "category": "all",
       "title": "Phát triển vắc xin chống HP, phòng ngừa ung thư dạ dày",
@@ -190,7 +223,7 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-all-1-1798759440000",
+      "id": "gh-thanhnien-all-4-1798759440000",
       "source": "thanhnien",
       "category": "all",
       "title": "Tin tức quốc tế ngày 1.1: Thế giới chào năm mới 2027",
@@ -201,7 +234,7 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-all-2-1798759440000",
+      "id": "gh-thanhnien-all-5-1798759440000",
       "source": "thanhnien",
       "category": "all",
       "title": "Giá xăng dầu mới nhất, áp dụng từ 0 giờ ngày 1.1.2027",
@@ -212,7 +245,7 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-all-3-1798758900000",
+      "id": "gh-thanhnien-all-6-1798758900000",
       "source": "thanhnien",
       "category": "all",
       "title": "Tất cả người chơi Free Fire được nhận quà bất ngờ trong ngày 1.1",
@@ -223,7 +256,7 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-all-4-1798758660000",
+      "id": "gh-thanhnien-all-7-1798758660000",
       "source": "thanhnien",
       "category": "all",
       "title": "Ngắm những em bé đầu tiên chào đời năm 2027 tại Bệnh viện Từ Dũ",
@@ -234,40 +267,7 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-all-5-1798758360000",
-      "source": "thanhnien",
-      "category": "all",
-      "title": "Thảo Cầm Viên đón bộ ba wallaby Happy New Year và 2 con thỏ khổng lồ",
-      "summary": "Ba con wallaby mang tên Happy, New, Year cùng 2 con thỏ khổng lồ nặng 6,5 kg/con vừa được đưa về Thảo Cầm Viên Sài Gòn, ra mắt du khách dịp năm mới 2027.",
-      "url": "https://thanhnien.vn/thao-cam-vien-don-bo-ba-wallaby-happy-new-year-va-2-con-tho-khong-lo-185261231215521669.htm",
-      "pubDate": "01/01/2027 06:06",
-      "timestamp": 1798758360000,
-      "isLive": true
-    },
-    {
-      "id": "gh-thanhnien-all-6-1798758360000",
-      "source": "thanhnien",
-      "category": "all",
-      "title": "Bộ phận một cửa các cấp ở Đồng Nai làm việc cả sáng thứ bảy, từ ngày 6.1",
-      "summary": "Theo quyết định mới nhất của UBND thành phố Đồng Nai, bộ phận một cửa các cấp trên địa bàn sẽ làm việc cả sáng thứ bảy, từ ngày 6.1.2027.",
-      "url": "https://thanhnien.vn/bo-phan-mot-cua-cac-cap-o-dong-nai-lam-viec-ca-sang-thu-bay-tu-ngay-61-185261231174243748.htm",
-      "pubDate": "01/01/2027 06:06",
-      "timestamp": 1798758360000,
-      "isLive": true
-    },
-    {
-      "id": "gh-thanhnien-all-7-1798758180000",
-      "source": "thanhnien",
-      "category": "all",
-      "title": "Người lao động TP.HCM ưu tiên chọn việc 'gần nhà' hơn 'thu nhập cao', vì sao?",
-      "summary": "Hơn 50% người lao động ở TP.HCM được khảo sát cho biết ưu tiên chọn công việc gần nhà hơn là thu nhập cao và tính ổn định, còn tiêu chí đúng chuyên môn chiếm tỷ lệ thấp nhất.",
-      "url": "https://thanhnien.vn/nguoi-lao-dong-tphcm-uu-tien-chon-viec-gan-nha-hon-thu-nhap-cao-vi-sao-185261231145933108.htm",
-      "pubDate": "01/01/2027 06:03",
-      "timestamp": 1798758180000,
-      "isLive": true
-    },
-    {
-      "id": "gh-thanhnien-edu-0-1798757640000",
+      "id": "gh-thanhnien-edu-1-1798757640000",
       "source": "thanhnien",
       "category": "edu",
       "title": "Năm 2027: Giảm tải học tập, giảm áp lực thi cử, tăng chất lượng",
@@ -278,7 +278,7 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-edu-1-1798736160000",
+      "id": "gh-thanhnien-edu-2-1798736160000",
       "source": "thanhnien",
       "category": "edu",
       "title": "Tuyển sinh 2027: Học viện Ngoại giao quy đổi IELTS ra sao, ai được cộng điểm?",
@@ -289,7 +289,7 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-edu-2-1798728900000",
+      "id": "gh-thanhnien-edu-3-1798728900000",
       "source": "thanhnien",
       "category": "edu",
       "title": "Người sau cai nghiện, chấp hành án tù thêm cơ hội học nghề, tìm việc",
@@ -300,7 +300,7 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-edu-3-1798727700000",
+      "id": "gh-thanhnien-edu-4-1798727700000",
       "source": "thanhnien",
       "category": "edu",
       "title": "Tuyển sinh 2027: Thêm một đại học công lập không xét học bạ",
@@ -311,7 +311,7 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-edu-4-1798727400000",
+      "id": "gh-thanhnien-edu-5-1798727400000",
       "source": "thanhnien",
       "category": "edu",
       "title": "Trường ĐH Sư phạm TP.HCM bỏ hẳn điểm học bạ trong tuyển sinh năm 2027",
@@ -322,7 +322,7 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-edu-5-1798721040000",
+      "id": "gh-thanhnien-edu-6-1798721040000",
       "source": "thanhnien",
       "category": "edu",
       "title": "Cách tính điểm xét tuyển năm 2027 Trường ĐH Khoa học xã hội & nhân văn TP.HCM",
@@ -344,7 +344,7 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-edu-6-1798718700000",
+      "id": "gh-thanhnien-edu-7-1798718700000",
       "source": "thanhnien",
       "category": "edu",
       "title": "Tuyển sinh 2027: Trường ĐH Kinh tế - Tài chính TP.HCM xét tuyển 5.520 chỉ tiêu",
@@ -352,17 +352,6 @@
       "url": "https://thanhnien.vn/tuyen-sinh-2027-truong-dh-kinh-te-tai-chinh-tphcm-xet-tuyen-5520-chi-tieu-185261231182956202.htm",
       "pubDate": "31/12/2026 19:05",
       "timestamp": 1798718700000,
-      "isLive": true
-    },
-    {
-      "id": "gh-thanhnien-edu-7-1798717920000",
-      "source": "thanhnien",
-      "category": "edu",
-      "title": "Tuyển sinh 2027: Đại học Kinh tế quốc dân không xét học bạ, không cộng điểm",
-      "summary": "Năm 2027, Đại học Kinh tế quốc dân tuyển 8.000 chỉ tiêu cho 79 mã tuyển sinh, không dùng phương thức xét học bạ, không áp dụng điểm cộng ở tất cả phương thức và chỉ xét 4 tổ hợp điểm thi tốt nghiệp THPT.",
-      "url": "https://thanhnien.vn/tuyen-sinh-2027-dai-hoc-kinh-te-quoc-dan-khong-xet-hoc-ba-khong-cong-diem-185261231183258998.htm",
-      "pubDate": "31/12/2026 18:52",
-      "timestamp": 1798717920000,
       "isLive": true
     },
     {
@@ -385,6 +374,17 @@
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeE1JZjNlNUVCSWR6STNfTU5zdFdtVzZpVEcyaHduRXdjYVhDeXFzSUxVellTM1BzYWZpQl8ybmo4MUVTeW5UQS1fX3c2MmFPb3diNVZIaXVNRDNOMHQ0dXRKYWxrQllHZW5EWWJWZmh1YTZBNHE1aHVHNWZRblkwSUFCQzY0ZXRBTGpXZHMtNU56QQ?oc=5",
       "pubDate": "31/12/2026 12:25",
       "timestamp": 1798694724000,
+      "isLive": true
+    },
+    {
+      "id": "gh-cand-edu-7-1798636368000",
+      "source": "cand",
+      "category": "edu",
+      "title": "Phát huy vai trò của tuổi trẻ trong thực hiện hai Nghị quyết chiến lược của Đảng",
+      "summary": "Phát huy vai trò của tuổi trẻ trong thực hiện hai Nghị quyết chiến lược của Đảng Báo Công an nhân dân",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeDlQR1AybXhtN1BYeWxKN3ZaS1dENnpNRmlHOFRhS2VYaDJtcklsSjNDZEs4Wk44MzRNWmkxYjJXZnJEMHgxeUU5SlJjRVhvRGxLZUNCTjM2RGZFa0xCVG1ZLVhmX2JiYlpFY01ScjVmaDZsUV9Udk53aFVHWW5iUEFVbmgzaHU3UGhRdXl1dEh2NVJTZmlpNW1ra3R4QkJIUWVnZlQ4dkhSaUVpTjZqZGVB?oc=5",
+      "pubDate": "30/12/2026 20:12",
+      "timestamp": 1798636368000,
       "isLive": true
     },
     {
