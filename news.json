@@ -1,185 +1,240 @@
 {
-  "updatedAt": "09:59:34 — 02/01/2027",
-  "updatedTimestamp": 1798858774472,
+  "updatedAt": "10:43:19 — 02/01/2027",
+  "updatedTimestamp": 1798861399429,
   "articles": [
     {
-      "id": "gh-tuoitre-all-5-1798858773361",
-      "source": "tuoitre",
-      "category": "all",
-      "title": "Ronaldo 'đen' ngày đầu năm, Al Nassr thất bại trước kình địch",
-      "summary": "Trong trận đầu tiên của năm 2027, siêu sao 41 tuổi Cristiano Ronaldo đã bị xà ngang từ chối một bàn thắng và bỏ lỡ khá nhiều cơ hội, khiến Al Nassr thất bại 0-1 trước Al Hilal vào đêm 1-1 ở vòng 17 Giải vô địch Saudi Arabia (Saudi Pro Leagu",
-      "url": "https://tuoitre.vn/ronaldo-den-ngay-dau-nam-al-nassr-that-bai-truoc-kinh-dich-10027010207225316.htm",
-      "pubDate": "02/01/2027 09:59",
-      "timestamp": 1798858773361,
-      "isLive": true
-    },
-    {
-      "id": "gh-tuoitre-all-6-1798858773361",
-      "source": "tuoitre",
-      "category": "all",
-      "title": "Xe lạ xuất hiện ở Việt Nam, đến từ hãng xe từng quen mặt",
-      "summary": "KGM Musso Grand xuất hiện tại Việt Nam với ít nhất hai cấu hình khác nhau, dù thương hiệu ô tô Hàn Quốc này hiện chưa có nhà phân phối chính thức trong nước.",
-      "url": "https://tuoitre.vn/xe-la-xuat-hien-o-viet-nam-den-tu-hang-xe-tung-quen-mat-100270102020224986.htm",
-      "pubDate": "02/01/2027 09:59",
-      "timestamp": 1798858773361,
-      "isLive": true
-    },
-    {
-      "id": "gh-tuoitre-all-7-1798858773361",
-      "source": "tuoitre",
-      "category": "all",
-      "title": "Vua tiếng Việt tập đầu năm 2027: Kỹ sư người Việt sống tại Canada thắng áp đảo",
-      "summary": "Sống và làm việc tại Canada, anh Hoàng Song Bách tham gia số đầu tiên năm 2027 của Vua tiếng Việt. Anh vượt qua ba người chơi để vào vòng cuối, sau đó dừng lại ở câu hỏi có đáp án 'thoạt'.",
-      "url": "https://tuoitre.vn/vua-tieng-viet-tap-dau-nam-2027-ky-su-nguoi-viet-song-tai-canada-thang-ap-dao-100270102005116382.htm",
-      "pubDate": "02/01/2027 09:59",
-      "timestamp": 1798858773361,
-      "isLive": true
-    },
-    {
-      "id": "gh-tuoitre-all-0-1798858773360",
+      "id": "gh-tuoitre-all-0-1798861398427",
       "source": "tuoitre",
       "category": "all",
       "title": "Tìm thấy thi thể một du khách TP.HCM bị sóng cuốn ở biển Kê Gà",
       "summary": "Sáng 2-1, các lực lượng chức năng đã tìm thấy một thi thể du khách ở TP.HCM bị sóng cuốn trôi tại vùng biển Kê Gà, xã Tân Thành, tỉnh Lâm Đồng.",
       "url": "https://tuoitre.vn/tim-thay-thi-the-mot-du-khach-tphcm-bi-song-cuon-o-bien-ke-ga-100270102083442843.htm",
-      "pubDate": "02/01/2027 09:59",
-      "timestamp": 1798858773360,
+      "pubDate": "02/01/2027 10:43",
+      "timestamp": 1798861398427,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-all-1-1798858773360",
+      "id": "gh-tuoitre-all-1-1798861398427",
       "source": "tuoitre",
       "category": "all",
       "title": "Phường Ba Đình - nơi giữ hồn lịch sử ngàn năm",
       "summary": "Phường Ba Đình chưa đầy 3km² nhưng chứa đựng ký ức ngàn năm lịch sử, từ Hoàng thành Thăng Long đến nơi Bác Hồ đọc Tuyên ngôn độc lập. Ngày nay, Ba Đình vẫn là trung tâm chính trị đặc biệt quan trọng của đất nước.",
       "url": "https://tuoitre.vn/phuong-ba-dinh-noi-giu-hon-lich-su-ngan-nam-100261229160152554.htm",
-      "pubDate": "02/01/2027 09:59",
-      "timestamp": 1798858773360,
+      "pubDate": "02/01/2027 10:43",
+      "timestamp": 1798861398427,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-all-2-1798858773360",
+      "id": "gh-tuoitre-all-2-1798861398427",
       "source": "tuoitre",
       "category": "all",
       "title": "Tháng 12-2026 là tháng 12 nóng nhất 40 năm qua ở TP.HCM, Đồng Nai",
       "summary": "Với số ngày nắng nóng hơn 15 ngày ghi nhận tại TP.HCM và Đồng Nai, tháng 12-2026 là tháng 12 nóng nhất ghi nhận được trong 40 năm qua tại những nơi này.",
       "url": "https://tuoitre.vn/thang-12-2026-la-thang-12-nong-nhat-40-nam-qua-o-tphcm-dong-nai-100270102072700503.htm",
-      "pubDate": "02/01/2027 09:59",
-      "timestamp": 1798858773360,
+      "pubDate": "02/01/2027 10:43",
+      "timestamp": 1798861398427,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-all-3-1798858773360",
+      "id": "gh-tuoitre-all-3-1798861398427",
       "source": "tuoitre",
       "category": "all",
       "title": "Tiền đạo Brazil 24 tuổi qua đời vì chấn thương đầu trong buổi tập",
       "summary": "Chân sút 24 tuổi người Brazil Arthur Sales đang chơi cho đội bóng hàng đầu châu Phi Mamelodi Sunset đã qua đời vào ngày 1-1, sau khi bị chấn thương đầu nghiêm trọng trong buổi tập trước đó.",
       "url": "https://tuoitre.vn/tien-dao-brazil-24-tuoi-qua-doi-vi-chan-thuong-dau-trong-buoi-tap-100270102063744784.htm",
-      "pubDate": "02/01/2027 09:59",
-      "timestamp": 1798858773360,
+      "pubDate": "02/01/2027 10:43",
+      "timestamp": 1798861398427,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-all-4-1798858773360",
+      "id": "gh-tuoitre-all-4-1798861398427",
       "source": "tuoitre",
       "category": "all",
       "title": "Ca sĩ Nguyễn Phi Hùng đóng vai vua Quang Trung, tái hiện lễ đăng quang tại núi Bân",
       "summary": "Ca sĩ Nguyễn Phi Hùng vào vai vua Quang Trung dưới chân núi Bân (TP Huế), tái hiện thời khắc Nguyễn Huệ lên ngôi và xuất binh đại phá quân Thanh 238 năm trước.",
       "url": "https://tuoitre.vn/ca-si-nguyen-phi-hung-dong-vai-vua-quang-trung-tai-hien-le-dang-quang-tai-nui-ban-100270101222413039.htm",
-      "pubDate": "02/01/2027 09:59",
-      "timestamp": 1798858773360,
+      "pubDate": "02/01/2027 10:43",
+      "timestamp": 1798861398427,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-edu-0-1798858771364",
+      "id": "gh-tuoitre-all-5-1798861398427",
       "source": "tuoitre",
-      "category": "edu",
-      "title": "Gian lận thi cử: Cá nhân có thể bị phạt đến 50 triệu đồng, tổ chức bị phạt đến 100 triệu đồng",
-      "summary": "Nghị định 466 quy định phạt đến 50 triệu đồng với cá nhân sửa bài thi, đánh tráo bài thi, số phách hoặc điểm thi; tổ chức vi phạm cùng hành vi bị phạt đến 100 triệu đồng.",
-      "url": "https://tuoitre.vn/gian-lan-thi-cu-ca-nhan-co-the-bi-phat-den-50-trieu-dong-to-chuc-bi-phat-den-100-trieu-dong-100270101194100189.htm",
-      "pubDate": "02/01/2027 09:59",
-      "timestamp": 1798858771364,
+      "category": "all",
+      "title": "Ronaldo 'đen' ngày đầu năm, Al Nassr thất bại trước kình địch",
+      "summary": "Trong trận đầu tiên của năm 2027, siêu sao 41 tuổi Cristiano Ronaldo đã bị xà ngang từ chối một bàn thắng và bỏ lỡ khá nhiều cơ hội, khiến Al Nassr thất bại 0-1 trước Al Hilal vào đêm 1-1 ở vòng 17 Giải vô địch Saudi Arabia (Saudi Pro Leagu",
+      "url": "https://tuoitre.vn/ronaldo-den-ngay-dau-nam-al-nassr-that-bai-truoc-kinh-dich-10027010207225316.htm",
+      "pubDate": "02/01/2027 10:43",
+      "timestamp": 1798861398427,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-edu-1-1798858771364",
+      "id": "gh-tuoitre-all-6-1798861398427",
       "source": "tuoitre",
-      "category": "edu",
-      "title": "Từ 15-2, dạy thêm sai quy định bị phạt đến 10 triệu đồng, xúc phạm nhà giáo phạt đến 20 triệu đồng",
-      "summary": "Nghị định 466 quy định phạt đến 10 triệu đồng với một số hành vi vi phạm về dạy thêm, đến 20 triệu đồng với hành vi xúc phạm, xâm phạm thân thể nhà giáo.",
-      "url": "https://tuoitre.vn/tu-15-2-day-them-sai-quy-dinh-bi-phat-den-10-trieu-dong-xuc-pham-nha-giao-phat-den-20-trieu-dong-100270101183559387.htm",
-      "pubDate": "02/01/2027 09:59",
-      "timestamp": 1798858771364,
+      "category": "all",
+      "title": "Xe lạ xuất hiện ở Việt Nam, đến từ hãng xe từng quen mặt",
+      "summary": "KGM Musso Grand xuất hiện tại Việt Nam với ít nhất hai cấu hình khác nhau, dù thương hiệu ô tô Hàn Quốc này hiện chưa có nhà phân phối chính thức trong nước.",
+      "url": "https://tuoitre.vn/xe-la-xuat-hien-o-viet-nam-den-tu-hang-xe-tung-quen-mat-100270102020224986.htm",
+      "pubDate": "02/01/2027 10:43",
+      "timestamp": 1798861398427,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-edu-2-1798858771364",
+      "id": "gh-tuoitre-all-7-1798861398427",
       "source": "tuoitre",
-      "category": "edu",
-      "title": "Bộ KH-CN mời chuyên gia AI Việt Nam toàn cầu đăng ký giảng dạy, hướng dẫn nghiên cứu sinh",
-      "summary": "Bộ Khoa học và Công nghệ mời chuyên gia AI Việt Nam trong và ngoài nước tham gia giảng dạy, hướng dẫn nghiên cứu sinh, đề xuất nhiệm vụ nghiên cứu. Hạn đăng ký đợt 1 là 14-3.",
-      "url": "https://tuoitre.vn/bo-kh-cn-moi-chuyen-gia-ai-viet-nam-toan-cau-dang-ky-giang-day-huong-dan-nghien-cuu-sinh-100270101170807899.htm",
-      "pubDate": "02/01/2027 09:59",
-      "timestamp": 1798858771364,
+      "category": "all",
+      "title": "Vua tiếng Việt tập đầu năm 2027: Kỹ sư người Việt sống tại Canada thắng áp đảo",
+      "summary": "Sống và làm việc tại Canada, anh Hoàng Song Bách tham gia số đầu tiên năm 2027 của Vua tiếng Việt. Anh vượt qua ba người chơi để vào vòng cuối, sau đó dừng lại ở câu hỏi có đáp án 'thoạt'.",
+      "url": "https://tuoitre.vn/vua-tieng-viet-tap-dau-nam-2027-ky-su-nguoi-viet-song-tai-canada-thang-ap-dao-100270102005116382.htm",
+      "pubDate": "02/01/2027 10:43",
+      "timestamp": 1798861398427,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-edu-3-1798858771364",
-      "source": "tuoitre",
-      "category": "edu",
-      "title": "Học sinh trường vùng ven TP.HCM lần đầu có dự án thi khoa học kỹ thuật cấp quốc gia",
-      "summary": "Thầy Lê Phú Hải - hiệu trưởng Trường THPT Đa Phước, xã Hưng Long, TP.HCM: 'Tôi thật sự rất vui vì trường ở vùng sâu vùng xa nhưng các em đạt được kết quả như vậy. Đây là lần đầu tiên trường vào vòng quốc gia trong 12 dự án này'",
-      "url": "https://tuoitre.vn/hoc-sinh-truong-vung-ven-tphcm-lan-dau-co-du-an-thi-khoa-hoc-ky-thuat-cap-quoc-gia-100270101085357443.htm",
-      "pubDate": "02/01/2027 09:59",
-      "timestamp": 1798858771364,
-      "isLive": true
-    },
-    {
-      "id": "gh-tuoitre-edu-4-1798858771364",
-      "source": "tuoitre",
-      "category": "edu",
-      "title": "Nhà giáo nhân dân Châu Văn Tạo: 42 năm vun đắp tình yêu khoa học",
-      "summary": "Sau 42 năm gắn bó với ngành giáo dục, GS.TS Châu Văn Tạo, nguyên Phó hiệu trưởng Trường đại học Khoa học tự nhiên, được phong tặng danh hiệu Nhà giáo nhân dân, trở thành nhà giáo duy nhất của Đại học Quốc gia TP.HCM nhận danh hiệu này trong",
-      "url": "https://tuoitre.vn/nha-giao-nhan-dan-chau-van-tao-42-nam-vun-dap-tinh-yeu-khoa-hoc-100270101121246454.htm",
-      "pubDate": "02/01/2027 09:59",
-      "timestamp": 1798858771364,
-      "isLive": true
-    },
-    {
-      "id": "gh-tuoitre-edu-5-1798858771364",
-      "source": "tuoitre",
-      "category": "edu",
-      "title": "TP.HCM: 767 giáo viên 'rớt oan' vì lỗi của đơn vị, Sở Giáo dục xin bổ sung chỉ tiêu",
-      "summary": "767 giáo viên tại TP.HCM đã không trúng tuyển do bộ phận phụ trách ở cơ sở sơ sót không đăng ký chỉ tiêu.",
-      "url": "https://tuoitre.vn/tphcm-767-giao-vien-rot-oan-vi-loi-cua-don-vi-so-giao-duc-xin-bo-sung-chi-tieu-100270101130818749.htm",
-      "pubDate": "02/01/2027 09:59",
-      "timestamp": 1798858771364,
-      "isLive": true
-    },
-    {
-      "id": "gh-tuoitre-edu-6-1798858771364",
+      "id": "gh-tuoitre-edu-6-1798861396717",
       "source": "tuoitre",
       "category": "edu",
       "title": "10 dấu ấn nổi bật của ngành giáo dục và đào tạo TP.HCM năm 2026",
       "summary": "Ngày 1-1, Sở Giáo dục và Đào tạo TP.HCM đã công bố 10 dấu ấn nổi bật của ngành giáo dục và đào tạo TP.HCM năm 2026.",
       "url": "https://tuoitre.vn/10-dau-an-noi-bat-cua-nganh-giao-duc-va-dao-tao-tphcm-nam-2026-100270101111239102.htm",
-      "pubDate": "02/01/2027 09:59",
-      "timestamp": 1798858771364,
+      "pubDate": "02/01/2027 10:43",
+      "timestamp": 1798861396717,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-edu-7-1798858771364",
+      "id": "gh-tuoitre-edu-7-1798861396717",
       "source": "tuoitre",
       "category": "edu",
       "title": "Trường đại học Ngân hàng TP.HCM giảm còn 4 phương thức tuyển sinh, trở lại xét học bạ",
       "summary": "Năm 2027, Trường đại học Ngân hàng TP.HCM dự kiến giảm từ 5 xuống 4 phương thức tuyển sinh, trong đó xét tuyển tổng hợp được thay bằng phương thức xét học bạ THPT.",
       "url": "https://tuoitre.vn/truong-dai-hoc-ngan-hang-tphcm-giam-con-4-phuong-thuc-tuyen-sinh-tro-lai-xet-hoc-ba-100270101110054104.htm",
-      "pubDate": "02/01/2027 09:59",
-      "timestamp": 1798858771364,
+      "pubDate": "02/01/2027 10:43",
+      "timestamp": 1798861396717,
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-all-0-1798857720000",
+      "id": "gh-tuoitre-edu-0-1798861396716",
+      "source": "tuoitre",
+      "category": "edu",
+      "title": "Gian lận thi cử: Cá nhân có thể bị phạt đến 50 triệu đồng, tổ chức bị phạt đến 100 triệu đồng",
+      "summary": "Nghị định 466 quy định phạt đến 50 triệu đồng với cá nhân sửa bài thi, đánh tráo bài thi, số phách hoặc điểm thi; tổ chức vi phạm cùng hành vi bị phạt đến 100 triệu đồng.",
+      "url": "https://tuoitre.vn/gian-lan-thi-cu-ca-nhan-co-the-bi-phat-den-50-trieu-dong-to-chuc-bi-phat-den-100-trieu-dong-100270101194100189.htm",
+      "pubDate": "02/01/2027 10:43",
+      "timestamp": 1798861396716,
+      "isLive": true
+    },
+    {
+      "id": "gh-tuoitre-edu-1-1798861396716",
+      "source": "tuoitre",
+      "category": "edu",
+      "title": "Từ 15-2, dạy thêm sai quy định bị phạt đến 10 triệu đồng, xúc phạm nhà giáo phạt đến 20 triệu đồng",
+      "summary": "Nghị định 466 quy định phạt đến 10 triệu đồng với một số hành vi vi phạm về dạy thêm, đến 20 triệu đồng với hành vi xúc phạm, xâm phạm thân thể nhà giáo.",
+      "url": "https://tuoitre.vn/tu-15-2-day-them-sai-quy-dinh-bi-phat-den-10-trieu-dong-xuc-pham-nha-giao-phat-den-20-trieu-dong-100270101183559387.htm",
+      "pubDate": "02/01/2027 10:43",
+      "timestamp": 1798861396716,
+      "isLive": true
+    },
+    {
+      "id": "gh-tuoitre-edu-2-1798861396716",
+      "source": "tuoitre",
+      "category": "edu",
+      "title": "Bộ KH-CN mời chuyên gia AI Việt Nam toàn cầu đăng ký giảng dạy, hướng dẫn nghiên cứu sinh",
+      "summary": "Bộ Khoa học và Công nghệ mời chuyên gia AI Việt Nam trong và ngoài nước tham gia giảng dạy, hướng dẫn nghiên cứu sinh, đề xuất nhiệm vụ nghiên cứu. Hạn đăng ký đợt 1 là 14-3.",
+      "url": "https://tuoitre.vn/bo-kh-cn-moi-chuyen-gia-ai-viet-nam-toan-cau-dang-ky-giang-day-huong-dan-nghien-cuu-sinh-100270101170807899.htm",
+      "pubDate": "02/01/2027 10:43",
+      "timestamp": 1798861396716,
+      "isLive": true
+    },
+    {
+      "id": "gh-tuoitre-edu-3-1798861396716",
+      "source": "tuoitre",
+      "category": "edu",
+      "title": "Học sinh trường vùng ven TP.HCM lần đầu có dự án thi khoa học kỹ thuật cấp quốc gia",
+      "summary": "Thầy Lê Phú Hải - hiệu trưởng Trường THPT Đa Phước, xã Hưng Long, TP.HCM: 'Tôi thật sự rất vui vì trường ở vùng sâu vùng xa nhưng các em đạt được kết quả như vậy. Đây là lần đầu tiên trường vào vòng quốc gia trong 12 dự án này'",
+      "url": "https://tuoitre.vn/hoc-sinh-truong-vung-ven-tphcm-lan-dau-co-du-an-thi-khoa-hoc-ky-thuat-cap-quoc-gia-100270101085357443.htm",
+      "pubDate": "02/01/2027 10:43",
+      "timestamp": 1798861396716,
+      "isLive": true
+    },
+    {
+      "id": "gh-tuoitre-edu-4-1798861396716",
+      "source": "tuoitre",
+      "category": "edu",
+      "title": "Nhà giáo nhân dân Châu Văn Tạo: 42 năm vun đắp tình yêu khoa học",
+      "summary": "Sau 42 năm gắn bó với ngành giáo dục, GS.TS Châu Văn Tạo, nguyên Phó hiệu trưởng Trường đại học Khoa học tự nhiên, được phong tặng danh hiệu Nhà giáo nhân dân, trở thành nhà giáo duy nhất của Đại học Quốc gia TP.HCM nhận danh hiệu này trong",
+      "url": "https://tuoitre.vn/nha-giao-nhan-dan-chau-van-tao-42-nam-vun-dap-tinh-yeu-khoa-hoc-100270101121246454.htm",
+      "pubDate": "02/01/2027 10:43",
+      "timestamp": 1798861396716,
+      "isLive": true
+    },
+    {
+      "id": "gh-tuoitre-edu-5-1798861396716",
+      "source": "tuoitre",
+      "category": "edu",
+      "title": "TP.HCM: 767 giáo viên 'rớt oan' vì lỗi của đơn vị, Sở Giáo dục xin bổ sung chỉ tiêu",
+      "summary": "767 giáo viên tại TP.HCM đã không trúng tuyển do bộ phận phụ trách ở cơ sở sơ sót không đăng ký chỉ tiêu.",
+      "url": "https://tuoitre.vn/tphcm-767-giao-vien-rot-oan-vi-loi-cua-don-vi-so-giao-duc-xin-bo-sung-chi-tieu-100270101130818749.htm",
+      "pubDate": "02/01/2027 10:43",
+      "timestamp": 1798861396716,
+      "isLive": true
+    },
+    {
+      "id": "gh-thanhnien-all-0-1798861260000",
+      "source": "thanhnien",
+      "category": "all",
+      "title": "Mẹ đơn thân tìm bến đỗ bên chồng kém 12 tuổi, tiết lộ hôn nhân hiện tại",
+      "summary": "Hành trình tìm kiếm hạnh phúc mới của mẹ đơn thân sau đổ vỡ được kể lại trong 'Mảnh ghép hoàn hảo', khiến MC Đại Nghĩa không khỏi ngưỡng mộ.",
+      "url": "https://thanhnien.vn/me-don-than-tim-ben-do-ben-chong-kem-12-tuoi-tiet-lo-hon-nhan-hien-tai-185270102102519051.htm",
+      "pubDate": "02/01/2027 10:41",
+      "timestamp": 1798861260000,
+      "isLive": true
+    },
+    {
+      "id": "gh-thanhnien-all-1-1798860960000",
+      "source": "thanhnien",
+      "category": "all",
+      "title": "Sức sống của hoạt hình thủ công thời AI",
+      "summary": "Trong khi công nghệ đang đẩy nhanh quá trình sản xuất hình ảnh, những bộ phim được thực hiện bằng các mô hình thủ công, với mỗi nhân vật được dịch chuyển từng chút một trước ống kính, vẫn có chỗ đứng riêng trong ngành điện ảnh.",
+      "url": "https://thanhnien.vn/suc-song-cua-hoat-hinh-thu-cong-thoi-ai-185270102092254217.htm",
+      "pubDate": "02/01/2027 10:36",
+      "timestamp": 1798860960000,
+      "isLive": true
+    },
+    {
+      "id": "gh-thanhnien-all-2-1798860900000",
+      "source": "thanhnien",
+      "category": "all",
+      "title": "Tỉ phú Phạm Nhật Vượng trở thành người giàu nhất Đông Nam Á",
+      "summary": "Chủ tịch Tập đoàn Vingroup Phạm Nhật Vượng trở thành người giàu nhất Đông Nam Á khi bước sang năm mới 2027.",
+      "url": "https://thanhnien.vn/ti-phu-pham-nhat-vuong-tro-thanh-nguoi-giau-nhat-dong-nam-a-185270102102808427.htm",
+      "pubDate": "02/01/2027 10:35",
+      "timestamp": 1798860900000,
+      "isLive": true
+    },
+    {
+      "id": "gh-thanhnien-all-3-1798860660000",
+      "source": "thanhnien",
+      "category": "all",
+      "title": "4 phút tập thể dục mỗi ngày giúp hạ đường huyết",
+      "summary": "Nghiên cứu gần đây cho thấy mỗi ngày tham gia 4 đợt tập luyện cường độ cao, mỗi đợt kéo dài 1 phút có thể giúp kiểm soát đường huyết ở những người mắc bệnh tiểu đường loại 2.",
+      "url": "https://thanhnien.vn/4-phut-tap-the-duc-moi-ngay-giup-ha-duong-huyet-185270101130303947.htm",
+      "pubDate": "02/01/2027 10:31",
+      "timestamp": 1798860660000,
+      "isLive": true
+    },
+    {
+      "id": "gh-thanhnien-edu-0-1798859580000",
+      "source": "thanhnien",
+      "category": "edu",
+      "title": "Ép học sinh học thêm sẽ bị phạt tới 30 triệu đồng",
+      "summary": "Theo quy định mới về xử phạt hành chính trong giáo dục, hành vi hành vi ép buộc học sinh học thêm dưới bất kỳ hình thức nào bị phạt từ 25 - 30 triệu đồng.",
+      "url": "https://thanhnien.vn/ep-hoc-sinh-hoc-them-se-bi-phat-toi-30-trieu-dong-185270102095414729.htm",
+      "pubDate": "02/01/2027 10:13",
+      "timestamp": 1798859580000,
+      "isLive": true
+    },
+    {
+      "id": "gh-thanhnien-all-5-1798857720000",
       "source": "thanhnien",
       "category": "all",
       "title": "Lỡ hẹn trên chấm 11 m mùa 4, COFER quyết săn vé VCK TNSV THACO CUP 2027",
@@ -190,7 +245,7 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-all-1-1798857660000",
+      "id": "gh-thanhnien-all-6-1798857660000",
       "source": "thanhnien",
       "category": "all",
       "title": "Nghị sĩ Mỹ đòi luận tội ông Trump sau đợt tấn công Iran, Nhà Trắng phản pháo",
@@ -201,7 +256,7 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-all-2-1798857540000",
+      "id": "gh-thanhnien-all-7-1798857540000",
       "source": "thanhnien",
       "category": "all",
       "title": "Đạp xe hay chạy bộ tốt hơn cho sức khỏe?",
@@ -212,18 +267,7 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-all-3-1798857480000",
-      "source": "thanhnien",
-      "category": "all",
-      "title": "Cây chanh khổng lồ ở Hưng Yên, khách trả 65 triệu đồng chủ vẫn lắc đầu",
-      "summary": "Cây chanh tứ quý ghép trên gốc bưởi cổ thụ khoảng 90 năm tuổi, cao 5 m, nặng 6 tấn ở Hưng Yên đang gây chú ý trên thị trường cây cảnh tết. Hiện, đã có khách trả 65 triệu đồng nhưng chủ vườn vẫn chưa đồng ý bán.",
-      "url": "https://thanhnien.vn/cay-chanh-khong-lo-o-hung-yen-khach-tra-65-trieu-dong-chu-van-lac-dau-185270102082718774.htm",
-      "pubDate": "02/01/2027 09:38",
-      "timestamp": 1798857480000,
-      "isLive": true
-    },
-    {
-      "id": "gh-thanhnien-edu-0-1798857180000",
+      "id": "gh-thanhnien-edu-1-1798857180000",
       "source": "thanhnien",
       "category": "edu",
       "title": "Tuyển sinh 2027: Một trường đại học công lập bắt đầu nhận hồ sơ từ 4.1",
@@ -234,40 +278,7 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-all-5-1798856880000",
-      "source": "thanhnien",
-      "category": "all",
-      "title": "M.U chuyển nhượng 'tấp nập' ngay ngày đầu năm, HLV Pochettino sắp mua ai?",
-      "summary": "M.U hoạt động mạnh ngay khi kỳ chuyển nhượng mùa đông vừa mở cửa ngày 1.1. 'Quỷ đỏ' thành Manchester có thể bán Amad Diallo, trong khi HLV Pochettino xác định mục tiêu, đội bóng phải đưa về tân binh chất lượng.",
-      "url": "https://thanhnien.vn/mu-chuyen-nhuong-tap-nap-ngay-ngay-dau-nam-hlv-pochettino-sap-mua-ai-185270102085628293.htm",
-      "pubDate": "02/01/2027 09:28",
-      "timestamp": 1798856880000,
-      "isLive": true
-    },
-    {
-      "id": "gh-thanhnien-all-6-1798856820000",
-      "source": "thanhnien",
-      "category": "all",
-      "title": "'Xóm nhà giàu' trăm năm ở miền Tây: Vàng son và dột nát",
-      "summary": "Giữa vườn chuối, vườn dừa ở xã Thuận Mỹ (Tây Ninh), có những mái ngói âm dương trầm mặc trên những ngôi nhà đã đứng đó thế hơn một thế kỷ. Người dân gọi nơi đây là 'xóm nhà giàu' Thanh Phú Long.",
-      "url": "https://thanhnien.vn/xom-nha-giau-tram-nam-o-mien-tay-vang-son-va-dot-nat-185270101110555441.htm",
-      "pubDate": "02/01/2027 09:27",
-      "timestamp": 1798856820000,
-      "isLive": true
-    },
-    {
-      "id": "gh-thanhnien-all-7-1798856460000",
-      "source": "thanhnien",
-      "category": "all",
-      "title": "Giá vàng hôm nay 2.1.2027: Bật tăng gần nửa triệu đồng",
-      "summary": "Giá vàng trong nước bật tăng dù thế giới đứng yên khi vẫn trong kỳ nghỉ lễ năm mới 2027.",
-      "url": "https://thanhnien.vn/gia-vang-hom-nay-212027-bat-tang-gan-nua-trieu-dong-18527010209142833.htm",
-      "pubDate": "02/01/2027 09:21",
-      "timestamp": 1798856460000,
-      "isLive": true
-    },
-    {
-      "id": "gh-thanhnien-edu-1-1798856100000",
+      "id": "gh-thanhnien-edu-2-1798856100000",
       "source": "thanhnien",
       "category": "edu",
       "title": "Tương lai mới của Phong mồ côi đang học tại ĐH Oxford",
@@ -278,7 +289,7 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-edu-2-1798855560000",
+      "id": "gh-thanhnien-edu-3-1798855560000",
       "source": "thanhnien",
       "category": "edu",
       "title": "Chỉ tiêu, phương thức xét tuyển Trường ĐH Sài Gòn năm 2027",
@@ -289,7 +300,7 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-edu-3-1798800840000",
+      "id": "gh-thanhnien-edu-4-1798800840000",
       "source": "thanhnien",
       "category": "edu",
       "title": "767 giáo viên TP.HCM đủ chuẩn nhưng trượt thăng hạng, Sở GD-ĐT đề xuất gì?",
@@ -300,7 +311,7 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-edu-4-1798798260000",
+      "id": "gh-thanhnien-edu-5-1798798260000",
       "source": "thanhnien",
       "category": "edu",
       "title": "Từ 15.2, trường không được thu hộ chi hộ tiền ăn bán trú nếu mua suất ăn",
@@ -311,7 +322,18 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-edu-5-1798784160000",
+      "id": "gh-cand-all-7-1798792882000",
+      "source": "cand",
+      "category": "all",
+      "title": "Khởi tố, bắt tạm giam đối tượng tung tin lây nhiễm HIV để câu like",
+      "summary": "Khởi tố, bắt tạm giam đối tượng tung tin lây nhiễm HIV để câu like Báo Công an nhân dân",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNWM3eTVmbVpsak1Zalg1NmxFNXBNUmZaVGU2TXpjRGVqMVMyaFZnd2EyaG5oRjNLVlBlQzJ0aEpxblYyeEdCNGg3emVEXzNSN1Frbm5UNGt5djd6UlAwRS1NT2V2VnpXbDJVN25ydEJfS3JrUjJOR0xWb3BhUDNkdmR1Nkt2RkdnandXaTJiYlh2S2c4VzFBNzlkRXRIUQ?oc=5",
+      "pubDate": "01/01/2027 15:41",
+      "timestamp": 1798792882000,
+      "isLive": true
+    },
+    {
+      "id": "gh-thanhnien-edu-6-1798784160000",
       "source": "thanhnien",
       "category": "edu",
       "title": "Trường ĐH Ngân hàng TP.HCM công bố điều kiện xét tuyển học bạ năm 2027",
@@ -322,7 +344,7 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-edu-6-1798783080000",
+      "id": "gh-thanhnien-edu-7-1798783080000",
       "source": "thanhnien",
       "category": "edu",
       "title": "Tuyển sinh 2027: Trường ĐH FPT xét hơn 10.000 chỉ tiêu, IELTS 7.0 quy thành điểm 10",
@@ -333,18 +355,7 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-edu-7-1798782720000",
-      "source": "thanhnien",
-      "category": "edu",
-      "title": "Hà Nội điều chỉnh kết quả xét thăng hạng: 68 giáo viên trượt thành trúng",
-      "summary": "Sở Nội vụ TP.Hà Nội vừa điều chỉnh kết quả xét thăng hạng năm 2026 của 145 giáo viên: 68 người từ trượt thành trúng tuyển, 77 người từ trúng tuyển thành trượt.",
-      "url": "https://thanhnien.vn/ha-noi-dieu-chinh-ket-qua-xet-thang-hang-68-giao-vien-truot-thanh-trung-185270101112408417.htm",
-      "pubDate": "01/01/2027 12:52",
-      "timestamp": 1798782720000,
-      "isLive": true
-    },
-    {
-      "id": "gh-cand-all-6-1798765978000",
+      "id": "gh-cand-all-5-1798765978000",
       "source": "cand",
       "category": "all",
       "title": "Khởi tố 9 đối tượng liên quan đến đường dây đánh bạc hơn 1.000 tỷ đồng",
@@ -355,7 +366,7 @@
       "isLive": true
     },
     {
-      "id": "gh-cand-edu-0-1798715523000",
+      "id": "gh-cand-edu-1-1798715523000",
       "source": "cand",
       "category": "edu",
       "title": "Thành lập Trường Văn hóa CAND XI tại Vĩnh Long",
@@ -366,7 +377,7 @@
       "isLive": true
     },
     {
-      "id": "gh-cand-edu-3-1798636368000",
+      "id": "gh-cand-edu-4-1798636368000",
       "source": "cand",
       "category": "edu",
       "title": "Phát huy vai trò của tuổi trẻ trong thực hiện hai Nghị quyết chiến lược của Đảng",
@@ -385,17 +396,6 @@
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNejBDMkFQVVZhU2haRDBOdG8tdXpOcGl3VWFCMDlOWGZVTmpWQkxnTDJRRWx0Mk5QbUIzOGQxY0hUYTdXYnp6VWtoaGVCVjN3ZkpVcEhWbEx5amYwaXY2R3l6dnRVZzl0T3NPTVdqXzJQN1lrV3hpYnIwMTV1b1JxTmF5Y2EyQVJQX3FHNnhYMA?oc=5",
       "pubDate": "30/12/2026 10:38",
       "timestamp": 1798601923000,
-      "isLive": true
-    },
-    {
-      "id": "gh-cand-edu-1-1798560162000",
-      "source": "cand",
-      "category": "edu",
-      "title": "Sẻ chia xúc động của Công an xã “đốn tim” khán giả truyền hình",
-      "summary": "Sẻ chia xúc động của Công an xã “đốn tim” khán giả truyền hình Báo Công an nhân dân",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQldxVUtSeERQMEoxeHFhV3BuT1diWURueHoxenl4Q2ItWTBSSVVuOFdobEE2VGtqaFZWZ2JZa3dJWXh6V0h1VnlFOC1ZRGhCOFF2X2F5cGJ2QU83R2oxRW55MFFCcXVaQUE2VW5OY3Y0OGpxQXBmV1MyR2NjQy1iZW80YWFNNGlWQkhvZTdEa2JSVUNLQVpF?oc=5",
-      "pubDate": "29/12/2026 23:02",
-      "timestamp": 1798560162000,
       "isLive": true
     }
   ]
