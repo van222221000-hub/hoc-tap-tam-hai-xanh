@@ -1,185 +1,196 @@
 {
-  "updatedAt": "17:53:00 — 02/01/2027",
-  "updatedTimestamp": 1798887180220,
+  "updatedAt": "18:23:02 — 02/01/2027",
+  "updatedTimestamp": 1798888982331,
   "articles": [
     {
-      "id": "gh-tuoitre-all-6-1798887179403",
-      "source": "tuoitre",
-      "category": "all",
-      "title": "Đồng bằng sông Cửu Long cần tích trữ nước, xuống giống sớm",
-      "summary": "Ranh mặn 4g/l dự báo lấn sâu 50-60km tại các cửa sông ở vùng giữa Đồng bằng sông Cửu Long vào kỳ triều cường cuối tháng. Nếu xuất hiện thêm những yếu tố bất lợi từ thượng nguồn và gió chướng, ranh mặn có thể lên đến 65km.",
-      "url": "https://tuoitre.vn/dong-bang-song-cuu-long-can-tich-tru-nuoc-xuong-giong-som-100270102150923557.htm",
-      "pubDate": "02/01/2027 17:52",
-      "timestamp": 1798887179403,
-      "isLive": true
-    },
-    {
-      "id": "gh-tuoitre-all-7-1798887179403",
-      "source": "tuoitre",
-      "category": "all",
-      "title": "Làm rõ thông tin ô tô bị ném đá và chai bia khi chạy trên cao tốc Cần Thơ - Cà Mau",
-      "summary": "Một số ô tô chạy trên cao tốc Cần Thơ - Cà Mau qua khu vực xã Vĩnh Thuận Đông (tỉnh Hậu Giang cũ, nay là TP Cần Thơ) bị trúng đá, chai bia khiến vỡ kính, trầy xước, một tài xế bị thương.",
-      "url": "https://tuoitre.vn/lam-ro-thong-tin-o-to-bi-nem-da-va-chai-bia-khi-chay-tren-cao-toc-can-tho-ca-mau-100270102121128946.htm",
-      "pubDate": "02/01/2027 17:52",
-      "timestamp": 1798887179403,
-      "isLive": true
-    },
-    {
-      "id": "gh-tuoitre-all-0-1798887179402",
+      "id": "gh-tuoitre-all-0-1798888981529",
       "source": "tuoitre",
       "category": "all",
       "title": "Kép cải lương Trọng Nhân lại tiếp tục hát Lương Sơn Bá trong Gánh hát về khuya",
       "summary": "Vở kịch Gánh hát về khuya ngày 3-1 tại Sân khấu Thế Giới Trẻ sẽ có sự góp mặt đặc biệt của anh kép cải lương trẻ Trọng Nhân.",
       "url": "https://tuoitre.vn/kep-cai-luong-trong-nhan-lai-tiep-tuc-hat-luong-son-ba-trong-ganh-hat-ve-khuya-100270102165517896.htm",
-      "pubDate": "02/01/2027 17:52",
-      "timestamp": 1798887179402,
+      "pubDate": "02/01/2027 18:23",
+      "timestamp": 1798888981529,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-all-1-1798887179402",
+      "id": "gh-tuoitre-all-1-1798888981529",
       "source": "tuoitre",
       "category": "all",
       "title": "Viện kiểm sát nhân dân tối cao nói gì về đề xuất xét xử trực tuyến cả những vụ án hàng trăm bị cáo?",
       "summary": "Bộ luật Tố tụng hình sự mới không còn đặt ra điều kiện vụ án phải có tính chất đơn giản mới được xét xử trực tuyến. Từ ngày 1/3/2027, những vụ án phức tạp, quy mô lớn, đông bị cáo cũng có thể được xét xử theo hình thức này, nếu không thuộc ",
       "url": "https://tuoitre.vn/vien-kiem-sat-nhan-dan-toi-cao-noi-gi-ve-de-xuat-xet-xu-truc-tuyen-ca-nhung-vu-an-hang-tram-bi-cao-100270102153203907.htm",
-      "pubDate": "02/01/2027 17:52",
-      "timestamp": 1798887179402,
+      "pubDate": "02/01/2027 18:23",
+      "timestamp": 1798888981529,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-all-2-1798887179402",
+      "id": "gh-tuoitre-all-2-1798888981529",
       "source": "tuoitre",
       "category": "all",
       "title": "Mỹ và Israel không kích Iran: Nhiều đường bay ở Trung Đông tê liệt",
       "summary": "Nhiều chuyến bay tại UAE, Saudi Arabia, Qatar và Jordan bị hoãn, hủy hoặc đổi hướng sau khi Mỹ và Israel nối lại không kích Iran, kéo theo các đợt tấn công đáp trả trong khu vực.",
       "url": "https://tuoitre.vn/my-va-israel-khong-kich-iran-nhieu-duong-bay-o-trung-dong-te-liet-100270102165611016.htm",
-      "pubDate": "02/01/2027 17:52",
-      "timestamp": 1798887179402,
+      "pubDate": "02/01/2027 18:23",
+      "timestamp": 1798888981529,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-all-3-1798887179402",
+      "id": "gh-tuoitre-all-3-1798888981529",
       "source": "tuoitre",
       "category": "all",
       "title": "Họa sĩ Nguyễn Văn Thiệu và những thanh nhã còn lại",
       "summary": "Di sản mà gia đình còn giữ được, dù chỉ vẻn vẹn 24 bức tranh - bao gồm cả những ký họa, phác thảo có thể mang ra giới thiệu với công chúng - cũng đủ cho thấy chân dung một họa sĩ Nguyễn Văn Thiệu của Cao đẳng Mỹ thuật Đông Dương.",
       "url": "https://tuoitre.vn/hoa-si-nguyen-van-thieu-va-nhung-thanh-nha-con-lai-100270102101409536.htm",
-      "pubDate": "02/01/2027 17:52",
-      "timestamp": 1798887179402,
+      "pubDate": "02/01/2027 18:23",
+      "timestamp": 1798888981529,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-all-4-1798887179402",
+      "id": "gh-tuoitre-all-4-1798888981529",
       "source": "tuoitre",
       "category": "all",
       "title": "Thanh niên TP.HCM xóa quảng cáo trái phép, làm đẹp phố phường chào năm mới",
       "summary": "Trong những ngày cuối năm 2026, đầu năm 2027, đoàn viên, thanh niên nhiều phường tại TP.HCM đồng loạt ra quân bóc gỡ, cạo xóa quảng cáo, rao vặt sai quy định.",
       "url": "https://tuoitre.vn/thanh-nien-tphcm-xoa-quang-cao-trai-phep-lam-dep-pho-phuong-chao-nam-moi-100270102161634368.htm",
-      "pubDate": "02/01/2027 17:52",
-      "timestamp": 1798887179402,
+      "pubDate": "02/01/2027 18:23",
+      "timestamp": 1798888981529,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-all-5-1798887179402",
+      "id": "gh-tuoitre-all-5-1798888981529",
       "source": "tuoitre",
       "category": "all",
       "title": "Bắt tạm giam bị can khai thác cát trái phép trên sông Thu Bồn",
       "summary": "Thực hiện hành vi khai thác cát trái phép tại khu vực bờ sông Thu Bồn ở Đà Nẵng, người đàn ông 32 tuổi bị bắt tạm giam.",
       "url": "https://tuoitre.vn/bat-tam-giam-bi-can-khai-thac-cat-trai-phep-tren-song-thu-bon-100270102162116471.htm",
-      "pubDate": "02/01/2027 17:52",
-      "timestamp": 1798887179402,
+      "pubDate": "02/01/2027 18:23",
+      "timestamp": 1798888981529,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-edu-0-1798887177126",
+      "id": "gh-tuoitre-all-6-1798888981529",
+      "source": "tuoitre",
+      "category": "all",
+      "title": "Đồng bằng sông Cửu Long cần tích trữ nước, xuống giống sớm",
+      "summary": "Ranh mặn 4g/l dự báo lấn sâu 50-60km tại các cửa sông ở vùng giữa Đồng bằng sông Cửu Long vào kỳ triều cường cuối tháng. Nếu xuất hiện thêm những yếu tố bất lợi từ thượng nguồn và gió chướng, ranh mặn có thể lên đến 65km.",
+      "url": "https://tuoitre.vn/dong-bang-song-cuu-long-can-tich-tru-nuoc-xuong-giong-som-100270102150923557.htm",
+      "pubDate": "02/01/2027 18:23",
+      "timestamp": 1798888981529,
+      "isLive": true
+    },
+    {
+      "id": "gh-tuoitre-all-7-1798888981529",
+      "source": "tuoitre",
+      "category": "all",
+      "title": "Làm rõ thông tin ô tô bị ném đá và chai bia khi chạy trên cao tốc Cần Thơ - Cà Mau",
+      "summary": "Một số ô tô chạy trên cao tốc Cần Thơ - Cà Mau qua khu vực xã Vĩnh Thuận Đông (tỉnh Hậu Giang cũ, nay là TP Cần Thơ) bị trúng đá, chai bia khiến vỡ kính, trầy xước, một tài xế bị thương.",
+      "url": "https://tuoitre.vn/lam-ro-thong-tin-o-to-bi-nem-da-va-chai-bia-khi-chay-tren-cao-toc-can-tho-ca-mau-100270102121128946.htm",
+      "pubDate": "02/01/2027 18:23",
+      "timestamp": 1798888981529,
+      "isLive": true
+    },
+    {
+      "id": "gh-tuoitre-edu-0-1798888979221",
       "source": "tuoitre",
       "category": "edu",
       "title": "Hà Nội đính chính kết quả xét thăng hạng giáo viên: 84 người đỗ thành trượt, 74 người trượt thành đỗ",
       "summary": "Sở Nội vụ Hà Nội vừa điều chỉnh, đính chính kết quả xét thăng hạng chức danh nghề nghiệp năm 2026 của 158 giáo viên. Trong đó, có 84 người từ đỗ thành trượt, 74 người từ trượt thành đỗ.",
       "url": "https://tuoitre.vn/ha-noi-dinh-chinh-ket-qua-xet-thang-hang-giao-vien-84-nguoi-do-thanh-truot-74-nguoi-truot-thanh-do-100270102145623971.htm",
-      "pubDate": "02/01/2027 17:52",
-      "timestamp": 1798887177126,
+      "pubDate": "02/01/2027 18:22",
+      "timestamp": 1798888979221,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-edu-1-1798887177126",
+      "id": "gh-tuoitre-edu-1-1798888979221",
       "source": "tuoitre",
       "category": "edu",
       "title": "Danh sách 127 ngành nghề trọng điểm, 52 ngành được miễn học phí",
       "summary": "Trong 127 ngành nghề trọng điểm được xem xét ưu tiên đặt hàng đào tạo bằng ngân sách nhà nước, 52 ngành, nghề cũng có tên trong danh mục miễn học phí áp dụng từ tháng 2-2027.",
       "url": "https://tuoitre.vn/danh-sach-127-nganh-nghe-trong-diem-52-nganh-duoc-mien-hoc-phi-100270102004724443.htm",
-      "pubDate": "02/01/2027 17:52",
-      "timestamp": 1798887177126,
+      "pubDate": "02/01/2027 18:22",
+      "timestamp": 1798888979221,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-edu-2-1798887177126",
+      "id": "gh-tuoitre-edu-2-1798888979221",
       "source": "tuoitre",
       "category": "edu",
       "title": "Bộ Giáo dục và Đào tạo chốt 11 phương thức xét tuyển đại học, thí sinh lưu ý gì?",
       "summary": "Bộ Giáo dục và Đào tạo công bố danh mục 11 phương thức xét tuyển đại học năm 2027, đồng thời giới hạn số phương thức mỗi trường được sử dụng và số nguyện vọng thí sinh được đăng ký.",
       "url": "https://tuoitre.vn/bo-giao-duc-va-dao-tao-chot-11-phuong-thuc-xet-tuyen-dai-hoc-thi-sinh-luu-y-gi-100270102095547935.htm",
-      "pubDate": "02/01/2027 17:52",
-      "timestamp": 1798887177126,
+      "pubDate": "02/01/2027 18:22",
+      "timestamp": 1798888979221,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-edu-3-1798887177126",
+      "id": "gh-tuoitre-edu-3-1798888979221",
       "source": "tuoitre",
       "category": "edu",
       "title": "Bộ GD-ĐT yêu cầu đại học rà soát học phí và lộ trình tăng học phí",
       "summary": "Bộ Giáo dục và Đào tạo yêu cầu các trường đại học rà soát chi phí đào tạo, mức thu và lộ trình tăng học phí, đồng thời công khai tài chính, các khoản thu theo quy định.",
       "url": "https://tuoitre.vn/bo-gd-dt-yeu-cau-dai-hoc-ra-soat-hoc-phi-va-lo-trinh-tang-hoc-phi-100270102090804074.htm",
-      "pubDate": "02/01/2027 17:52",
-      "timestamp": 1798887177126,
+      "pubDate": "02/01/2027 18:22",
+      "timestamp": 1798888979221,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-edu-4-1798887177126",
+      "id": "gh-tuoitre-edu-4-1798888979221",
       "source": "tuoitre",
       "category": "edu",
       "title": "Quy đổi điểm IELTS, căn cứ khoa học và khung chuẩn nào?",
       "summary": "Đọc bảng quy đổi điểm IELTS tuyển sinh năm 2027 của 17 trường đại học được báo chí tổng hợp, tôi thử đếm xem cùng một chứng chỉ IELTS 6.0, thí sinh được tính bao nhiêu điểm môn tiếng Anh.",
       "url": "https://tuoitre.vn/quy-doi-diem-ielts-can-cu-khoa-hoc-va-khung-chuan-nao-100270102093458457.htm",
-      "pubDate": "02/01/2027 17:52",
-      "timestamp": 1798887177126,
+      "pubDate": "02/01/2027 18:22",
+      "timestamp": 1798888979221,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-edu-5-1798887177126",
+      "id": "gh-tuoitre-edu-5-1798888979221",
       "source": "tuoitre",
       "category": "edu",
       "title": "Gian lận thi cử: Cá nhân có thể bị phạt đến 50 triệu đồng, tổ chức bị phạt đến 100 triệu đồng",
       "summary": "Nghị định 466 quy định phạt đến 50 triệu đồng với cá nhân sửa bài thi, đánh tráo bài thi, số phách hoặc điểm thi; tổ chức vi phạm cùng hành vi bị phạt đến 100 triệu đồng.",
       "url": "https://tuoitre.vn/gian-lan-thi-cu-ca-nhan-co-the-bi-phat-den-50-trieu-dong-to-chuc-bi-phat-den-100-trieu-dong-100270101194100189.htm",
-      "pubDate": "02/01/2027 17:52",
-      "timestamp": 1798887177126,
+      "pubDate": "02/01/2027 18:22",
+      "timestamp": 1798888979221,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-edu-6-1798887177126",
+      "id": "gh-tuoitre-edu-6-1798888979221",
       "source": "tuoitre",
       "category": "edu",
       "title": "Từ 15-2, dạy thêm sai quy định bị phạt đến 10 triệu đồng, xúc phạm nhà giáo phạt đến 20 triệu đồng",
       "summary": "Nghị định 466 quy định phạt đến 10 triệu đồng với một số hành vi vi phạm về dạy thêm, đến 20 triệu đồng với hành vi xúc phạm, xâm phạm thân thể nhà giáo.",
       "url": "https://tuoitre.vn/tu-15-2-day-them-sai-quy-dinh-bi-phat-den-10-trieu-dong-xuc-pham-nha-giao-phat-den-20-trieu-dong-100270101183559387.htm",
-      "pubDate": "02/01/2027 17:52",
-      "timestamp": 1798887177126,
+      "pubDate": "02/01/2027 18:22",
+      "timestamp": 1798888979221,
       "isLive": true
     },
     {
-      "id": "gh-tuoitre-edu-7-1798887177126",
+      "id": "gh-tuoitre-edu-7-1798888979221",
       "source": "tuoitre",
       "category": "edu",
       "title": "Bộ KH-CN mời chuyên gia AI Việt Nam toàn cầu đăng ký giảng dạy, hướng dẫn nghiên cứu sinh",
       "summary": "Bộ Khoa học và Công nghệ mời chuyên gia AI Việt Nam trong và ngoài nước tham gia giảng dạy, hướng dẫn nghiên cứu sinh, đề xuất nhiệm vụ nghiên cứu. Hạn đăng ký đợt 1 là 14-3.",
       "url": "https://tuoitre.vn/bo-kh-cn-moi-chuyen-gia-ai-viet-nam-toan-cau-dang-ky-giang-day-huong-dan-nghien-cuu-sinh-100270101170807899.htm",
-      "pubDate": "02/01/2027 17:52",
-      "timestamp": 1798887177126,
+      "pubDate": "02/01/2027 18:22",
+      "timestamp": 1798888979221,
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-all-0-1798887000000",
+      "id": "gh-thanhnien-all-0-1798888260000",
+      "source": "thanhnien",
+      "category": "all",
+      "title": "Đốt rác không trông coi khiến lửa cháy lan sang đồ đạc hàng xóm",
+      "summary": "Ngày 2.1, lực lượng chức năng cho biết, Công an phường Trung Mỹ Tây (TP.HCM) đang xác minh, xử lý vụ người đàn ông đốt rác không trông coi khiến lửa cháy lan sang đồ của hàng xóm.",
+      "url": "https://thanhnien.vn/dot-rac-khong-trong-coi-khien-lua-chay-lan-sang-do-dac-hang-xom-185270102171920517.htm",
+      "pubDate": "02/01/2027 18:11",
+      "timestamp": 1798888260000,
+      "isLive": true
+    },
+    {
+      "id": "gh-thanhnien-all-1-1798887000000",
       "source": "thanhnien",
       "category": "all",
       "title": "Vụ đi nhầm vào cao tốc bị tai nạn tử vong: Khói mù che khuất tầm nhìn ô tô?",
@@ -190,7 +201,7 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-all-1-1798886580000",
+      "id": "gh-thanhnien-all-2-1798886580000",
       "source": "thanhnien",
       "category": "all",
       "title": "Những sai lầm khiến dàn âm thanh đắt tiền vẫn cho chất lượng kém",
@@ -201,7 +212,7 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-all-2-1798886280000",
+      "id": "gh-thanhnien-all-3-1798886280000",
       "source": "thanhnien",
       "category": "all",
       "title": "Chiều 2.1.2027: Người dân lỉnh kỉnh hành lý, quà quê trở lại TP.HCM sớm",
@@ -212,7 +223,7 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-all-3-1798885920000",
+      "id": "gh-thanhnien-all-4-1798885920000",
       "source": "thanhnien",
       "category": "all",
       "title": "Nam Em 'lên chức' sau quyết định dừng thi nhan sắc",
@@ -234,7 +245,7 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-all-5-1798885680000",
+      "id": "gh-thanhnien-all-6-1798885680000",
       "source": "thanhnien",
       "category": "all",
       "title": "Xổ số miền Nam ngày 2 tháng 1: Ba người cùng trúng khuyến khích đài Hậu Giang",
@@ -245,7 +256,7 @@
       "isLive": true
     },
     {
-      "id": "gh-thanhnien-all-6-1798884960000",
+      "id": "gh-thanhnien-all-7-1798884960000",
       "source": "thanhnien",
       "category": "all",
       "title": "Vì sao chế độ ăn đủ chất xơ có thể giúp kéo dài tuổi thọ?",
@@ -253,17 +264,6 @@
       "url": "https://thanhnien.vn/vi-sao-che-do-an-du-chat-xo-co-the-giup-keo-dai-tuoi-tho-185261230123903868.htm",
       "pubDate": "02/01/2027 17:16",
       "timestamp": 1798884960000,
-      "isLive": true
-    },
-    {
-      "id": "gh-thanhnien-all-7-1798884480000",
-      "source": "thanhnien",
-      "category": "all",
-      "title": "Bé gái lớp 2 - lớp 3 đã thoa son, dùng mỹ phẩm...có gây dậy thì sớm?",
-      "summary": "Bên cạnh chế độ dinh dưỡng và môi trường sống, việc trẻ em tiếp xúc sớm với mỹ phẩm, đồ trang điểm đang trở thành nỗi lo lắng của nhiều bậc phụ huynh khi tình trạng dậy thì sớm ngày càng được quan tâm.",
-      "url": "https://thanhnien.vn/be-gai-lop-2-lop-3-da-thoa-son-dung-my-phamco-gay-day-thi-som-185270102165541934.htm",
-      "pubDate": "02/01/2027 17:08",
-      "timestamp": 1798884480000,
       "isLive": true
     },
     {
@@ -344,7 +344,18 @@
       "isLive": true
     },
     {
-      "id": "gh-cand-all-6-1798792882000",
+      "id": "gh-cand-all-7-1798810588000",
+      "source": "cand",
+      "category": "all",
+      "title": "Cần Thơ: Khởi tố 5 bị can mua bán trái phép hơn 100 hóa đơn",
+      "summary": "Cần Thơ: Khởi tố 5 bị can mua bán trái phép hơn 100 hóa đơn Báo Công an nhân dân",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUEdSQzhwRy1jby03aEs4enY2Sk5HQjA3MzNXLWEzMHlXMjZUOU9KU2hIaER5QlBpMHpDMzJ2OUJqTkNyU1NLM1BYNE5aSU9LamlINjVBSTJFaS1uYlYwTERKZmh1dDRSczl2RXFzYmdNRnlZcjZVYjd1ZzBTS2VreDc1UlZibEtMSXdRdFhGb0pZYWFC?oc=5",
+      "pubDate": "01/01/2027 20:36",
+      "timestamp": 1798810588000,
+      "isLive": true
+    },
+    {
+      "id": "gh-cand-all-5-1798792882000",
       "source": "cand",
       "category": "all",
       "title": "Khởi tố, bắt tạm giam đối tượng tung tin lây nhiễm HIV để câu like",
@@ -352,17 +363,6 @@
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNWM3eTVmbVpsak1Zalg1NmxFNXBNUmZaVGU2TXpjRGVqMVMyaFZnd2EyaG5oRjNLVlBlQzJ0aEpxblYyeEdCNGg3emVEXzNSN1Frbm5UNGt5djd6UlAwRS1NT2V2VnpXbDJVN25ydEJfS3JrUjJOR0xWb3BhUDNkdmR1Nkt2RkdnandXaTJiYlh2S2c4VzFBNzlkRXRIUQ?oc=5",
       "pubDate": "01/01/2027 15:41",
       "timestamp": 1798792882000,
-      "isLive": true
-    },
-    {
-      "id": "gh-cand-all-4-1798765978000",
-      "source": "cand",
-      "category": "all",
-      "title": "Khởi tố 9 đối tượng liên quan đến đường dây đánh bạc hơn 1.000 tỷ đồng",
-      "summary": "Khởi tố 9 đối tượng liên quan đến đường dây đánh bạc hơn 1.000 tỷ đồng Báo Công an nhân dân",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNd2xzb05WVTBOcC1mOHpBRk9WZzlJWmRWYWJBTmczTm9QVHZmY0RTcm9jLXNTUUtkMEQydWw0RTc0RnFKaS1ZMklEbkFOWVI2aDUxUTJzMEE3OUk4eUNZYi1NZ0ZsWDRFcExiN2FhNlJEWDFuVFY3dUJNb3g4elE0OXoyVldVNmpPdW11d2FKOTlDbUxySm12WmRQbmVRM3dsOUQw?oc=5",
-      "pubDate": "01/01/2027 08:12",
-      "timestamp": 1798765978000,
       "isLive": true
     },
     {
@@ -388,7 +388,7 @@
       "isLive": true
     },
     {
-      "id": "gh-cand-edu-4-1798612774000",
+      "id": "gh-cand-edu-3-1798612774000",
       "source": "cand",
       "category": "edu",
       "title": "Mâu thuẫn vì tiền nhậu, 9 đối tượng đánh nhau trước quán ốc",
